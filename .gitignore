@@ -1,5 +1,12 @@
-# Dependencies
+# Dependencies and build output (each site may add its own rules too)
 node_modules/
+dist/
+.wrangler/
 
-# OS files
+# Local secrets
+.dev.vars
+.env*
+
+# OS / tooling
 .DS_Store
+.claude/

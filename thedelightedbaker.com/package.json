@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "deploy": "pnpm run build && wrangler deploy",
     "preview": "astro preview",
     "postbuild": "scripts/postbuild.js",
     "purge:cloudflare": "node scripts/purgeCloudflareCache.js",
