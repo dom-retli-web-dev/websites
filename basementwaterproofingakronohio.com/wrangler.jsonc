@@ -2,6 +2,13 @@
   // Static-only Worker: no server code, just the files in ./public.
   "name": "basement-waterproofing-akron-ohio",
   "compatibility_date": "2026-11-28",
+
+  // Deploy attaches this domain and creates its DNS record.
+  // The domain must already be added to the Cloudflare account.
+  "routes": [{ "pattern": "basementwaterproofingakronohio.com", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+
   "assets": {
     "directory": "./public",
     // /about serves about.html, and /about.html redirects to /about

@@ -1,0 +1,140 @@
+# Deploys each website folder to its own Cloudflare Worker.
+#
+# A "site" is any top-level folder with a wrangler.jsonc (or wrangler.json / wrangler.toml).
+# On a push to main, only the sites whose folders changed are deployed.
+# Run it by hand from the Actions tab to redeploy one site, or "all".
+#
+# Needs a GitHub environment named "production" holding two secrets:
+#   CLOUDFLARE_API_TOKEN   (Cloudflare "Edit Cloudflare Workers" token)
+#   CLOUDFLARE_ACCOUNT_ID
+# See README.md for setup.
+
+name: Deploy sites
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      site:
+        description: "Site folder to deploy (e.g. thedelightedbaker.com), or 'all'"
+        required: true
+        default: all
+
+permissions:
+  contents: read
+
+jobs:
+  detect:
+    name: Find sites to deploy
+    runs-on: ubuntu-latest
+    outputs:
+      sites: ${{ steps.find.outputs.sites }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - id: find
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_SITE: ${{ inputs.site }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+
+          # Every top-level folder that has a wrangler config is a site.
+          all_sites=$(find . -mindepth 2 -maxdepth 2 \
+              \( -name wrangler.jsonc -o -name wrangler.json -o -name wrangler.toml \) \
+              -not -path './.git/*' | cut -d/ -f2 | sort -u)
+
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            if [ "$INPUT_SITE" = "all" ]; then
+              sites="$all_sites"
+            elif grep -qxF -- "$INPUT_SITE" <<< "$all_sites"; then
+              sites="$INPUT_SITE"
+            else
+              echo "::error::'$INPUT_SITE' is not a site folder. Sites: $(echo $all_sites)"
+              exit 1
+            fi
+          elif ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            # First push, or history was rewritten: deploy everything.
+            sites="$all_sites"
+          else
+            changed=$(git diff --name-only "$BEFORE" "$AFTER" | grep / | cut -d/ -f1 | sort -u || true)
+            sites=$(comm -12 <(printf '%s\n' "$all_sites") <(printf '%s\n' "$changed"))
+          fi
+
+          json=$(printf '%s\n' "$sites" | jq -R . | jq -cs 'map(select(length > 0))')
+          echo "Sites to deploy: $json"
+          echo "sites=$json" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    name: Deploy ${{ matrix.site }}
+    needs: detect
+    if: needs.detect.outputs.sites != '[]'
+    runs-on: ubuntu-latest
+    environment: production
+    strategy:
+      fail-fast: false
+      matrix:
+        site: ${{ fromJson(needs.detect.outputs.sites) }}
+    concurrency:
+      group: deploy-${{ matrix.site }}
+      cancel-in-progress: false
+    defaults:
+      run:
+        working-directory: ${{ matrix.site }}
+    steps:
+      - uses: actions/checkout@v5
+
+      # pnpm sites: the version comes from "packageManager" in the site's package.json.
+      - name: Set up pnpm
+        if: hashFiles(format('{0}/pnpm-lock.yaml', matrix.site)) != ''
+        uses: pnpm/action-setup@v4
+        with:
+          package_json_file: ${{ matrix.site }}/package.json
+
+      - name: Set up Node (site's .nvmrc)
+        if: hashFiles(format('{0}/.nvmrc', matrix.site)) != ''
+        uses: actions/setup-node@v5
+        with:
+          node-version-file: ${{ matrix.site }}/.nvmrc
+
+      - name: Set up Node (LTS)
+        if: hashFiles(format('{0}/.nvmrc', matrix.site)) == ''
+        uses: actions/setup-node@v5
+        with:
+          node-version: lts/*
+
+      - name: Install dependencies
+        if: hashFiles(format('{0}/package.json', matrix.site)) != ''
+        run: |
+          if [ -f pnpm-lock.yaml ]; then
+            pnpm install --frozen-lockfile
+          elif [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
+
+      - name: Build
+        if: hashFiles(format('{0}/package.json', matrix.site)) != ''
+        run: |
+          if jq -e '.scripts.build' package.json > /dev/null; then
+            if [ -f pnpm-lock.yaml ]; then pnpm run build; else npm run build; fi
+          else
+            echo "No build script; deploying files as they are."
+          fi
+
+      - name: Deploy to Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -x node_modules/.bin/wrangler ]; then
+            node_modules/.bin/wrangler deploy
+          else
+            npx --yes wrangler@4 deploy
+          fi

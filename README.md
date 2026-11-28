@@ -1,60 +1,55 @@
 # websites
 
-One folder per website. Each folder is its own Cloudflare Worker, and Cloudflare
-redeploys a site automatically when a push to `main` changes files in that folder.
+One folder per website. Each folder is its own Cloudflare Worker. A push to `main`
+deploys only the sites whose folders changed, via GitHub Actions
+(`.github/workflows/deploy.yml`).
 
-| Folder | Worker name | Type | Build command | Deploy command |
-| --- | --- | --- | --- | --- |
-| `thedelightedbaker.com/` | `the-delighted-baker` | Astro (server rendering, KV storage) | `pnpm run build` | `npx wrangler deploy` |
-| `basementwaterproofingakronohio.com/` | `basement-waterproofing-akron-ohio` | Plain static files in `public/` | *(none)* | `npx wrangler deploy` |
+| Folder | Worker name | Type |
+| --- | --- | --- |
+| `thedelightedbaker.com/` | `the-delighted-baker` | Astro (server rendering, KV storage) |
+| `basementwaterproofingakronohio.com/` | `basement-waterproofing-akron-ohio` | Plain static files in `public/` |
 
-The Worker name in each site's `wrangler.jsonc` must match the Worker name in Cloudflare.
+## How deploys work
 
-## How auto-deploy works
+- Any top-level folder with a `wrangler.jsonc` is a site. Nothing else to register.
+- On a push to `main`, the workflow diffs the push and deploys each changed site in its own job.
+- If the folder has a `package.json`, it installs dependencies (pnpm or npm, from the lockfile)
+  and runs `build` if there is one. Otherwise the files are uploaded as they are.
+- `wrangler deploy` creates the Worker on its first deploy and attaches any custom domain
+  listed under `routes` in `wrangler.jsonc`, including the DNS record.
+- Redeploy by hand: GitHub → **Actions** → **Deploy sites** → **Run workflow**, then enter a
+  folder name or `all`.
 
-Each Worker is connected to this repo with **Cloudflare Workers Builds** (the dashboard's
-Git integration). Each connection has its own root directory and build watch path, so a
-push that only touches one site's folder only rebuilds that site. No GitHub Actions and
-no Cloudflare API key stored in GitHub.
+Do not also connect these Workers to Git in the Cloudflare dashboard (Workers Builds), or every
+push deploys twice.
 
-### Connect an existing Worker (thedelightedbaker.com)
+## One-time setup
 
-1. Cloudflare dashboard → **Workers & Pages** → `the-delighted-baker` → **Settings** → **Build** → **Connect**.
-2. Pick the GitHub account and this repository (install the Cloudflare GitHub app if asked).
-3. Settings:
-   - **Branch:** `main`
-   - **Build command:** `pnpm run build`
-   - **Deploy command:** `npx wrangler deploy`
-   - **Root directory (path):** `thedelightedbaker.com`
-   - **Build watch paths → Include:** `thedelightedbaker.com/*`
-   - **Non-production branch builds:** off
-4. Save. Push a change to `thedelightedbaker.com/` on `main` to test it.
+1. **Cloudflare API token:** dashboard → profile icon → **My Profile** → **API Tokens** →
+   **Create Token** → template **Edit Cloudflare Workers**. Account resources: your account.
+   Zone resources: **All zones** (so new domains work without editing the token).
+2. **Cloudflare account ID:** dashboard → **Workers & Pages** → shown in the right sidebar
+   (or in the dashboard URL after `dash.cloudflare.com/`).
+3. **GitHub environment:** repo → **Settings** → **Environments** → **New environment** →
+   name it `production`.
+   - **Deployment branches and tags:** choose **Selected branches and tags** → add `main`.
+   - **Environment secrets:** add `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
 
-The `BREAD_LIST_TOKEN` secret and the `BREAD_LIST` KV data stay in Cloudflare; builds don't touch them.
-
-### Create a new Worker from the repo (basementwaterproofingakronohio.com)
-
-1. **Workers & Pages** → **Create** → **Import a repository** → pick this repository.
-2. **Project name:** `basement-waterproofing-akron-ohio`
-3. Settings:
-   - **Build command:** leave empty
-   - **Deploy command:** `npx wrangler deploy`
-   - **Root directory (path):** `basementwaterproofingakronohio.com`
-   - **Build watch paths → Include:** `basementwaterproofingakronohio.com/*`
-4. After the first deploy: Worker → **Settings** → **Domains & Routes** → **Add** → **Custom domain** →
-   `basementwaterproofingakronohio.com` (and `www.` if wanted). The domain must already be added to
-   your Cloudflare account.
+The token only exists in that GitHub environment. It is never in a file in this repo, and only
+workflow runs on `main` can read it.
 
 ## Adding a new site
 
-1. Create a sibling folder named after the domain, e.g. `example.com/`.
-2. Static site: put the files in `example.com/public/` and copy
-   `basementwaterproofingakronohio.com/wrangler.jsonc`, changing `name`.
-3. Commit, push, then connect it in Cloudflare as above with its own root directory and watch path.
+1. Add the domain to your Cloudflare account (**Add a domain**) and point its nameservers at
+   Cloudflare at the registrar. Domains bought through Cloudflare Registrar skip this.
+2. Create a sibling folder named after the domain, e.g. `example.com/`.
+3. Static site: put the files in `example.com/public/`, copy
+   `basementwaterproofingakronohio.com/wrangler.jsonc`, and change `name` and the `routes` pattern.
+4. Push to `main`. The workflow creates the Worker and attaches the domain.
 
-## Deploying by hand
+## Deploying from your own computer
 
-Needs Node and a one-time `npx wrangler login`.
+Needs Node and a one-time `npx wrangler login` (browser sign-in, no token needed).
 
 ```bash
 cd thedelightedbaker.com && pnpm install && pnpm run deploy
@@ -66,8 +61,12 @@ cd basementwaterproofingakronohio.com && npx wrangler deploy
 
 ## Notes
 
-- `basementwaterproofingakronohio.com/EDIT_WITH_AI.md` holds the editing rules for that site. Give it to
-  any AI tool before editing. It sits outside `public/`, so it is never published.
-- `basementwaterproofingakronohio.com/public/.htaccess` is only for Apache hosting. `.assetsignore` keeps it
-  off Cloudflare; the `html_handling` setting in `wrangler.jsonc` does the same job.
+- `thedelightedbaker.com`'s domain was attached in the dashboard before this pipeline existed, so
+  its `wrangler.jsonc` has no `routes`. Deploys leave that domain as it is.
+- The baker's `BREAD_LIST_TOKEN` secret and `BREAD_LIST` KV data live in Cloudflare; deploys don't
+  touch them.
+- `basementwaterproofingakronohio.com/EDIT_WITH_AI.md` holds the editing rules for that site. Give
+  it to any AI tool before editing. It sits outside `public/`, so it is never published.
+- `basementwaterproofingakronohio.com/public/.htaccess` is only for Apache hosting. `.assetsignore`
+  keeps it off Cloudflare; `html_handling` in `wrangler.jsonc` does the same job.
 - Forms on the basement site post to Formspree, so that site needs no server code.
