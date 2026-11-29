@@ -71,12 +71,12 @@
     "download-pdf": "Download PDF"
   },
   "meta": {
-    "title": "The Delighted Baker | Artisan Sourdough & Seasonal Bakes in Michigan",
-    "description": "Small-batch sourdough loaves and naturally leavened baked goods crafted with premium ingredients and baked fresh in Michigan.",
+    "title": "Sourdough Bread Micro Bakery in Livonia, MI | The Delighted Baker",
+    "description": "The Delighted Baker is a sourdough bread micro bakery in Livonia, Michigan, baking small-batch loaves, bagels, and seasonal bakes.",
     "og-site-name": "The Delighted Baker",
     "slug": "The Delighted Baker",
     "slogan": "Artisan sourdough, baked fresh.",
-    "sub-slogan": "Premium loaves and seasonal bakes made with care in Michigan."
+    "sub-slogan": "A sourdough bread micro bakery in Livonia, Michigan."
   },
   "i18n": {
     "select-language": "Choose your language",
@@ -97,11 +97,11 @@
       "message": "The page you were looking for has slipped away.\nPlease return to the bakery home and browse our fresh bakes."
     },
     "home": {
-      "title": "The Delighted Baker | Artisan Sourdough in Michigan",
-      "description": "Small-batch sourdough loaves and seasonal baked goods made with premium ingredients and baked fresh in Michigan.",
+      "title": "Sourdough Bread Micro Bakery in Livonia, MI | The Delighted Baker",
+      "description": "A sourdough bread micro bakery in Livonia, MI. Small-batch loaves, bagels, and sweet bakes for Livonia, Plymouth, Northville, Farmington, and Westland.",
       "hero-chip": "Fresh from the oven",
       "hero-title": "Handcrafted sourdough, baked with patience and purpose.",
-      "hero-sub-slogan": "Premium loaves and seasonal bakes made with carefully sourced ingredients and shared with care.",
+      "hero-sub-slogan": "A sourdough bread micro bakery in Livonia, Michigan, baking small-batch loaves and seasonal bakes.",
       "references": "Loved by neighbors and shared with care"
     },
     "features": {
@@ -133,7 +133,7 @@
     },
     "about": {
       "title": "About The Delighted Baker",
-      "description": "The story of a Michigan micro bakery rooted in premium ingredients, patient fermentation, and beautifully fresh bread."
+      "description": "Meet Aubrey, the baker behind The Delighted Baker, a sourdough bread micro bakery in Livonia, Michigan built on patient fermentation and good ingredients."
     },
     "contact": {
       "title": "Contact The Delighted Baker",
@@ -341,16 +341,16 @@
     "voices-heading": "What people are saying",
     "voices-sub": "A few notes from the people who keep coming back for more bread.",
     "voice-1-quote": "The loaves are beautiful, fragrant, and so deeply satisfying. It feels like a small luxury every time.",
-    "voice-1-name": "Mara Voss",
+    "voice-1-name": "Mara",
     "voice-1-role": "Regular customer",
     "voice-2-quote": "You can taste the care in every slice. The sourdough is thoughtful, balanced, and always fresh.",
-    "voice-2-name": "Devon Park",
+    "voice-2-name": "Racheal",
     "voice-2-role": "Weekend pickup regular",
     "voice-3-quote": "The seasonal bakes are always a highlight. Everything feels intentional and beautifully made.",
-    "voice-3-name": "Lucia Romero",
+    "voice-3-name": "Lucia",
     "voice-3-role": "Local neighbor",
     "voice-4-quote": "It is rare to find bread that feels both rustic and refined. This bakery gets it exactly right.",
-    "voice-4-name": "Theo Andersen",
+    "voice-4-name": "Nathan",
     "voice-4-role": "Bread enthusiast",
     "usecases-eyebrow": "A bakery for everyday moments",
     "usecases-heading": "Fresh bread for breakfasts, gatherings, and everything in between",

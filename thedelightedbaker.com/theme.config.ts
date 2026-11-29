@@ -141,7 +141,7 @@ export const themeConfig: ThemeConfig = {
   // LLM and coding assistant settings
   llms: {
     autoGeneration: true,
-    intro: 'The Delighted Baker is a Michigan-based micro bakery specializing in artisan sourdough loaves and seasonal bakes crafted with premium ingredients and patient fermentation.',
+    intro: 'The Delighted Baker is a sourdough bread micro bakery in Livonia, Michigan, run by baker Aubrey. It bakes small-batch sourdough loaves, bagels, and seasonal bakes for Livonia, Plymouth, Northville, Farmington, Farmington Hills, and Westland.',
     excludePagesPattern: [],
     includePages: [],
     addArticles: 'selected',
