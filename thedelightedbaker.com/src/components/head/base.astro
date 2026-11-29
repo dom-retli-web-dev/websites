@@ -1,6 +1,6 @@
 ---
 import { getCleanLocaleUrl } from "@utils/i18n";
-import { themeConfig } from '~/theme.config';
+import { themeConfig, isIndexablePath } from '~/theme.config';
 import { THEME_INIT_SCRIPT } from '@utils/themeSwitch';
 
 interface Props {
@@ -13,7 +13,9 @@ interface Props {
 }
 
 const { locale, title, description, isError, externalCanonical } = Astro.props as Props;
-const robots = Astro.props.robots || themeConfig.robots || "noindex, nofollow";
+// Pages outside `indexablePaths` (leftover template pages, private pages) are never indexed,
+// whatever robots value they pass in.
+const robots = isIndexablePath(Astro.url.pathname) ? Astro.props.robots || themeConfig.robots || 'noindex, nofollow' : 'noindex, follow';
 
 const canonical = externalCanonical || getCleanLocaleUrl(Astro.url, locale);
 ---

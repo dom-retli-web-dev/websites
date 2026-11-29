@@ -1,0 +1,39 @@
+---
+/**
+ * Bakery (LocalBusiness) structured data for the home page, so search engines know this is a
+ * local bakery in Livonia, MI and which nearby towns it serves. Details live in `business`
+ * in theme.config.ts.
+ */
+import { toSafeJsonScript } from "@utils/security";
+import { themeConfig, business } from '~/theme.config';
+
+interface Props {
+  description: string;
+  image: string;
+}
+
+const { description, image } = Astro.props as Props;
+const site = themeConfig.site.replace(/\/+$/, '');
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "@id": `${site}/#bakery`,
+  name: themeConfig.name,
+  description,
+  url: site,
+  image,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: business.city,
+    addressRegion: business.region,
+    addressCountry: business.country,
+  },
+  areaServed: business.areaServed.map((town) => ({ "@type": "City", name: `${town}, ${business.region}` })),
+  founder: { "@type": "Person", name: business.founder },
+  hasMenu: `${site}/menu`,
+  sameAs: [business.instagram],
+};
+---
+
+<script is:inline type="application/ld+json" set:html={toSafeJsonScript(structuredData)} />

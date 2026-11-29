@@ -18,6 +18,7 @@ import HeadBase from "@components/head/base.astro";
 import HeadOgX from "@components/head/ogx.astro";
 import WebsiteStructuredData from "@components/structured/website.astro";
 import WebPageStructuredData from "@components/structured/webpage.astro";
+import BakeryStructuredData from "@components/structured/bakery.astro";
 
 import WebMCPTools from "@components/webmcp-tools.astro";
 import { useTranslations, getLocaleUrl } from "@utils/i18n";
@@ -69,7 +70,7 @@ const { isError, noTitleSlug, robots, isHome, schemaType, header, showFooterBann
 const ogTitle = themeConfig.ogTitle ?? t('meta.og-site-name');
 const metaTitle = noTitleSlug ? title : title + ' | ' + t('meta.slug');
 
-const structuredDataImage = '/images/structured-preview.png'; // inside the public dir; 16:9, min 1920x1080px recommended
+const structuredDataImage = new URL('/images/structured-preview.jpg', themeConfig.site).href; // inside the public dir; 16:9, min 1920x1080px recommended
 const type = schemaType || 'WebPage';
 const i18nStructured = themeConfig.i18n.translatedStructuredData ? themeConfig.i18n.translatedStructuredData[locale.toString()] : null;
 const author = {
@@ -95,6 +96,7 @@ const showTopBanner = (themeConfig.promotions?.topBanner && header?.showTopBanne
     <HeadOgX {locale} title={metaTitle} {description} {ogTitle} />
     <!-- Structured Data -->
     {isHome ? <WebsiteStructuredData {title} image={structuredDataImage} {author} {publisher} {locale} /> : null}
+    {isHome ? <BakeryStructuredData {description} image={structuredDataImage} /> : null}
     <WebPageStructuredData {type} {title} {description} image={structuredDataImage} {author} {publisher} {locale} />
     <!-- Transitions -->
     <ClientRouter />

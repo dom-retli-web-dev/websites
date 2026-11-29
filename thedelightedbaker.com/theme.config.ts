@@ -2,6 +2,36 @@ import type { ThemeConfig } from './types/theme-config.d.ts';
 
 import enStrings from './src/i18n/en.json' with { type: 'json' };
 
+/**
+ * The only pages search engines should list. Everything else (leftover template pages such as
+ * /docs, /pricing or /blog, the private /bread-list, legal pages) gets `noindex` and stays out of
+ * the sitemap. Add a path here when a new public page goes live.
+ */
+export const indexablePaths = ['/', '/about', '/menu', '/join'];
+
+/** Local business details for Google's Bakery structured data (home page). No street address on purpose: home-based, pickup details are shared privately. */
+export const business = {
+  city: 'Livonia',
+  region: 'MI',
+  country: 'US',
+  areaServed: ['Livonia', 'Plymouth', 'Northville', 'Farmington', 'Farmington Hills', 'Westland'],
+  instagram: 'https://www.instagram.com/thedelightedwife',
+  founder: 'Aubrey',
+};
+
+/**
+ * True when a URL path is in `indexablePaths`. Tolerates a trailing slash and the `.html` /
+ * `/index.html` forms Astro reports while prerendering at build time.
+ */
+export const isIndexablePath = (pathname: string): boolean => {
+  const path =
+    pathname
+      .replace(/(^|\/)index\.html$/, '$1')
+      .replace(/\.html$/, '')
+      .replace(/(.)\/+$/, '$1') || '/';
+  return indexablePaths.includes(path);
+};
+
 export const themeConfig: ThemeConfig = {
   site: import.meta.env?.SITE_OVERRIDE || 'https://thedelightedbaker.com',
   primaryColor: '#b4835a',
@@ -16,13 +46,13 @@ export const themeConfig: ThemeConfig = {
   author: {
     type: 'Person',
     name: 'The Delighted Baker',
-    url: '',
+    url: 'https://thedelightedbaker.com',
     image: '',
   },
   publisher: {
     type: 'Organization',
     name: 'The Delighted Baker',
-    url: '',
+    url: 'https://thedelightedbaker.com',
     image: '',
   },
 

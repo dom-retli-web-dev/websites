@@ -13,8 +13,8 @@ interface Props {
 
 const { locale, title, description, ogTitle, ogImage, xImage } = Astro.props as Props;
 
-const ogImg = ogImage ?? Astro.site + "images/og.png";
-const xImg = xImage ?? Astro.site + "images/x.png";
+const ogImg = ogImage ?? Astro.site + "images/og.jpg";
+const xImg = xImage ?? Astro.site + "images/x.jpg";
 
 const url = getCleanLocaleUrl(Astro.url, locale);
 ---

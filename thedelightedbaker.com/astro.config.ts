@@ -9,7 +9,7 @@ import rehypeAutolinkHeadings from 'rehype-autolink-headings';
 import astroExpressiveCode from 'astro-expressive-code';
 import { externalLinking } from './src/plugins/external-linking';
 import { rehypeYoutubePlugin } from './src/plugins/youtube-embed';
-import { themeConfig } from './theme.config';
+import { themeConfig, isIndexablePath } from './theme.config';
 import { setOnDemandPrerender, getOnDemandSitemapPages } from './src/utils/on-demand-render';
 import cloudflare from '@astrojs/cloudflare';
 
@@ -170,7 +170,8 @@ export default defineConfig({
     sitemap({
       i18n: sitemap_i18n,
       customPages: getOnDemandSitemapPages(),
-      customSitemaps: [themeConfig.site.replace(/\/+$/, '') + '/dynamic-events-sitemap.xml'],
+      // Only list the real public pages; see `indexablePaths` in theme.config.ts.
+      filter: (page) => isIndexablePath(new URL(page).pathname),
     }),
     icon({
       svgoOptions: svgoConfig,
