@@ -51,7 +51,8 @@ const Tag = href ? 'a' : 'span';
   }
 
   .site-logo-tagline {
-    @apply font-display text-xs whitespace-nowrap;
+    /* Weight set explicitly so it matches whether or not the logo is a link (links are semibold globally). */
+    @apply font-display text-xs font-semibold whitespace-nowrap;
   }
 
   /* Header: brown on white. */
