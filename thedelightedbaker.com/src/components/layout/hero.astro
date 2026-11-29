@@ -6,7 +6,7 @@ import References from "@components/layout/references.astro";
 import { themeConfig } from '~/theme.config';
 import { useTranslations, getLocaleUrl } from "@utils/i18n";
 
-import heroSourdough from "@images/bread/hero-sourdough.jpg";
+import heroLoaves from "@images/bread/bunch-of-loaves.jpeg";
 
 interface Props {
   locale: string;
@@ -16,31 +16,23 @@ const { locale } = Astro.props as Props;
 const t = useTranslations(locale);
 ---
 
-<div role="banner" class="hero relative flex min-h-svh w-full flex-col items-center justify-center overflow-hidden px-6 pt-40 pb-24">
-  <div class="hero-bg pointer-events-none">
-    <div class="glow"></div>
-  </div>
+<div role="banner" class="hero relative w-full">
+  <Image src={heroLoaves} alt="A pile of freshly baked sourdough loaves cooling on a wire rack" widths={[640, 960, 1280, 1920, 2560]} sizes="100vw" format="webp" loading="eager" fetchpriority="high" decoding="async" class="hero-photo block w-full object-cover" />
 
-  <div class="relative z-10 flex w-full max-w-6xl flex-col gap-12 lg:grid lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-14">
-    <div class="flex flex-col items-center gap-6 text-center lg:items-start lg:text-left">
+  <div class="relative z-10 mx-auto -mt-18 w-full max-w-6xl px-4 md:-mt-72 md:px-6">
+    <div class="hero-card flex max-w-2xl flex-col items-start gap-4 rounded-2xl px-6 pt-7 pb-8 md:gap-5 md:p-10">
       {themeConfig.promotions?.heroChip && <HeroChip {locale} />}
 
       <h1 class="hero-title">{t('pages.home.hero-title')}</h1>
       <p class="hero-subline">{t('pages.home.hero-sub-slogan')}</p>
 
-      <div class="flex flex-col gap-10">
-        <div class="mt-1 flex flex-wrap justify-center gap-4 lg:justify-start">
-          <a href={getLocaleUrl('join', locale)} class="btn-primary">{t('labels.get-started')}</a>
-          <a href={getLocaleUrl('menu', locale)} class="hero-btn-secondary group border-primary/30 text-primary-dark hover:border-primary hover:text-primary-darker inline-flex cursor-pointer items-center gap-2 rounded border-2 bg-white/60 px-4 py-2 pr-3 text-base font-semibold whitespace-nowrap no-underline transition-all select-none hover:bg-white">
-            <span>{t('labels.view-menu')}</span>
-            <Icon name="heroicons:arrow-right" class="mr-1 ml-0 h-4 w-4 transition-all duration-200 group-hover:mr-0 group-hover:ml-1" />
-          </a>
-        </div>
+      <div class="mt-1 flex flex-wrap gap-3 md:gap-4">
+        <a href={getLocaleUrl('join', locale)} class="btn-primary">{t('labels.get-started')}</a>
+        <a href={getLocaleUrl('menu', locale)} class="group border-primary/30 text-primary-dark hover:border-primary hover:text-primary-darker inline-flex cursor-pointer items-center gap-2 rounded border-2 bg-white px-4 py-2 pr-3 text-base font-semibold whitespace-nowrap no-underline transition-all select-none">
+          <span>{t('labels.view-menu')}</span>
+          <Icon name="heroicons:arrow-right" class="mr-1 ml-0 h-4 w-4 transition-all duration-200 group-hover:mr-0 group-hover:ml-1" />
+        </a>
       </div>
-    </div>
-
-    <div class="mx-auto w-full max-w-md lg:max-w-none">
-      <Image src={heroSourdough} alt="Classic sourdough boule on a wooden board with a golden, flour-dusted crust" format="webp" loading="eager" decoding="async" class="w-full rounded-3xl border-4 border-white/70 shadow-2xl" />
     </div>
   </div>
 </div>
@@ -50,50 +42,34 @@ const t = useTranslations(locale);
 <style>
   @reference "../../styles/tailwind.config.css";
 
-  .hero {
-    background: linear-gradient(160deg, #f5efe6 0%, #e8dccc 40%, #d4c5b2 100%);
+  /* Phones: a tall photo, capped so the buttons stay on the first screen of short phones. */
+  .hero-photo {
+    height: clamp(16rem, calc(100svh - 22rem), 125vw);
+    object-position: 50% 45%;
   }
 
-  .hero-bg {
-    @apply absolute inset-0 overflow-hidden;
-  }
-
-  .glow {
-    @apply absolute inset-0;
-    background: radial-gradient(ellipse 60% 40% at 30% 35%, rgba(180, 131, 90, 0.12) 0%, transparent 60%), radial-gradient(ellipse 40% 30% at 70% 65%, rgba(92, 58, 42, 0.08) 0%, transparent 55%), radial-gradient(ellipse 50% 50% at 50% 20%, rgba(212, 165, 116, 0.1) 0%, transparent 50%);
-    animation: breathe 12s ease-in-out infinite alternate;
-  }
-
-  @keyframes breathe {
-    0% {
-      opacity: 0.7;
+  @media (min-width: 48rem) {
+    .hero-photo {
+      height: min(74svh, 760px);
+      object-position: 50% 40%;
     }
-    100% {
-      opacity: 1;
-    }
+  }
+
+  .hero-card {
+    background: #f5efe6;
+    box-shadow: 0 10px 30px rgba(92, 58, 42, 0.12);
   }
 
   .hero-title {
-    @apply m-0 leading-[1.08] font-bold tracking-[-0.025em];
-    font-size: clamp(2.4rem, 6vw, 4.8rem);
+    @apply m-0 leading-[1.08] font-bold tracking-[-0.025em] text-balance;
+    font-size: clamp(2rem, 4vw + 0.5rem, 3.4rem);
     color: #5c3a2a;
-    text-shadow: 0 2px 40px rgba(180, 131, 90, 0.15);
   }
 
   .hero-subline {
-    @apply m-0 max-w-[38rem] leading-[1.65];
-    font-size: clamp(1rem, 1.8vw, 1.2rem);
+    @apply m-0 leading-[1.6];
+    font-size: clamp(1rem, 1.4vw, 1.15rem);
     color: #7a5c4a;
-  }
-
-  .hero-btn-secondary {
-    backdrop-filter: blur(4px);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .glow {
-      animation: none;
-    }
   }
 </style>
 

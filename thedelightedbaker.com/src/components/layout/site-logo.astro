@@ -1,0 +1,83 @@
+---
+import { themeConfig } from '~/theme.config';
+import loafIcon from '@images/content/bread-loaf-icon.png';
+
+interface Props {
+  /** Link target. Without it the logo renders as plain decoration (used on the home page header). */
+  href?: string;
+  tabIndex?: number;
+  /** "header": brown on a light background. "footer": light on a dark background. */
+  variant?: 'header' | 'footer';
+}
+
+const { href, tabIndex, variant = 'header' } = Astro.props as Props;
+
+// The icon is a black line drawing; used as a CSS mask so it takes the logo's color.
+const iconStyle = `mask-image: url(${loafIcon.src}); -webkit-mask-image: url(${loafIcon.src});`;
+const Tag = href ? 'a' : 'span';
+---
+
+<Tag href={href} tabindex={href ? tabIndex : undefined} aria-label={href ? themeConfig.name : undefined} aria-hidden={href ? undefined : 'true'} class:list={['site-logo no-underline', `site-logo--${variant}`]}>
+  <span class="site-logo-icon" style={iconStyle} aria-hidden="true"></span>
+  <span class="site-logo-text" aria-hidden="true">
+    <span class="site-logo-name">The Delighted Baker</span>
+    <span class="site-logo-tagline">Artisan Sourdough &amp; Seasonal Bakes</span>
+  </span>
+</Tag>
+
+<style>
+  @reference "../../styles/tailwind.config.css";
+
+  .site-logo {
+    @apply flex w-fit shrink-0 items-center gap-2 select-none sm:gap-2.5;
+  }
+
+  .site-logo-icon {
+    @apply block h-9 w-9 shrink-0 sm:h-11 sm:w-11;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+  }
+
+  .site-logo-text {
+    @apply flex flex-col leading-tight;
+  }
+
+  .site-logo-name {
+    @apply font-display text-lg font-bold whitespace-nowrap sm:text-xl;
+  }
+
+  .site-logo-tagline {
+    @apply font-display text-xs whitespace-nowrap;
+  }
+
+  /* Header: brown on white. */
+  .site-logo--header .site-logo-icon {
+    background-color: #5c3a2a;
+  }
+  .site-logo--header .site-logo-name {
+    color: #5c3a2a;
+  }
+  .site-logo--header .site-logo-tagline {
+    color: #8b5e3c;
+  }
+
+  /* Footer: light on the dark footer, with a little more room. */
+  .site-logo--footer {
+    @apply gap-2.5 sm:gap-3;
+  }
+  .site-logo--footer .site-logo-icon {
+    @apply h-11 w-11 sm:h-12 sm:w-12;
+    background-color: #fafaf9;
+  }
+  .site-logo--footer .site-logo-name {
+    @apply text-xl;
+    color: #fafaf9;
+  }
+  .site-logo--footer .site-logo-tagline {
+    color: #d4a574;
+  }
+</style>

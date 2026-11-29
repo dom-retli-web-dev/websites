@@ -6,7 +6,7 @@ import { Image } from "astro:assets";
 import { useTranslations } from "@utils/i18n";
 import { themeConfig } from '~/theme.config';
 
-import BakerProfile from "@images/baker-profile.jpg";
+import BakerProfile from "@images/content/aubrey.jpg";
 
 const locale = themeConfig.i18n.defaultLocale;
 const t = useTranslations(locale);
@@ -20,30 +20,31 @@ const t = useTranslations(locale);
       <div class="w-full max-w-xs shrink-0 md:max-w-sm">
         <Image
           src={BakerProfile}
-          alt="Portrait of the baker"
+          alt="Aubrey, the baker behind The Delighted Baker"
+          widths={[400, 800, 1170]}
+          sizes="(min-width: 768px) 384px, 320px"
           format="webp"
           loading="eager"
           decoding="async"
-          class="w-full rounded-3xl border-4 border-white/70 shadow-2xl"
+          class="aspect-[4/5] w-full rounded-3xl border-4 border-white/70 object-cover object-[50%_25%] shadow-2xl"
         />
       </div>
 
       <div class="flex flex-col gap-5">
         <div class="flex flex-col gap-2">
-          <h2 class="text-2xl font-bold">The Baker</h2>
-          <p class="text-sm font-semibold tracking-wide text-stone-500 uppercase">Behind The Delighted Baker</p>
+          <h2 class="text-2xl font-bold">Aubrey the Baker</h2>
         </div>
 
         <p class="text-stone-700 dark:text-stone-300">
-          [Placeholder] Hi, I'm the baker behind The Delighted Baker. I started baking sourdough at home as a quiet weekend ritual, and it slowly turned into something I couldn't stop sharing. Today I bake small batches in Michigan with patience, care, and a deep respect for good ingredients.
+          Hi, I'm Aubrey, the baker behind The Delighted Baker. I started baking sourdough at home as a quiet weekend ritual, and it slowly turned into something I couldn't stop sharing. Today I bake small batches in Michigan with patience, care, and a deep respect for good ingredients.
         </p>
 
         <p class="text-stone-700 dark:text-stone-300">
-          [Placeholder] Everything in this bakery is naturally leavened and given the time it needs — no shortcuts, no rushing the dough. I love watching a simple mix of flour, water, and salt become a loaf with real character, and I love even more knowing it lands on your table.
+          Everything in this bakery is naturally leavened and given the time it needs with no shortcuts. I love watching a simple mix of flour, water, and salt become a loaf with real character, and I love even more knowing it lands on your table.
         </p>
 
         <p class="text-stone-700 dark:text-stone-300">
-          [Placeholder] Thank you for supporting small-batch baking. If you'd like to know what's fresh this week, take a look at the weekly menu — and if you have a question, I'm always happy to hear from you.
+          Thank you for supporting small-batch baking. If you'd like to know what's fresh this week, take a look at the weekly menu. If you have a question, I'm always happy to hear from you.
         </p>
       </div>
     </Reveal>

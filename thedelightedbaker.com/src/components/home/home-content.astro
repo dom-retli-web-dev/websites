@@ -6,10 +6,11 @@ import { useTranslations, getLocaleUrl } from "@utils/i18n";
 import { themeConfig } from "~/theme.config";
 
 
-import loafSourdough from "@images/bread/hero-sourdough.jpg";
-import loafCountry from "@images/bread/hero-country-loaf.jpg";
-import loafBatard from "@images/bread/loaf-close-up.jpg";
-import loafSeeded from "@images/bread/loaf-crust.jpg";
+import itemPlain from "@images/bread/crust-close.jpeg";
+import itemSeeded from "@images/bread/seed-loaf-crosssection.jpeg";
+import itemPepperoniCheddar from "@images/bread/loaf-close-up.jpg";
+import itemBagels from "@images/bread/bagels-close.jpeg";
+import itemSweetPotatoCake from "@images/bread/sweet-potato-cake.jpeg";
 
 interface Props {
   locale?: string;
@@ -18,37 +19,43 @@ interface Props {
 const { locale = themeConfig.i18n.defaultLocale } = Astro.props;
 const t = useTranslations(locale);
 
-interface BreadItem {
+interface SignatureItem {
   image: ImageMetadata;
   alt: string;
   titleKey: string;
   textKey: string;
 }
 
-const loaves: BreadItem[] = [
+const items: SignatureItem[] = [
   {
-    image: loafSourdough,
-    alt: "Classic sourdough boule on a wooden board, showing a golden crust and flour-dusted top",
-    titleKey: "loaf-sourdough-title",
-    textKey: "loaf-sourdough-text",
+    image: itemPlain,
+    alt: "Close-up of a plain sourdough loaf with a blistered, golden crust",
+    titleKey: "item-plain-title",
+    textKey: "item-plain-text",
   },
   {
-    image: loafCountry,
-    alt: "Rustic country loaf with a hearty, flour-dusted crust on a linen cloth",
-    titleKey: "loaf-country-title",
-    textKey: "loaf-country-text",
+    image: itemSeeded,
+    alt: "Seeded sourdough loaf cut in half, showing a seed-topped crust and soft crumb",
+    titleKey: "item-seeded-title",
+    textKey: "item-seeded-text",
   },
   {
-    image: loafBatard,
-    alt: "Artisan bâtard loaf with golden-brown crust and soft crumb visible at the cut",
-    titleKey: "loaf-batard-title",
-    textKey: "loaf-batard-text",
+    image: itemPepperoniCheddar,
+    alt: "Round pepperoni cheddar sourdough loaf on a cooling rack, with golden cheese baked into the crust",
+    titleKey: "item-pepperoni-cheddar-title",
+    textKey: "item-pepperoni-cheddar-text",
   },
   {
-    image: loafSeeded,
-    alt: "Seeded boule encrusted with sesame, sunflower, and pumpkin seeds",
-    titleKey: "loaf-seeded-title",
-    textKey: "loaf-seeded-text",
+    image: itemBagels,
+    alt: "Everything bagels cooling on a wire rack, coated in sesame, poppy seeds, and seasoning",
+    titleKey: "item-bagels-title",
+    textKey: "item-bagels-text",
+  },
+  {
+    image: itemSweetPotatoCake,
+    alt: "Sweet potato olive oil cakes in loaf pans, topped with a drizzled chocolate lattice",
+    titleKey: "item-sweet-potato-cake-title",
+    textKey: "item-sweet-potato-cake-text",
   },
 ];
 
@@ -96,17 +103,18 @@ const useCases: UseCase[] = [
           </p>
         </Reveal>
 
-        <ul class="m-0 grid list-none grid-cols-1 gap-6 p-0 sm:grid-cols-2 lg:grid-cols-4">
+        {/* Flex instead of grid so a short last row (5 items) sits centered. */}
+        <ul class="m-0 flex list-none flex-wrap justify-center gap-6 p-0">
           {
-            loaves.map((loaf, i) => (
-              <Reveal as="li" delay={i * 70} from="up" class="m-0">
+            items.map((item, i) => (
+              <Reveal as="li" delay={i * 70} from="up" class="m-0 w-full sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)] xl:w-[calc((100%-6rem)/5)]">
                 <article class="loaf-card group relative flex h-full flex-col overflow-hidden rounded-xl border border-stone-300 bg-white transition-all hover:-translate-y-1 hover:shadow-xl dark:border-stone-700 dark:bg-stone-900">
                   <div class="aspect-[4/5] overflow-hidden">
-                    <Image src={loaf.image} alt={loaf.alt} class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" format="webp" loading={i < 2 ? 'eager' : 'lazy'} decoding="async" />
+                    <Image src={item.image} alt={item.alt} widths={[400, 700, 1000]} sizes="(min-width: 1280px) 240px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" format="webp" loading={i < 2 ? 'eager' : 'lazy'} decoding="async" />
                   </div>
                   <div class="flex flex-col gap-1.5 p-5">
-                    <h3 class="text-lg font-bold">{t(`home-content.${loaf.titleKey}`)}</h3>
-                    <p class="text-sm leading-relaxed text-stone-600 dark:text-stone-300">{t(`home-content.${loaf.textKey}`)}</p>
+                    <h3 class="text-lg font-bold">{t(`home-content.${item.titleKey}`)}</h3>
+                    <p class="text-sm leading-relaxed text-stone-600 dark:text-stone-300">{t(`home-content.${item.textKey}`)}</p>
                   </div>
                 </article>
               </Reveal>
