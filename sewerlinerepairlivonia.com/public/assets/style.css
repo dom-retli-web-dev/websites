@@ -6,14 +6,19 @@
    ========================================================= */
 
 :root {
-  --brand:        #1a56db;   /* {{BRAND_COLOR}} primary brand / links / buttons */
-  --brand-dark:   #1442ad;   /* darker shade for hovers */
-  --ink:          #15212e;   /* body text */
+  /* Brand palette: lake blue, deep navy, copper (the pipe in the logo). */
+  --brand:        #0b6aa8;   /* lake blue: links, logo tile, CTA band */
+  --brand-dark:   #08548a;   /* darker shade for hovers */
+  --navy:         #0f2f4b;   /* wordmark, text on copper buttons */
+  --accent:       #f0913f;   /* copper: call-to-action buttons */
+  --accent-dark:  #e07b27;   /* copper hover */
+  --accent-ink:   #a8561a;   /* copper dark enough for small text on white */
+  --ink:          #142231;   /* body text */
   --ink-soft:     #4a5a6a;   /* secondary text */
-  --line:         #e3e8ee;   /* hairlines / borders */
+  --line:         #e2e8ee;   /* hairlines / borders */
   --bg:           #ffffff;
-  --bg-alt:       #f6f8fa;   /* alternating section background */
-  --bg-dark:      #15212e;   /* footer / dark band */
+  --bg-alt:       #f4f7fa;   /* alternating section background */
+  --bg-dark:      #0f2f4b;   /* footer / dark band */
   --max:          1160px;    /* content max width */
   --radius:       10px;
   --font-head: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
@@ -47,17 +52,17 @@ img { max-width: 100%; height: auto; display: block; }
 /* ---------- buttons ---------- */
 .btn {
   display: inline-block;
-  background: var(--brand);
-  color: #fff;
+  background: var(--accent);
+  color: var(--navy);
   padding: 14px 28px;
   border-radius: var(--radius);
-  font-weight: 600;
+  font-weight: 700;
   font-family: var(--font-body);
   border: none;
   cursor: pointer;
-  transition: background .15s ease;
+  transition: background .15s ease, transform .15s ease;
 }
-.btn:hover { background: var(--brand-dark); text-decoration: none; }
+.btn:hover { background: var(--accent-dark); text-decoration: none; transform: translateY(-1px); }
 .btn--ghost { background: transparent; color: var(--brand); border: 2px solid var(--brand); }
 .btn--ghost:hover { background: var(--brand); color: #fff; }
 .btn--lg { padding: 18px 38px; font-size: 1.05rem; }
@@ -75,6 +80,17 @@ img { max-width: 100%; height: auto; display: block; }
   gap: 20px; padding: 12px 20px; max-width: var(--max); margin: 0 auto;
 }
 .nav__logo img { max-height: 46px; width: auto; }
+
+/* brand lockup: logo tile + two-line wordmark (header and footer) */
+.brand { display: flex; align-items: center; gap: 11px; color: var(--navy); }
+.brand:hover { text-decoration: none; }
+.brand__mark { width: 44px; height: 44px; flex: none; max-height: none; }
+.brand__text { display: flex; flex-direction: column; line-height: 1.05; }
+.brand__name { font-family: var(--font-head); font-weight: 800; font-size: 1.14rem; letter-spacing: -.015em; color: var(--navy); }
+.brand__place { margin-top: 4px; font-size: .68rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--accent-ink); }
+.site-footer .brand { margin-bottom: 16px; }
+.site-footer .brand__name { color: #fff; }
+.site-footer .brand__place { color: var(--accent); }
 .nav__links { display: flex; align-items: center; gap: 22px; list-style: none; }
 .nav__links a { color: var(--ink); font-weight: 500; font-size: .97rem; }
 .nav__links a:hover { color: var(--brand); text-decoration: none; }
@@ -98,10 +114,10 @@ img { max-width: 100%; height: auto; display: block; }
 .dropdown a:hover { background: var(--bg-alt); }
 
 .nav__call {
-  background: var(--brand); color: #fff !important;
-  padding: 10px 18px; border-radius: var(--radius); font-weight: 600;
+  background: var(--accent); color: var(--navy) !important;
+  padding: 10px 18px; border-radius: var(--radius); font-weight: 700;
 }
-.nav__call:hover { background: var(--brand-dark); text-decoration: none; }
+.nav__call:hover { background: var(--accent-dark); text-decoration: none; }
 
 /* mobile nav toggle */
 .nav__toggle { display: none; background: none; border: 0; font-size: 1.6rem; cursor: pointer; color: var(--ink); }
@@ -119,9 +135,12 @@ img { max-width: 100%; height: auto; display: block; }
 .hero { position: relative; color: #fff; }
 .hero__media { position: absolute; inset: 0; z-index: 0; }
 .hero__media img { width: 100%; height: 100%; object-fit: cover; }
-.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(21,33,46,.55), rgba(21,33,46,.78)); z-index: 1; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,47,75,.92) 0%, rgba(15,47,75,.72) 55%, rgba(15,47,75,.45) 100%); z-index: 1; }
 .hero__inner { position: relative; z-index: 2; max-width: var(--max); margin: 0 auto; padding: 90px 20px; }
-.hero__eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: .85rem; font-weight: 600; opacity: .9; }
+.hero .hero__eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .82rem; font-weight: 700; color: var(--accent); }
+.hero__points { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 22px; list-style: none; font-size: .95rem; font-weight: 600; color: rgba(255,255,255,.92); }
+.hero__points li { display: flex; align-items: center; gap: 8px; }
+.hero__points li::before { content: ""; width: 18px; height: 18px; flex: none; border-radius: 50%; background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%230f2f4b' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat; }
 .hero h1 { color: #fff; margin: 10px 0 16px; max-width: 18ch; }
 .hero p { color: rgba(255,255,255,.9); font-size: 1.15rem; max-width: 46ch; }
 .hero__cta { margin-top: 26px; display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
@@ -182,11 +201,9 @@ tr:last-child td { border-bottom: 0; }
 .faq details > p { padding-bottom: 16px; margin-bottom: 0; }
 
 /* CTA band */
-.cta-band { background: var(--brand); color: #fff; text-align: center; padding: 56px 20px; }
+.cta-band { background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 100%); color: #fff; text-align: center; padding: 60px 20px; }
 .cta-band h2 { color: #fff; }
 .cta-band p { color: rgba(255,255,255,.9); }
-.cta-band .btn { background: #fff; color: var(--brand); }
-.cta-band .btn:hover { background: #f0f3f7; }
 
 /* ---------- estimate / contact form ---------- */
 .form-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; }
