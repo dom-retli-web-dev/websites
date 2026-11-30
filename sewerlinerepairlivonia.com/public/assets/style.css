@@ -228,3 +228,6 @@ tr:last-child td { border-bottom: 0; }
 
 /* phone link — class is a stable hook for WhatConverts dynamic number insertion */
 .wc-phone { font-weight: 700; }
+
+/* Portrait photos in full-width image sections: no wider than the photo itself. */
+.img-portrait { max-width: 520px; margin: 0 auto; display: block; }
