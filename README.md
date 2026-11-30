@@ -8,6 +8,7 @@ deploys only the sites whose folders changed, via GitHub Actions
 | --- | --- | --- |
 | `thedelightedbaker.com/` | `the-delighted-baker` | Astro (server rendering, KV storage) |
 | `basementwaterproofingakronohio.com/` | `basement-waterproofing-akron-ohio` | Plain static files in `public/` |
+| `sewerlinerepairlivonia.com/` | `sewer-line-repair-livonia` | Plain static files in `public/` |
 
 ## How deploys work
 
