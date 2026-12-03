@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "bathroom remodel",
+    "location": "Livonia, Michigan",
+    "locationLabel": "Livonia, Michigan, USA",
+    "locationCode": 1019419
+  },
+  "fetchedAt": "2026-12-03T11:22:10",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/bathroom-remodel-livonia-michigan",
+  "report": {
+    "slug": "bathroom-remodel-livonia-michigan",
+    "niche": "bathroom remodel",
+    "locationName": "Livonia,Michigan,United States",
+    "locationCode": 1019419,
+    "overall": 75,
+    "grade": "B",
+    "factors": {
+      "demand": {
+        "grade": "D",
+        "label": "Local demand",
+        "score": 50
+      },
+      "ticket": {
+        "grade": "A",
+        "label": "Ticket price",
+        "score": 90
+      },
+      "mapPack": {
+        "grade": "B",
+        "label": "Map pack opportunity",
+        "score": 80
+      },
+      "competition": {
+        "grade": "B",
+        "label": "Competition",
+        "score": 76
+      }
+    },
+    "createdAt": "2026-12-02T22:57:20.128Z",
+    "locked": false,
+    "verdict": "A typical bathroom remodel job runs about $8,000 to $25,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $165 to $415 each. Search demand is on the lighter side at around 50 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Livonia is showing, and the weakest business in it only has 98 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "money": {
+        "basis": "industry",
+        "jobValueLow": 8000,
+        "jobValueHigh": 25000,
+        "leadValueLow": 165,
+        "leadValueHigh": 415,
+        "matchedService": "bathroom remodel"
+      },
+      "adHeat": 0.2,
+      "avgCpc": 25.5,
+      "topBid": 65.57,
+      "keywords": [
+        {
+          "cpc": 25.5,
+          "volume": 50,
+          "keyword": "bathroom remodel livonia"
+        },
+        {
+          "cpc": null,
+          "volume": 0,
+          "keyword": "livonia bathroom remodel"
+        }
+      ],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 69,
+      "totalVolume": 50,
+      "directoryCount": 0,
+      "noWebsiteCount": 1,
+      "packAvgReviews": 144,
+      "packBusinesses": [
+        {
+          "title": "Kaja Construction LLC",
+          "rating": 4.9,
+          "reviews": 158,
+          "hasWebsite": true
+        },
+        {
+          "title": "Five Star Bath Solutions of Livonia",
+          "rating": 4.7,
+          "reviews": 98,
+          "hasWebsite": false
+        },
+        {
+          "title": "APS Residential Services",
+          "rating": 4.7,
+          "reviews": 175,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 175,
+      "weakestReviews": 98,
+      "packFromDesktop": false,
+      "usedCityFallback": false
+    }
+  }
+}

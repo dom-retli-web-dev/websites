@@ -1,0 +1,80 @@
+{
+  "query": {
+    "niche": "basement waterproofing",
+    "location": "Akron, Ohio",
+    "locationLabel": "Akron, Ohio, USA",
+    "locationCode": 1023522
+  },
+  "fetchedAt": "2026-12-03T11:22:18",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/basement-waterproofing-akron-ohio",
+  "report": {
+    "slug": "basement-waterproofing-akron-ohio",
+    "niche": "basement waterproofing",
+    "locationName": "Akron,Ohio,United States",
+    "locationCode": 1023522,
+    "overall": 80,
+    "grade": "B",
+    "factors": {
+      "demand": {
+        "grade": "C",
+        "label": "Local demand",
+        "score": 60
+      },
+      "ticket": {
+        "grade": "B",
+        "label": "Ticket price",
+        "score": 82
+      },
+      "mapPack": {
+        "grade": "A",
+        "label": "Map pack opportunity",
+        "score": 95
+      },
+      "competition": {
+        "grade": "B",
+        "label": "Competition",
+        "score": 84
+      }
+    },
+    "createdAt": "2026-11-05T17:16:42.254Z",
+    "locked": false,
+    "verdict": "A typical basement waterproofing job runs about $3,000 to $10,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $65 to $165 each. Demand is moderate at about 180 monthly searches. There is a pie here, just not a huge one. Best part: no map pack showed up for this search. No Google 3-pack means nothing is splitting the clicks, so a focused site can own the top of the results outright. That is exactly the setup I want to see. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "money": {
+        "basis": "industry",
+        "jobValueLow": 3000,
+        "jobValueHigh": 10000,
+        "leadValueLow": 65,
+        "leadValueHigh": 165,
+        "matchedService": "basement waterproofing"
+      },
+      "adHeat": 0.9,
+      "avgCpc": 60.15,
+      "topBid": 85.18,
+      "keywords": [
+        {
+          "cpc": 63.28,
+          "volume": 90,
+          "keyword": "akron basement waterproofing"
+        },
+        {
+          "cpc": 57.01,
+          "volume": 90,
+          "keyword": "basement waterproofing akron"
+        }
+      ],
+      "adsOnPage": 0,
+      "packCount": 0,
+      "avgCompIdx": 56,
+      "totalVolume": 180,
+      "directoryCount": 0,
+      "noWebsiteCount": 0,
+      "packAvgReviews": null,
+      "packBusinesses": [],
+      "packMaxReviews": null,
+      "weakestReviews": null,
+      "usedCityFallback": false
+    }
+  }
+}

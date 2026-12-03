@@ -1,0 +1,7 @@
+# Default batch for niche_check.py. Run it with: python3 tools/niche-check/niche_check.py --batch
+# One search per row: niche, then location. Quotes around the location are optional.
+# Lines starting with # are skipped, so put # in front of a row to leave it out.
+niche,location
+bathroom remodel,"Livonia, Michigan"
+sewer line repair,"Livonia, Michigan"
+basement waterproofing,"Akron, Ohio"

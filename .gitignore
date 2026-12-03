@@ -6,6 +6,7 @@ dist/
 # Local secrets
 .dev.vars
 .env*
+tools/niche-check/.session-cookies.txt
 
 # OS / tooling
 .DS_Store
