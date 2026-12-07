@@ -50,6 +50,18 @@ workflow runs on `main` can read it.
    `www.` + the domain to the shared redirect Worker (see below). Don't add a `www` DNS record
    or redirect rule in the dashboard: an existing `www` record blocks the attach.
 
+Once the site is live, once per domain:
+
+- [ ] **Cloudflare → SSL/TLS → Edge Certificates:** check **Always Use HTTPS** is on. It is what
+      301-redirects `http://` to `https://`.
+- [ ] **Google Search Console:** add the site as a **Domain** property, not a URL-prefix one, so it
+      covers `http`, `https` and `www` together. Verify it through Cloudflare when offered. Submit
+      `https://example.com/sitemap.xml`.
+- [ ] **Ignore "Page with redirect"** in Search Console for the `http://` and `www.` URLs. Those
+      redirect to the real pages on purpose and are never indexed themselves.
+- [ ] **Optional, Cloudflare → Email → DMARC Management:** mark the domain as not sending email.
+      It adds SPF and DMARC records so mail servers reject anyone faking mail from the domain.
+
 ## www redirects
 
 `tools/www-redirect/` is one Worker, `www-redirects`, that answers `www.` for every site and
