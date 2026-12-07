@@ -41,7 +41,8 @@ def parse_jsonc(text):
     return json.loads(text)
 
 
-def main():
+def site_domains():
+    """Every custom domain the sites serve: their wrangler configs' routes, plus DASHBOARD_DOMAINS."""
     served = {d.strip().lower() for d in DASHBOARD_DOMAINS}
     for path in sorted(ROOT.glob("*/wrangler.json*")):
         try:
@@ -53,7 +54,11 @@ def main():
                 served.add(route["pattern"].strip().lower())
     for path in ROOT.glob("*/wrangler.toml"):
         print(f"Skipping {path.relative_to(ROOT)}: only wrangler.json/.jsonc are read.")
+    return served
 
+
+def main():
+    served = site_domains()
     www = sorted("www." + d for d in served if not d.startswith("www.") and "www." + d not in served)
 
     OUT.write_text(json.dumps({

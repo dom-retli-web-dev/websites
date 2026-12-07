@@ -28,8 +28,10 @@ push deploys twice.
 ## One-time setup
 
 1. **Cloudflare API token:** dashboard → profile icon → **My Profile** → **API Tokens** →
-   **Create Token** → template **Edit Cloudflare Workers**. Account resources: your account.
-   Zone resources: **All zones** (so new domains work without editing the token).
+   **Create Token** → template **Edit Cloudflare Workers**. Add two permissions to it:
+   **Zone → Zone → Read** and **Zone → Zone Settings → Edit** (for Always Use HTTPS, see below).
+   Account resources: your account. Zone resources: **All zones** (so new domains work without
+   editing the token).
 2. **Cloudflare account ID:** dashboard → **Workers & Pages** → shown in the right sidebar
    (or in the dashboard URL after `dash.cloudflare.com/`).
 3. **GitHub environment:** repo → **Settings** → **Environments** → **New environment** →
@@ -47,14 +49,13 @@ workflow runs on `main` can read it.
 2. Create a sibling folder named after the domain, e.g. `example.com/`.
 3. Static site: put the files in `example.com/public/`, copy
    `basementwaterproofingakronohio.com/wrangler.jsonc`, and change `name` and the `routes` pattern.
-4. Push to `main`. The workflow creates the Worker and attaches the domain, and also attaches
-   `www.` + the domain to the shared redirect Worker (see below). Don't add a `www` DNS record
-   or redirect rule in the dashboard: an existing `www` record blocks the attach.
+4. Push to `main`. The workflow creates the Worker and attaches the domain, attaches
+   `www.` + the domain to the shared redirect Worker, and turns on Always Use HTTPS (see below).
+   Don't add a `www` DNS record or redirect rule in the dashboard: an existing `www` record blocks
+   the attach.
 
 Once the site is live, once per domain:
 
-- [ ] **Cloudflare → SSL/TLS → Edge Certificates:** check **Always Use HTTPS** is on. It is what
-      301-redirects `http://` to `https://`.
 - [ ] **Google Search Console:** add the site as a **Domain** property, not a URL-prefix one, so it
       covers `http`, `https` and `www` together. Verify it through Cloudflare when offered. Submit
       `https://example.com/sitemap.xml`.
@@ -62,6 +63,7 @@ Once the site is live, once per domain:
       redirect to the real pages on purpose and are never indexed themselves.
 - [ ] **Optional, Cloudflare → Email → DMARC Management:** mark the domain as not sending email.
       It adds SPF and DMARC records so mail servers reject anyone faking mail from the domain.
+      Not for `roccoboni.com`: its contact form sends email from the domain.
 
 ## www redirects
 
@@ -75,6 +77,14 @@ its `wrangler.jsonc` has no `routes`; it is listed in `DASHBOARD_DOMAINS` in `ma
 instead.
 
 To see which names it would attach: `python3 tools/www-redirect/make_config.py`.
+
+## Always Use HTTPS
+
+The same domains get Cloudflare's **Always Use HTTPS** zone setting, which 301-redirects `http://`
+to `https://`. The workflow's **Turn on Always Use HTTPS** job runs
+`tools/www-redirect/always_https.py` whenever the www redirects are redeployed. It only changes
+zones where the setting is off. If the job fails with HTTP 403, the API token is missing the two
+Zone permissions in **One-time setup**.
 
 ## Deploying from your own computer
 

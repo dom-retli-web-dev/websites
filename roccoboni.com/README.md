@@ -27,8 +27,8 @@ repo is public. Bots that fill in the hidden `company` field are told it worked 
    `npx wrangler secret put CONTACT_TO`.) Deploys keep it.
 5. **Test:** send a message from the live site and check it arrives, and that Reply goes to the sender.
 
-Then the usual once-per-domain checklist in the main README (Always Use HTTPS, Search Console,
-sitemap at `https://roccoboni.com/sitemap.xml`).
+Then the usual once-per-domain checklist in the main README (Search Console, sitemap at
+`https://roccoboni.com/sitemap.xml`). Skip its DMARC "not sending email" step: this site sends.
 
 ## Still to fill in
 

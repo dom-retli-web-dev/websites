@@ -3,10 +3,12 @@
 # A "site" is any top-level folder with a wrangler.jsonc (or wrangler.json / wrangler.toml).
 # On a push to main, only the sites whose folders changed are deployed.
 # Run it by hand from the Actions tab to redeploy one site, or "all".
-# A shared Worker (tools/www-redirect) sends www.<domain> to <domain> for every site.
+# A shared Worker (tools/www-redirect) sends www.<domain> to <domain> for every site,
+# and every site's zone gets "Always Use HTTPS" turned on (http:// -> https://).
 #
 # Needs a GitHub environment named "production" holding two secrets:
-#   CLOUDFLARE_API_TOKEN   (Cloudflare "Edit Cloudflare Workers" token)
+#   CLOUDFLARE_API_TOKEN   (Cloudflare "Edit Cloudflare Workers" token, plus the Zone
+#                           permissions "Zone: Read" and "Zone Settings: Edit")
 #   CLOUDFLARE_ACCOUNT_ID
 # See README.md for setup.
 
@@ -31,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       sites: ${{ steps.find.outputs.sites }}
-      www: ${{ steps.find.outputs.www }}
+      domains: ${{ steps.find.outputs.domains }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -73,16 +75,16 @@ jobs:
           echo "Sites to deploy: $json"
           echo "sites=$json" >> "$GITHUB_OUTPUT"
 
-          # The www redirects follow the sites' domains: redeploy them when a site's
-          # wrangler config or the redirect Worker changes, and on every manual or full run.
-          www=true
+          # The www redirects and Always Use HTTPS follow the sites' domains: redo them when
+          # a site's wrangler config or tools/www-redirect changes, and on every manual or full run.
+          domains=true
           if [ -n "${files+set}" ] && ! grep -qE \
               '^[^/]+/wrangler\.(jsonc?|toml)$|^tools/www-redirect/|^\.github/workflows/deploy\.yml$' \
               <<< "$files"; then
-            www=false
+            domains=false
           fi
-          echo "Redeploy www redirects: $www"
-          echo "www=$www" >> "$GITHUB_OUTPUT"
+          echo "Redo www redirects and Always Use HTTPS: $domains"
+          echo "domains=$domains" >> "$GITHUB_OUTPUT"
 
   deploy:
     name: Deploy ${{ matrix.site }}
@@ -156,7 +158,7 @@ jobs:
   www-redirects:
     name: Redirect www to each site's domain
     needs: detect
-    if: needs.detect.outputs.www == 'true'
+    if: needs.detect.outputs.domains == 'true'
     runs-on: ubuntu-latest
     environment: production
     concurrency:
@@ -186,3 +188,22 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx --yes wrangler@4 deploy --config wrangler.generated.json
+
+  always-https:
+    name: Turn on Always Use HTTPS
+    needs: detect
+    if: needs.detect.outputs.domains == 'true'
+    runs-on: ubuntu-latest
+    environment: production
+    defaults:
+      run:
+        working-directory: tools/www-redirect
+    steps:
+      - uses: actions/checkout@v5
+
+      # Same domains as the www redirects. Only zones where the setting is off are changed.
+      - name: Turn on Always Use HTTPS in each site's zone
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python3 always_https.py
