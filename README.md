@@ -46,7 +46,20 @@ workflow runs on `main` can read it.
 2. Create a sibling folder named after the domain, e.g. `example.com/`.
 3. Static site: put the files in `example.com/public/`, copy
    `basementwaterproofingakronohio.com/wrangler.jsonc`, and change `name` and the `routes` pattern.
-4. Push to `main`. The workflow creates the Worker and attaches the domain.
+4. Push to `main`. The workflow creates the Worker and attaches the domain, and also attaches
+   `www.` + the domain to the shared redirect Worker (see below). Don't add a `www` DNS record
+   or redirect rule in the dashboard: an existing `www` record blocks the attach.
+
+## www redirects
+
+`tools/www-redirect/` is one Worker, `www-redirects`, that answers `www.` for every site and
+301-redirects it to the bare domain, keeping the path and query (`www.example.com/faq` →
+`https://example.com/faq`). Its domain list is not kept anywhere: on each deploy
+`make_config.py` reads every custom domain under `routes` in the sites' `wrangler.jsonc` files
+and adds `www.` in front. The workflow redeploys it when a site's `wrangler.jsonc` changes, when
+the Worker changes, and on every manual run. Sites with no `routes` (the baker) are skipped.
+
+To see which names it would attach: `python3 tools/www-redirect/make_config.py`.
 
 ## Deploying from your own computer
 

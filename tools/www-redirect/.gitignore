@@ -1,0 +1,3 @@
+# Written by make_config.py at deploy time.
+wrangler.generated.json
+.wrangler/
