@@ -1,0 +1,28 @@
+# One row per LeadSmart offer.
+# search_phrase: what to type into the niche checker for this offer (the city is added for you).
+# pays_on: call = paid for a qualified call; appointment = paid only when a job is booked.
+#          Leave blank if you don't know yet. Check the offer terms in your LeadSmart account.
+# include: no = never shortlist this offer (e.g. a vertical you won't build sites for).
+offer,search_phrase,pays_on,include
+Bath Remodeling,bathroom remodel,,yes
+Biohazard,biohazard cleanup,,yes
+Decking Variable Rate,deck builder,,yes
+Fire Damage,fire damage restoration,,yes
+Foundation Repair,foundation repair,,yes
+Garage Door - Nationwide up to $80,garage door repair,,yes
+Kitchen Remodeling,kitchen remodel,,yes
+Main Appliance Repair - Nationwide - Variable Rate,appliance repair,,yes
+Main Electrician - Nationwide - Variable Rate,electrician,,yes
+Main Gutters - Nationwide - Variable Rate - Install only,gutter installation,,yes
+Main HVAC - Nationwide - Variable Rate,hvac repair,,yes
+Main Pest Control - Nationwide - Variable Rate,pest control,,yes
+Main Plumbing - Nationwide - Variable Rate,plumber,,yes
+Main Roofing - Nationwide - Variable Rate,roofing contractor,,yes
+Mold Removal,mold removal,,yes
+Painting,house painters,,yes
+Pool Services,pool service,,yes
+Siding Services - Up to $120,siding contractor,,yes
+Solar Inbound - Variable Rate,solar panel installation,,yes
+Water Damage Removal,water damage restoration,,yes
+Waterproofing,basement waterproofing,,yes
+Windows,window replacement,,yes

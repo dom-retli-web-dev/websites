@@ -7,6 +7,10 @@ dist/
 .dev.vars
 .env*
 tools/niche-check/.session-cookies.txt
+# LeadSmart exports: third-party data, ~23 MB, replaced daily
+tools/niche-check/leadsmart/
+# GeoNames zip code list, downloaded by leadsmart.py --get-zip-database
+tools/niche-check/zipcodes/
 
 # OS / tooling
 .DS_Store
