@@ -9,6 +9,7 @@ deploys only the sites whose folders changed, via GitHub Actions
 | `thedelightedbaker.com/` | `the-delighted-baker` | Astro (server rendering, KV storage) |
 | `basementwaterproofingakronohio.com/` | `basement-waterproofing-akron-ohio` | Plain static files in `public/` |
 | `sewerlinerepairlivonia.com/` | `sewer-line-repair-livonia` | Plain static files in `public/` |
+| `roccoboni.com/` | `rocco-boni` | Static files in `public/`, plus a Worker for the contact form |
 
 ## How deploys work
 
@@ -98,3 +99,5 @@ cd basementwaterproofingakronohio.com && npx wrangler deploy
 - `basementwaterproofingakronohio.com/public/.htaccess` is only for Apache hosting. `.assetsignore`
   keeps it off Cloudflare; `html_handling` in `wrangler.jsonc` does the same job.
 - Forms on the basement site post to Formspree, so that site needs no server code.
+- `roccoboni.com`'s contact form is sent by its own Worker through Cloudflare Email Routing, to the
+  address in its `CONTACT_TO` secret. Setup steps are in `roccoboni.com/README.md`.
