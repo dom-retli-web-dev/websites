@@ -11,6 +11,8 @@ tools/niche-check/.session-cookies.txt
 tools/niche-check/leadsmart/
 # GeoNames zip code list, downloaded by leadsmart.py --get-zip-database
 tools/niche-check/zipcodes/
+tools/niche-check/.cache/
+tools/niche-check/queue.tmp
 
 # OS / tooling
 .DS_Store

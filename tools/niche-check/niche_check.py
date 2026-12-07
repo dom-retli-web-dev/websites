@@ -103,9 +103,13 @@ class Client:
             raise ToolError(body.get("error") or f"That code did not work (HTTP {status}).")
         self.save()
 
-    def find_location(self, query: str) -> dict:
+    def locations(self, query: str) -> list[dict]:
+        """The tool's location matches for a city or zip, best first."""
         _, body = self._json("GET", "/api/locations?" + urlencode({"q": query}))
-        locations = body.get("locations") or []
+        return body.get("locations") or []
+
+    def find_location(self, query: str) -> dict:
+        locations = self.locations(query)
         if not locations:
             raise ToolError(f'No location matched "{query}". Try "City, State".')
         return locations[0]
@@ -382,9 +386,29 @@ def append_summary(out_dir: Path, row: dict) -> None:
 
 
 # ------------------------------------------------------------------------ run
+def report_stem(niche: str, location_name: str) -> str:
+    """File name (without extension) a report is saved under."""
+    return f"{slugify(niche)}__{slugify(place_of(location_name))}"
+
+
 def run_one(client: Client, niche: str, location: str, out_dir: Path,
-            want_subniches: bool, want_screenshot: bool) -> dict:
-    loc = client.find_location(location)
+            want_subniches: bool, want_screenshot: bool,
+            loc: dict | None = None, reuse_this_month: bool = False) -> dict:
+    """Score one niche and save its report. Pass `loc` (a /api/locations entry) to skip the
+    location lookup. With reuse_this_month, a report already saved this month is returned
+    instead of running the check again. The result's "file" is the saved report's name."""
+    loc = loc or client.find_location(location)
+    stem = report_stem(niche, loc["name"])
+    saved = out_dir / f"{stem}.json"
+    if reuse_this_month and saved.exists():
+        previous = json.loads(saved.read_text())
+        if previous.get("fetchedAt", "")[:7] == datetime.now().strftime("%Y-%m"):
+            print(f'"{niche}" in {loc["label"]}: already checked this month, reusing it')
+            print(summary_line(previous))
+            previous["file"] = stem
+            previous["reused"] = True
+            return previous
+
     print(f'Scoring "{niche}" in {loc["label"]} ...', flush=True)
     body = client.validate(niche, loc["code"])
     report = body["report"]
@@ -398,7 +422,6 @@ def run_one(client: Client, niche: str, location: str, out_dir: Path,
         "report": report,
     }
 
-    stem = f"{slugify(niche)}__{slugify(place_of(report.get('locationName') or loc['label']))}"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     if want_subniches and not report.get("locked"):
@@ -417,6 +440,7 @@ def run_one(client: Client, niche: str, location: str, out_dir: Path,
 
     print(summary_line(result))
     print(f"  saved {out_dir / stem}.md")
+    result["file"] = stem
     return result
 
 

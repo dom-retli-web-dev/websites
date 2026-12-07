@@ -1,8 +1,14 @@
 #!/usr/bin/env python3
-"""Load a LeadSmart coverage export, fill in missing cities, and roll zips up to cities.
+"""Download LeadSmart's coverage export, fill in missing cities, and roll zips up to cities.
 
-LeadSmart's export (https://affiliate-bid-coverage.leadsmartinc.com, "Export CSV") has one row
-per zip x offer. About 1 in 9 rows has a zip but no city. Cities are filled in this order:
+--download fetches the same data as the "Export CSV" button on
+https://affiliate-bid-coverage.leadsmartinc.com, the same way the button does: the page's own
+database queries, one offer at a time, 1,000 rows per request. It adds two columns the button
+leaves out: offer_key, and pays_on ("appointment" for offers LeadSmart groups under
+"CPL Call (Pay on Appointment)", "call" for its "Main" group).
+
+The export has one row per zip x offer. About 1 in 9 rows has a zip but no city. Cities are
+filled in this order:
 
   1. the row's own city and state
   2. the city another row in the same export gives for that zip
@@ -11,6 +17,7 @@ per zip x offer. About 1 in 9 rows has a zip but no city. Cities are filled in t
 Rows that still have no city are kept, listed under their zip, so nothing is dropped.
 
 Examples:
+  python3 leadsmart.py --download               # today's export into leadsmart/
   python3 leadsmart.py                          # newest leadsmart/coverage-*.csv
   python3 leadsmart.py leadsmart/coverage-2026-12-03.csv
   python3 leadsmart.py --get-zip-database       # download the GeoNames list once
@@ -20,19 +27,32 @@ from __future__ import annotations
 
 import argparse
 import csv
+import http.client
 import io
+import json
 import re
 import statistics
 import sys
+import time
 import zipfile
 from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 HERE = Path(__file__).resolve().parent
 LEADSMART_DIR = HERE / "leadsmart"
 ZIP_DB = HERE / "zipcodes" / "US.zip"
 ZIP_DB_URL = "https://download.geonames.org/export/zip/US.zip"
+
+COVERAGE_SITE = "https://affiliate-bid-coverage.leadsmartinc.com"
+USER_AGENT = "niche-check-script/1.0"
+# Offer groups the main coverage page leaves out (they have their own pages).
+EXCLUDED_GROUPS = {"legal", "facebook marketplace"}
+PEST_CONTROL_RANGE = "$1–$75"  # the page shows this instead of a number for pest control
+EXPORT_FIELDS = ["zip", "city", "state", "ringba_offer_name", "top_payout", "last_updated",
+                 "offer_key", "pays_on"]
 
 SOURCE_LEADSMART = "leadsmart"
 SOURCE_SAME_FILE = "same zip, other row"
@@ -43,16 +63,150 @@ SOURCE_NONE = "not found"
 def newest_export(folder: Path = LEADSMART_DIR) -> Path:
     files = sorted(folder.glob("coverage-*.csv"))
     if not files:
-        sys.exit(f"No coverage-*.csv in {folder}. Export it from LeadSmart and put it there.")
+        sys.exit(f"No coverage-*.csv in {folder}. Run `python3 leadsmart.py --download`.")
     return files[-1]  # names carry the date, so the last one is the newest
 
 
+# ------------------------------------------------------------------ download
+def _http(url: str, headers: dict | None = None, data: bytes | None = None, tries: int = 5) -> bytes:
+    """GET (or POST with data), retrying replies that get cut off or fail on the server side."""
+    hdrs = {"User-Agent": USER_AGENT, "Accept-Encoding": "identity", **(headers or {})}
+    for attempt in range(tries):
+        try:
+            with urlopen(Request(url, data=data, headers=hdrs), timeout=90) as resp:
+                return resp.read()
+        except HTTPError as e:
+            if e.code < 500 or attempt == tries - 1:
+                raise
+        except (http.client.IncompleteRead, URLError, ConnectionError, TimeoutError):
+            if attempt == tries - 1:
+                raise
+        time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError("unreachable")
+
+
+class CoverageApi:
+    """The database behind LeadSmart's coverage page. The address and the public read-only key
+    are read from the page's own script each time, so a change on their side is picked up."""
+
+    def __init__(self) -> None:
+        html = _http(COVERAGE_SITE + "/").decode("utf-8", "replace")
+        scripts = re.findall(r'src="(/assets/[^"]+\.js)"', html)
+        for path in scripts:
+            js = _http(COVERAGE_SITE + path).decode("utf-8", "replace")
+            base = re.search(r'"(https://[\w.-]+\.(?:lovable\.cloud|supabase\.co))"', js)
+            key = re.search(r'"(sb_publishable_[\w-]+|eyJ[\w-]+\.[\w-]+\.[\w-]+)"', js)
+            if base and key:
+                self.base, self.key = base.group(1), key.group(1)
+                return
+        raise RuntimeError("Could not find the coverage page's data address. The page may have changed.")
+
+    def _rest(self, path: str, params: dict | None = None, body: dict | None = None):
+        url = f"{self.base}/rest/v1/{path}" + (f"?{urlencode(params)}" if params else "")
+        headers = {"apikey": self.key, "Authorization": f"Bearer {self.key}",
+                   "Accept": "application/json", "Content-Type": "application/json"}
+        data = json.dumps(body).encode() if body is not None else None
+        return json.loads(_http(url, headers, data))
+
+    def last_sync(self) -> dict | None:
+        rows = self._rest("rpc/get_last_sync", body={})
+        return rows[0] if rows else None
+
+    def offers(self) -> list[dict]:
+        """The offers the coverage page lists, as the page picks them: enabled, not legal or
+        Facebook Marketplace, first entry per offer key."""
+        rows = self._rest("verticals", {
+            "select": "slug,name,enabled,sort_order,group_label,offer_key,offer_name,offer_group",
+            "order": "sort_order"})
+        out = {}
+        for v in rows:
+            if not v.get("enabled"):
+                continue
+            key = v.get("offer_key") or v.get("slug")
+            group = v.get("offer_group") or v.get("group_label") or "Other"
+            if group.lower() in EXCLUDED_GROUPS or key in out:
+                continue
+            out[key] = {"key": key, "name": v.get("offer_name") or v.get("name"), "group": group,
+                        "pays_on": "appointment" if "appointment" in group.lower() else "call"}
+        return list(out.values())
+
+    def bids(self, offer_key: str, page: int = 1000) -> list[dict]:
+        rows, last_zip = [], ""
+        while True:
+            params = {"select": "zip,city,state,offer_key,offer_name,top_payout,last_updated",
+                      "offer_key": f"eq.{offer_key}", "order": "zip.asc", "limit": str(page)}
+            if last_zip:
+                params["zip"] = f"gt.{last_zip}"
+            batch = self._rest("offer_bids", params)
+            rows.extend(batch)
+            if len(batch) < page:
+                return rows
+            last_zip = batch[-1]["zip"]
+
+
+def clean_offer_name(name: str) -> str:
+    """The page drops the word CPL from offer names; so do we, so names match offers.csv."""
+    return " ".join(w for w in name.split() if w.upper() != "CPL").strip()
+
+
+def download_export(folder: Path = LEADSMART_DIR, force: bool = False) -> Path | None:
+    """Save today's LeadSmart coverage as coverage-<date of LeadSmart's last refresh>.csv.
+    Returns the file, or None when LeadSmart is refreshing right now."""
+    api = CoverageApi()
+    sync = api.last_sync() or {}
+    if sync.get("status") == "running":
+        print("LeadSmart is refreshing its payouts right now (it starts at 8am Central). Try again shortly.")
+        return None
+    refreshed = (sync.get("finished_at") or sync.get("started_at") or "")[:10]
+    if not refreshed:
+        refreshed = time.strftime("%Y-%m-%d")
+    out = folder / f"coverage-{refreshed}.csv"
+    if out.exists() and not force:
+        print(f"{out.name} is already downloaded (LeadSmart last refreshed {refreshed}).")
+        return out
+    if sync.get("status") and sync["status"] != "completed":
+        print(f"Note: LeadSmart's last refresh finished as '{sync['status']}', so some offers may "
+              f"still show older payouts.")
+
+    offers = api.offers()
+    pays_on = {o["key"]: o["pays_on"] for o in offers}
+    rows = []
+    for o in offers:
+        got = api.bids(o["key"])
+        rows.extend(got)
+        print(f"  {clean_offer_name(o['name'])[:50]:50} {len(got):7,} zips  ({o['pays_on']})", flush=True)
+
+    rows.sort(key=lambda r: (r["top_payout"] is None, -(r["top_payout"] or 0), r["zip"], r["offer_key"]))
+    folder.mkdir(parents=True, exist_ok=True)
+    tmp = out.with_suffix(".part")
+    with tmp.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(EXPORT_FIELDS)
+        for r in rows:
+            if r["offer_key"] == "pest-control":
+                payout = PEST_CONTROL_RANGE
+            else:
+                payout = f"{float(r['top_payout']):.2f}" if r["top_payout"] is not None else ""
+            w.writerow([r["zip"], r["city"] or "", r["state"] or "", clean_offer_name(r["offer_name"] or ""),
+                        payout, r["last_updated"] or "", r["offer_key"], pays_on.get(r["offer_key"], "")])
+    tmp.replace(out)
+    print(f"Saved {out.name}: {len(rows):,} rows, {len(offers)} offers.")
+    if len(rows) < 100_000:
+        print("Warning: far fewer rows than usual (about 250,000). LeadSmart may have been mid-refresh; "
+              "rerun with --force later to replace it.")
+    return out
+
+
 def parse_payout(text: str) -> tuple[float | None, bool]:
-    """'497.50' -> (497.5, False); '$1–$75' -> (75.0, True)."""
+    """'497.50' -> (497.5, False). A range counts as its midpoint: '$1–$75' -> (38.0, True).
+    LeadSmart shows a range only where the rate varies (pest control), so the top of the range
+    would overstate it."""
     nums = [float(n) for n in re.findall(r"\d+(?:\.\d+)?", text.replace(",", ""))]
     if not nums:
         return None, False
-    return max(nums), len(nums) > 1
+    if len(nums) > 1:
+        return round((min(nums) + max(nums)) / 2, 2), True
+    return nums[0], False
 
 
 def load_zip_database(path: Path = ZIP_DB) -> dict[str, tuple[str, str]]:
@@ -122,8 +276,8 @@ def city_key(r: dict) -> tuple[str, str]:
 
 
 CITY_FIELDS = [
-    "city", "state", "offer", "payout_typical", "payout_min", "payout_max", "payout_is_range",
-    "zip_count", "zips_city_looked_up", "city_source", "zips", "last_updated",
+    "city", "state", "offer", "pays_on", "payout_typical", "payout_min", "payout_max",
+    "payout_is_range", "zip_count", "zips_city_looked_up", "city_source", "zips", "last_updated",
 ]
 
 
@@ -144,6 +298,8 @@ def roll_up_cities(rows: list[dict]) -> list[dict]:
             "city": named[0]["city"],
             "state": named[0]["state"],
             "offer": offer,
+            # From --download exports; blank in exports saved from the page by hand.
+            "pays_on": Counter(r.get("pays_on") or "" for r in rs).most_common(1)[0][0],
             "payout_typical": round(statistics.median(pays), 2),
             "payout_min": min(pays),
             "payout_max": max(pays),
@@ -162,9 +318,15 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Fill missing cities in a LeadSmart export and roll up to cities.")
     p.add_argument("export", nargs="?", type=Path, help="coverage CSV (default: newest in leadsmart/)")
     p.add_argument("--out", type=Path, help="city CSV to write (default: next to the export)")
+    p.add_argument("--download", action="store_true",
+                   help="download today's coverage from LeadSmart into leadsmart/")
+    p.add_argument("--force", action="store_true", help="with --download: replace today's file")
     p.add_argument("--get-zip-database", action="store_true",
                    help=f"download the GeoNames US postal code list to {ZIP_DB.relative_to(HERE)}")
     args = p.parse_args(argv)
+
+    if args.download:
+        return 0 if download_export(force=args.force) else 1
 
     if args.get_zip_database:
         download_zip_database()
