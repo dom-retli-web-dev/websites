@@ -390,6 +390,11 @@ cite { font-style: italic; }
 }
 .pull footer::before { content: "— "; }
 
+/* the same, on paper (new book) */
+.pull--light { margin: 0 0 2rem; border-left-color: var(--accent); }
+.pull--light p { color: var(--ink); font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.65rem); }
+.pull--light footer { color: var(--accent); }
+
 .praise {
   max-width: 48rem;
   margin-top: clamp(4rem, 8vw, 6.5rem);
@@ -454,6 +459,19 @@ cite { font-style: italic; }
   line-height: 1.4;
   color: var(--cream-muted);
 }
+
+/* the same, on paper, left-aligned in the new book's column */
+.book-praise {
+  margin-top: clamp(2.8rem, 5vw, 3.8rem);
+  padding-top: 2.2rem;
+  border-top: 1px solid var(--rule);
+}
+.endorsement--light { margin: 0; padding-top: 2.4rem; }
+.endorsement--light::before { left: -0.05em; transform: none; color: var(--accent); }
+.endorsement--light blockquote p { color: var(--ink-soft); }
+.endorsement--light figcaption { align-items: flex-start; margin-top: 1.2rem; text-align: left; }
+.endorsement--light .endorsement__name { color: var(--accent); }
+.endorsement--light .endorsement__role { color: var(--muted); }
 
 /* ---------- Contact ---------- */
 
@@ -603,6 +621,7 @@ cite { font-style: italic; }
   .hero__text .rise:nth-child(4) { animation-delay: 0.18s; }
   .hero__text .rise:nth-child(5) { animation-delay: 0.24s; }
   .hero__text .rise:nth-child(6) { animation-delay: 0.3s; }
+  .hero__text .rise:nth-child(7) { animation-delay: 0.36s; }
   .hero__cover { animation: settle 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -644,6 +663,7 @@ cite { font-style: italic; }
     margin: 0 auto 1.1rem;
     background: var(--gold-deep);
   }
+  .pull--light::before { display: none; }
 
   .contact__intro { text-align: center; }
   .portrait { margin-inline: auto; }
