@@ -69,7 +69,9 @@ Once the site is live, once per domain:
 `https://example.com/faq`). Its domain list is not kept anywhere: on each deploy
 `make_config.py` reads every custom domain under `routes` in the sites' `wrangler.jsonc` files
 and adds `www.` in front. The workflow redeploys it when a site's `wrangler.jsonc` changes, when
-the Worker changes, and on every manual run. Sites with no `routes` (the baker) are skipped.
+the Worker changes, and on every manual run. The baker's domain was attached in the dashboard, so
+its `wrangler.jsonc` has no `routes`; it is listed in `DASHBOARD_DOMAINS` in `make_config.py`
+instead.
 
 To see which names it would attach: `python3 tools/www-redirect/make_config.py`.
 

@@ -4,8 +4,10 @@
 Every custom domain in a site's wrangler config ("routes" entries with
 "custom_domain": true) gets a www. twin. The Worker answers the www. name and
 301-redirects it to the bare domain, and `wrangler deploy` creates the www DNS
-records. A site with no routes (thedelightedbaker.com) is left out, and so is a
-www. name a site already serves itself.
+records. A www. name a site already serves itself is left out.
+
+A site whose domain was attached in the dashboard has no routes to read, so its
+domain is listed in DASHBOARD_DOMAINS below instead.
 
 The deploy workflow runs this; run it by hand to see which names it would add.
 """
@@ -21,6 +23,12 @@ OUT = HERE / "wrangler.generated.json"
 
 STRING = r'"(?:\\.|[^"\\])*"'
 
+# Domains attached to a site's Worker in the Cloudflare dashboard, not in its
+# wrangler config. Each one gets a www. redirect like the others.
+DASHBOARD_DOMAINS = [
+    "thedelightedbaker.com",
+]
+
 
 def parse_jsonc(text):
     """JSON with // and /* */ comments and trailing commas, as wrangler.jsonc allows."""
@@ -34,7 +42,7 @@ def parse_jsonc(text):
 
 
 def main():
-    served = set()
+    served = {d.strip().lower() for d in DASHBOARD_DOMAINS}
     for path in sorted(ROOT.glob("*/wrangler.json*")):
         try:
             config = parse_jsonc(path.read_text())
