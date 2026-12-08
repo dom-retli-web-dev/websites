@@ -88,8 +88,15 @@ That runs four steps. The last three also run on their own (`shortlist`, `run`, 
 2. **run**: checks the next `checks_per_run` pending pairs with the niche checker. Reports go in
    `reports/` like any other search. A pair checked earlier this month reuses its report instead of
    using a check. At the tool's daily limit it stops, and the next run carries on.
-3. **rank**: writes `opportunities.csv`, good niches (score 70+) first, then by estimated monthly
-   earnings = searches a month x call rate x value per call.
+3. **rank**: writes `opportunities.csv`, most estimated monthly earnings first
+   (= the town's searches a month x call rate x value per call). Next to it:
+   - `ease`: how winnable the town looks, the average of the niche checker's competition and map
+     pack scores (both based on the town's own results), with `map_pack_weakest_reviews`, the
+     review count of the weakest business in Google's map pack (fewer = easier to overtake).
+   - `best_of_both` = yes when no other town is both easier and earns more. These are the towns
+     to look at first; the terminal lists them after the top 10.
+   - `good_niche` (niche checker score 70+) is kept for reference only. That score is partly built
+     from the niche checker's inflated search count and a fixed value per job, so it isn't used.
 
 Files you edit:
 

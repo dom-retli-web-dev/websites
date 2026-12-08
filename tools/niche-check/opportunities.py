@@ -324,12 +324,29 @@ def run(settings: dict, checks: int | None = None) -> int:
 
 # --------------------------------------------------------------------- rank
 OPPORTUNITY_FIELDS = [
-    "rank", "good_niche", "city", "state", "offer", "pays_on", "payout_typical", "payout_max",
-    "value_per_call", "town_searches_mo", "searches_mo", "tool_searches_mo", "name_share",
-    "shares_name_with", "est_calls_mo", "est_earnings_mo", "company_name_check", "niche_score",
-    "niche_grade", "worth", "demand", "competition", "map_pack", "map_pack_weakest_reviews",
-    "zip_count", "search_phrase", "location", "checked_at", "report",
+    "rank", "best_of_both", "city", "state", "offer", "pays_on", "est_earnings_mo",
+    "est_calls_mo", "ease", "competition_score", "map_pack_score", "map_pack_weakest_reviews",
+    "town_searches_mo", "searches_mo", "tool_searches_mo", "name_share", "shares_name_with",
+    "company_name_check", "payout_typical", "payout_max", "value_per_call", "good_niche",
+    "niche_score", "niche_grade", "worth", "demand", "competition", "map_pack", "zip_count",
+    "search_phrase", "location", "checked_at", "report",
 ]
+
+
+def _easier_key(o: dict) -> tuple:
+    """Bigger = easier to win: the niche checker's competition and map pack scores, then fewer
+    reviews on the weakest business in the map pack."""
+    return ((o["competition_score"] + o["map_pack_score"]) / 2, -(o["map_pack_weakest_reviews"] or 0))
+
+
+def mark_best_of_both(rows: list[dict]) -> None:
+    """best_of_both = yes when no other town is at least as easy to win AND earns at least as
+    much (and is better at one of them). Towns with no estimated earnings are left out."""
+    points = [(_easier_key(o), o["est_earnings_mo"]) for o in rows if o["est_earnings_mo"] > 0]
+    for o in rows:
+        k, e = _easier_key(o), o["est_earnings_mo"]
+        beaten = any(ak >= k and ae >= e and (ak > k or ae > e) for ak, ae in points)
+        o["best_of_both"] = "yes" if e > 0 and not beaten else ""
 
 
 def rank(settings: dict) -> list[dict]:
@@ -378,6 +395,9 @@ def rank(settings: dict) -> list[dict]:
             "demand": f["demand"]["grade"],
             "competition": f["competition"]["grade"],
             "map_pack": f["mapPack"]["grade"],
+            "competition_score": f["competition"]["score"],
+            "map_pack_score": f["mapPack"]["score"],
+            "ease": round((f["competition"]["score"] + f["mapPack"]["score"]) / 2),
             "map_pack_weakest_reviews": s.get("weakestReviews"),
             "zip_count": item["zip_count"],
             "search_phrase": item["search_phrase"],
@@ -385,7 +405,11 @@ def rank(settings: dict) -> list[dict]:
             "checked_at": item["checked_at"][:10],
             "report": f"reports/{item['report_file']}.md",
         })
-    rows.sort(key=lambda o: (o["good_niche"] != "yes", -o["est_earnings_mo"], -o["niche_score"]))
+    # Most estimated earnings first; equal earnings: easier first. The niche checker's own score
+    # (good_niche) is kept for reference but not used: it is partly built from its inflated
+    # search count and a fixed value per job.
+    rows.sort(key=lambda o: (-o["est_earnings_mo"], tuple(-x for x in _easier_key(o)), -o["niche_score"]))
+    mark_best_of_both(rows)
     for n, o in enumerate(rows, 1):
         o["rank"] = n
     with OPPORTUNITIES_FILE.open("w", newline="") as fh:
@@ -394,9 +418,8 @@ def rank(settings: dict) -> list[dict]:
         w.writerows(rows)
     autocomplete.save()
 
-    good = [o for o in rows if o["good_niche"] == "yes"]
-    print(f"{len(rows):,} checked, {len(good):,} scored {settings['min_score']}+ "
-          f"-> {OPPORTUNITIES_FILE.name}")
+    print(f"{len(rows):,} checked -> {OPPORTUNITIES_FILE.name}, most estimated earnings first "
+          f"(call rate {settings['call_rate']:.0%}).")
     if not names.available:
         print("  Note: no zip list, so towns that share a name aren't adjusted. "
               "Run leadsmart.py --get-zip-database.")
@@ -406,15 +429,27 @@ def rank(settings: dict) -> list[dict]:
     if autocomplete.refused:
         print(f"  Note: Google autocomplete refused a request ({autocomplete.refused}), so some "
               f"company-name checks were skipped. They run again next time.")
+    def ease(o: dict) -> str:
+        weakest = o["map_pack_weakest_reviews"]
+        return f"ease {o['ease']}" + (f" ({weakest} reviews)" if weakest is not None else " (no map pack)")
+
     for o in rows[:10]:
         searches = f"{o['town_searches_mo']:,} searches/mo"
         if o["name_share"] and o["town_searches_mo"] != o["searches_mo"]:
             searches += (f" = {o['name_share']} of {o['searches_mo']:,}; "
                          f"name shared with {o['shares_name_with']}")
-        print(f"  {o['rank']:>3}. ${o['est_earnings_mo']:>6,}/mo est  {o['niche_score']:>3} {o['niche_grade']}  "
-              f"{o['offer'][:28]:28} {o['city']}, {o['state']}  (${o['value_per_call']:.0f}/call, {searches})")
+        print(f"  {o['rank']:>3}. ${o['est_earnings_mo']:>6,}/mo est  {ease(o):22} "
+              f"{o['offer'][:28]:28} {o['city']}, {o['state']}  (${o['value_per_call']:.0f}/call, {searches})"
+              + ("  * best of both" if o["best_of_both"] else ""))
         if o["company_name_check"]:
             print(f"         ! {o['company_name_check']}. Check Google before building.")
+    best = [o for o in rows if o["best_of_both"]]
+    if best:
+        print("  Best of both (no other town is easier AND earns more):")
+        for o in best:
+            job = re.sub(r"^Main ", "", o["offer"].split(" - ")[0])
+            print(f"     #{o['rank']} {o['city']}, {o['state']} ({job}): "
+                  f"${o['est_earnings_mo']:,}/mo est, {ease(o)}")
     return rows
 
 
