@@ -1,0 +1,104 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Sugar Land, Texas, USA",
+    "locationLabel": "Sugar Land, Texas, USA",
+    "locationCode": 1026825
+  },
+  "fetchedAt": "2026-12-07T20:58:21",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-sugar-land-texas",
+  "report": {
+    "slug": "roofing-sugar-land-texas",
+    "niche": "roofing",
+    "locationName": "Sugar Land,Texas,United States",
+    "locationCode": 1026825,
+    "overall": 80,
+    "grade": "B",
+    "factors": {
+      "demand": {
+        "grade": "B",
+        "label": "Local demand",
+        "score": 80
+      },
+      "ticket": {
+        "grade": "A",
+        "label": "Ticket price",
+        "score": 90
+      },
+      "mapPack": {
+        "grade": "B",
+        "label": "Map pack opportunity",
+        "score": 72
+      },
+      "competition": {
+        "grade": "B",
+        "label": "Competition",
+        "score": 76
+      }
+    },
+    "createdAt": "2026-11-18T05:17:06.791Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Search demand checks out too. Roughly 810 monthly searches across the core terms means real people are looking for this every day. The map pack is live in Sugar Land and the incumbents are beatable. The weakest one sits at 60 reviews, which takes work but is very doable. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "money": {
+        "basis": "industry",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265,
+        "matchedService": "roofing"
+      },
+      "adHeat": 0.1,
+      "avgCpc": 8.54,
+      "topBid": 58.12,
+      "keywords": [
+        {
+          "cpc": 7.03,
+          "volume": 210,
+          "keyword": "roofing in sugar land"
+        },
+        {
+          "cpc": 7.03,
+          "volume": 210,
+          "keyword": "roofing sugar land"
+        },
+        {
+          "cpc": 11.55,
+          "volume": 390,
+          "keyword": "sugar land roofing"
+        }
+      ],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 23,
+      "totalVolume": 810,
+      "directoryCount": 0,
+      "noWebsiteCount": 0,
+      "packAvgReviews": 230,
+      "packBusinesses": [
+        {
+          "title": "Sugar Roofing",
+          "rating": 4.8,
+          "reviews": 455,
+          "hasWebsite": true
+        },
+        {
+          "title": "Reign Roofing - Sugar Land",
+          "rating": 5,
+          "reviews": 174,
+          "hasWebsite": true
+        },
+        {
+          "title": "Sugar Roofing",
+          "rating": 4.7,
+          "reviews": 60,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 455,
+      "weakestReviews": 60,
+      "usedCityFallback": false
+    }
+  }
+}

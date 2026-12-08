@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Livingston, Texas, USA",
+    "locationLabel": "Livingston, Texas, USA",
+    "locationCode": 1026566
+  },
+  "fetchedAt": "2026-12-07T20:56:27",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-livingston-texas",
+  "report": {
+    "slug": "roofing-livingston-texas",
+    "niche": "roofing",
+    "locationName": "Livingston,Texas,United States",
+    "locationCode": 1026566,
+    "overall": 77,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 50,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 82,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 85,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-08T01:56:27.447Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Search demand is on the lighter side at around 50 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Livingston is showing, and the weakest business in it only has 1 reviews. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 34.33,
+      "totalVolume": 50,
+      "avgCompIdx": 48,
+      "packCount": 3,
+      "weakestReviews": 1,
+      "packAvgReviews": 36,
+      "packMaxReviews": 106,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "industry",
+        "matchedService": "roofing",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "livingston roofing",
+          "volume": 40,
+          "cpc": null
+        },
+        {
+          "keyword": "roofing livingston",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Livingston Roofing Company",
+          "rating": 5,
+          "reviews": 2,
+          "hasWebsite": true
+        },
+        {
+          "title": "L L Contractors, LLC",
+          "rating": 5,
+          "reviews": 106,
+          "hasWebsite": true
+        },
+        {
+          "title": "Livingston Roofing Company",
+          "rating": 5,
+          "reviews": 1,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

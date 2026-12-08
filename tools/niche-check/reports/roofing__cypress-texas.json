@@ -1,0 +1,105 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Cypress, Texas, USA",
+    "locationLabel": "Cypress, Texas, USA",
+    "locationCode": 1026334
+  },
+  "fetchedAt": "2026-12-07T20:54:08",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-cypress-texas",
+  "report": {
+    "slug": "roofing-cypress-texas",
+    "niche": "roofing",
+    "locationName": "Cypress,Texas,United States",
+    "locationCode": 1026334,
+    "overall": 88,
+    "grade": "A",
+    "factors": {
+      "demand": {
+        "grade": "A",
+        "label": "Local demand",
+        "score": 88
+      },
+      "ticket": {
+        "grade": "A",
+        "label": "Ticket price",
+        "score": 90
+      },
+      "mapPack": {
+        "grade": "A",
+        "label": "Map pack opportunity",
+        "score": 85
+      },
+      "competition": {
+        "grade": "A",
+        "label": "Competition",
+        "score": 86
+      }
+    },
+    "createdAt": "2026-12-06T08:09:20.954Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Search demand checks out too. Roughly 2,160 monthly searches across the core terms means real people are looking for this every day. The map pack in Cypress is showing, and the weakest business in it only has 9 reviews. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Put it together and this one checks out. If I were starting from zero today, this niche in this area would be on my short list.",
+    "stats": {
+      "money": {
+        "basis": "industry",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265,
+        "matchedService": "roofing"
+      },
+      "adHeat": 0.1,
+      "avgCpc": 10.48,
+      "topBid": 19.42,
+      "keywords": [
+        {
+          "cpc": 10.48,
+          "volume": 720,
+          "keyword": "cypress roofing"
+        },
+        {
+          "cpc": 10.48,
+          "volume": 720,
+          "keyword": "roofing cypress"
+        },
+        {
+          "cpc": 10.48,
+          "volume": 720,
+          "keyword": "roofing in cypress"
+        }
+      ],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 14,
+      "totalVolume": 2160,
+      "directoryCount": 0,
+      "noWebsiteCount": 0,
+      "packAvgReviews": 392,
+      "packBusinesses": [
+        {
+          "title": "Roofing Cypress TX",
+          "rating": 4.6,
+          "reviews": 9,
+          "hasWebsite": true
+        },
+        {
+          "title": "Achilles Roofing & Exterior",
+          "rating": 5,
+          "reviews": 392,
+          "hasWebsite": true
+        },
+        {
+          "title": "Telge Roofing",
+          "rating": 4.8,
+          "reviews": 775,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 775,
+      "weakestReviews": 9,
+      "packFromDesktop": false,
+      "usedCityFallback": false
+    }
+  }
+}

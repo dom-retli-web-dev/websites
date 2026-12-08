@@ -444,11 +444,27 @@ def run_one(client: Client, niche: str, location: str, out_dir: Path,
     return result
 
 
+def searches_counted_once(stats: dict) -> int | None:
+    """Monthly searches with each search counted once.
+
+    The tool's totalVolume adds up its phrasings ("roofing conroe", "conroe roofing",
+    "roofing in conroe"). Google often lumps such phrasings into one group and gives every one
+    of them the group's total, so the same searches get added two or three times. Phrasings
+    that show the same number are taken to be one group and counted once; phrasings with
+    different numbers are separate searches and are added up."""
+    keywords = stats.get("keywords") or []
+    if not keywords:
+        return stats.get("totalVolume")
+    return sum({k.get("volume") or 0 for k in keywords})
+
+
 def summary_line(result: dict) -> str:
     report = result["report"]
     f, s = report["factors"], report.get("stats") or {}
-    volume = s.get("totalVolume")
+    volume, tool_volume = searches_counted_once(s), s.get("totalVolume")
     searches = f"{num(volume)} searches/mo" if volume is not None else "searches/mo unknown"
+    if tool_volume is not None and volume != tool_volume:
+        searches += f" (tool says {num(tool_volume)})"
     if s.get("usedCityFallback"):
         searches += " (wider area)"
     return (f"  {report['overall']}/100, grade {report['grade']}, {searches}  "

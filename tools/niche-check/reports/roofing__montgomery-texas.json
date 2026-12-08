@@ -1,0 +1,105 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Montgomery, Texas, USA",
+    "locationLabel": "Montgomery, Texas, USA",
+    "locationCode": 1026634
+  },
+  "fetchedAt": "2026-12-07T20:56:47",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-montgomery-texas",
+  "report": {
+    "slug": "roofing-montgomery-texas",
+    "niche": "roofing",
+    "locationName": "Montgomery,Texas,United States",
+    "locationCode": 1026634,
+    "overall": 78,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 70,
+        "grade": "B",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 76,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-08T01:56:47.833Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Demand is moderate at about 420 monthly searches. There is a pie here, just not a huge one. The map pack is live in Montgomery and the incumbents are beatable. The weakest one sits at 62 reviews, which takes work but is very doable. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 9.88,
+      "topBid": 16.84,
+      "totalVolume": 420,
+      "avgCompIdx": 56,
+      "packCount": 3,
+      "weakestReviews": 62,
+      "packAvgReviews": 115,
+      "packMaxReviews": 194,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 0.1,
+      "money": {
+        "basis": "industry",
+        "matchedService": "roofing",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "montgomery roofing",
+          "volume": 140,
+          "cpc": 9.88
+        },
+        {
+          "keyword": "roofing in montgomery",
+          "volume": 140,
+          "cpc": 9.88
+        },
+        {
+          "keyword": "roofing montgomery",
+          "volume": 140,
+          "cpc": 9.88
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Mitchell Roofing & Exteriors",
+          "rating": 5,
+          "reviews": 89,
+          "hasWebsite": true
+        },
+        {
+          "title": "Rigid Roofing LLC",
+          "rating": 4.9,
+          "reviews": 194,
+          "hasWebsite": true
+        },
+        {
+          "title": "All-Pro Roofing",
+          "rating": 5,
+          "reviews": 62,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

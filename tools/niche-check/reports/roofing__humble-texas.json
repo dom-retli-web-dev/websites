@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Humble, Texas, USA",
+    "locationLabel": "Humble, Texas, USA",
+    "locationCode": 1026486
+  },
+  "fetchedAt": "2026-12-07T20:55:05",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-humble-texas",
+  "report": {
+    "slug": "roofing-humble-texas",
+    "niche": "roofing",
+    "locationName": "Humble,Texas,United States",
+    "locationCode": 1026486,
+    "overall": 70,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 60,
+        "grade": "C",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 62,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 63,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-08T01:55:05.983Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Demand is moderate at about 220 monthly searches. There is a pie here, just not a huge one. The map pack is live in Humble and the incumbents are beatable. The weakest one sits at 109 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 20.59,
+      "totalVolume": 220,
+      "avgCompIdx": 13,
+      "packCount": 3,
+      "weakestReviews": 109,
+      "packAvgReviews": 117,
+      "packMaxReviews": 122,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "industry",
+        "matchedService": "roofing",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "humble roofing",
+          "volume": 210,
+          "cpc": null
+        },
+        {
+          "keyword": "roofing humble",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Chavez Brothers Roof Repair",
+          "rating": 4.8,
+          "reviews": 119,
+          "hasWebsite": false
+        },
+        {
+          "title": "M Roofing LLC",
+          "rating": 4.8,
+          "reviews": 109,
+          "hasWebsite": true
+        },
+        {
+          "title": "FSR Roofing and Services",
+          "rating": 4.9,
+          "reviews": 122,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

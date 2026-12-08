@@ -45,6 +45,11 @@ HERE = Path(__file__).resolve().parent
 LEADSMART_DIR = HERE / "leadsmart"
 ZIP_DB = HERE / "zipcodes" / "US.zip"
 ZIP_DB_URL = "https://download.geonames.org/export/zip/US.zip"
+POPULATION_FILE = HERE / "zipcodes" / "population.csv"
+# Census Bureau, American Community Survey 5-year estimates, table B01003 (total population),
+# every geography in one pipe-separated file; the zip code (ZCTA) rows are kept.
+POPULATION_URL = ("https://www2.census.gov/programs-surveys/acs/summary_file/{year}/table-based-SF/"
+                  "data/5YRData/acsdt5y{year}-b01003.dat")
 
 COVERAGE_SITE = "https://affiliate-bid-coverage.leadsmartinc.com"
 USER_AGENT = "niche-check-script/1.0"
@@ -83,6 +88,39 @@ def _http(url: str, headers: dict | None = None, data: bytes | None = None, trie
                 raise
         time.sleep(1.5 * (attempt + 1))
     raise RuntimeError("unreachable")
+
+
+def _http_resumable(url: str, tries: int = 20) -> bytes:
+    """GET a large file, keeping what arrived when the connection is cut off and asking for the
+    rest from there. Python's downloads of the Census file kept getting cut off short of the end."""
+    out, total, failures = bytearray(), None, 0
+    while total is None or len(out) < total:
+        headers = {"User-Agent": USER_AGENT, "Accept-Encoding": "identity"}
+        if out:
+            headers["Range"] = f"bytes={len(out)}-"
+        try:
+            with urlopen(Request(url, headers=headers), timeout=90) as resp:
+                if resp.status == 206:
+                    total = int(resp.headers["Content-Range"].rsplit("/", 1)[1])
+                else:  # the whole file (or a web page), from the start
+                    out = bytearray()
+                    length = resp.headers.get("Content-Length")
+                    total = int(length) if length else None
+                while True:
+                    chunk = resp.read(1 << 16)
+                    if not chunk:
+                        break
+                    out += chunk
+            if total is None:
+                break  # no length given: whatever arrived is all of it
+        except HTTPError:
+            raise
+        except (http.client.IncompleteRead, URLError, ConnectionError, TimeoutError):
+            failures += 1
+            if failures >= tries:
+                raise
+            time.sleep(1.5)
+    return bytes(out)
 
 
 class CoverageApi:
@@ -225,14 +263,58 @@ def load_zip_database(path: Path = ZIP_DB) -> dict[str, tuple[str, str]]:
 
 def download_zip_database(path: Path = ZIP_DB) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    req = Request(ZIP_DB_URL, headers={"User-Agent": "niche-check-script/1.0"})
-    with urlopen(req, timeout=60) as resp:
-        data = resp.read()
+    data = _http(ZIP_DB_URL)
     with zipfile.ZipFile(io.BytesIO(data)) as zf:
         if "US.txt" not in zf.namelist():
             sys.exit("The downloaded file does not contain US.txt; not saved.")
     path.write_bytes(data)
     print(f"Saved {path} ({len(data) // 1024} KB). GeoNames data, CC BY 4.0, www.geonames.org")
+
+
+def load_population(path: Path = POPULATION_FILE) -> dict[str, int]:
+    """zip -> people living there, or {} if the file is not there."""
+    if not path.exists():
+        return {}
+    with path.open(newline="") as fh:
+        return {r["zip"]: int(r["population"]) for r in csv.DictReader(fh)}
+
+
+def download_population(path: Path = POPULATION_FILE) -> None:
+    """Population of every zip code from the Census Bureau's newest 5-year survey. The national
+    file (about 18 MB) is read once and only the zip code rows are saved (about 0.4 MB)."""
+    this_year = time.localtime().tm_year
+    for year in (this_year - 1, this_year - 2, this_year - 3):
+        try:
+            data = _http_resumable(POPULATION_URL.format(year=year))
+        except HTTPError as e:
+            if e.code == 404:
+                continue  # that year is not published yet
+            raise
+        lines = data.decode("utf-8", "replace").splitlines()
+        header = lines[0].split("|") if lines else []
+        if "GEO_ID" not in header:
+            continue  # an unpublished year can come back as a "Request Rejected" web page
+        geo = header.index("GEO_ID")
+        est = next(i for i, h in enumerate(header) if h.upper().endswith("E001"))
+        pop = {}
+        for line in lines[1:]:
+            parts = line.split("|")
+            m = re.fullmatch(r"860\w*US(\d{5})", parts[geo])
+            if m and parts[est].strip():
+                pop[m.group(1)] = int(float(parts[est]))
+        if len(pop) < 30000:
+            sys.exit(f"Only {len(pop):,} zip codes found in the {year} file; not saved.")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_suffix(".tmp")
+        with tmp.open("w", newline="") as fh:
+            w = csv.writer(fh)
+            w.writerow(["zip", "population"])
+            w.writerows(sorted(pop.items()))
+        tmp.replace(path)
+        print(f"Saved {path} ({len(pop):,} zip codes). U.S. Census Bureau, American Community "
+              f"Survey {year - 4}-{year} 5-year estimates, table B01003.")
+        return
+    sys.exit("No Census population file found for the last three years.")
 
 
 def load_coverage(path: Path, zip_db: dict[str, tuple[str, str]] | None = None) -> list[dict]:
@@ -323,10 +405,18 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--force", action="store_true", help="with --download: replace today's file")
     p.add_argument("--get-zip-database", action="store_true",
                    help=f"download the GeoNames US postal code list to {ZIP_DB.relative_to(HERE)}")
+    p.add_argument("--get-population", action="store_true",
+                   help=f"download each zip code's population (Census Bureau) to "
+                        f"{POPULATION_FILE.relative_to(HERE)}")
     args = p.parse_args(argv)
 
     if args.download:
         return 0 if download_export(force=args.force) else 1
+
+    if args.get_population:
+        download_population()
+        if not (args.export or args.get_zip_database):
+            return 0
 
     if args.get_zip_database:
         download_zip_database()

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Find the niches that pay the most AND score well: LeadSmart payouts x Niche Validator scores.
 
-Three steps, each its own command, or all three with `daily`:
+Three steps, each its own command, or all three with `daily` (which first downloads today's
+LeadSmart export, unless it is already saved):
 
   shortlist  LeadSmart export + offers.csv + settings.ini -> queue.csv
              (city x offer pairs worth checking, best value per call first)
@@ -31,6 +32,7 @@ from pathlib import Path
 
 import leadsmart
 import niche_check as nc
+import town_checks
 
 HERE = Path(__file__).resolve().parent
 SETTINGS_FILE = HERE / "settings.ini"
@@ -40,20 +42,7 @@ OPPORTUNITIES_FILE = HERE / "opportunities.csv"
 REPORTS_DIR = HERE / "reports"
 LOCATION_CACHE = HERE / ".cache" / "locations.json"
 
-STATE_NAMES = {
-    "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California",
-    "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware", "DC": "District of Columbia",
-    "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho", "IL": "Illinois",
-    "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana",
-    "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota",
-    "MS": "Mississippi", "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada",
-    "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York",
-    "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon",
-    "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota",
-    "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia",
-    "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming",
-    "PR": "Puerto Rico",
-}
+STATE_NAMES = town_checks.STATE_NAMES
 
 PENDING, DONE, NO_LOCATION, FAILED = "pending", "done", "no location", "failed"
 
@@ -132,12 +121,20 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
     if unknown_offers:
         print("Not in offers.csv, so skipped (add them to check them): " + "; ".join(unknown_offers))
 
+    # How each offer pays: LeadSmart's own grouping (in downloaded exports) wins over offers.csv.
+    live = {c["offer"]: c["pays_on"] for c in cities if c.get("pays_on")}
+    for name, value in sorted(live.items()):
+        listed = offers.get(name, {}).get("pays_on", "").lower()
+        if listed and listed != value:
+            print(f"Note: LeadSmart now groups '{name}' as pays per {value}; offers.csv says {listed}. "
+                  f"Using LeadSmart's.")
+
     picked, per_offer = [], Counter()
     for c in cities:
         o = offers.get(c["offer"])
         if not o or o.get("include", "yes").lower() == "no" or not o.get("search_phrase"):
             continue
-        pays_on = o.get("pays_on", "").lower()
+        pays_on = (live.get(c["offer"]) or o.get("pays_on", "")).lower()
         minimum = settings["min_payout_call"] if pays_on == "call" else settings["min_payout_appointment"]
         if c["payout_typical"] < minimum:
             continue
@@ -177,7 +174,9 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
     fresh = {i["key"]: i for i in capped}
     merged = []
     for key, item in fresh.items():
-        if key in old and old[key]["status"] != PENDING:
+        # A pair checked under an older search phrase is checked again with the new one.
+        if (key in old and old[key]["status"] != PENDING
+                and old[key]["search_phrase"] == item["search_phrase"]):
             kept = dict(old[key])
             for f in ("payout_typical", "payout_max", "value_per_call", "zip_count", "zips",
                       "search_phrase", "pays_on"):
@@ -202,12 +201,7 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
 
 
 # --------------------------------------------------------------------- run
-def _norm(name: str) -> str:
-    n = name.lower().replace(".", " ").replace("'", "")
-    n = re.sub(r"\bsaint\b", "st", n)
-    n = re.sub(r"\bmount\b", "mt", n)
-    n = re.sub(r"\bfort\b", "ft", n)
-    return re.sub(r"[^a-z0-9]", "", n)
+_norm = town_checks.norm_name
 
 
 def _spellings(city: str) -> list[str]:
@@ -331,13 +325,20 @@ def run(settings: dict, checks: int | None = None) -> int:
 # --------------------------------------------------------------------- rank
 OPPORTUNITY_FIELDS = [
     "rank", "good_niche", "city", "state", "offer", "pays_on", "payout_typical", "payout_max",
-    "value_per_call", "searches_mo", "est_calls_mo", "est_earnings_mo", "niche_score",
+    "value_per_call", "town_searches_mo", "searches_mo", "tool_searches_mo", "name_share",
+    "shares_name_with", "est_calls_mo", "est_earnings_mo", "company_name_check", "niche_score",
     "niche_grade", "worth", "demand", "competition", "map_pack", "map_pack_weakest_reviews",
     "zip_count", "search_phrase", "location", "checked_at", "report",
 ]
 
 
 def rank(settings: dict) -> list[dict]:
+    """Searches, three ways (each is a column):
+      tool_searches_mo  the niche checker's own total, which adds up its phrasings
+      searches_mo       each Google group of phrasings counted once
+      town_searches_mo  searches_mo x this town's share of its name: what the estimate uses"""
+    names = town_checks.NameShares()
+    autocomplete = town_checks.Autocomplete()
     rows = []
     for item in read_queue():
         if item["status"] != DONE or not item.get("report_file"):
@@ -347,9 +348,13 @@ def rank(settings: dict) -> list[dict]:
             continue
         r = json.loads(path.read_text())["report"]
         s, f = r.get("stats") or {}, r["factors"]
-        searches = s.get("totalVolume") or 0
+        searches = nc.searches_counted_once(s) or 0
+        share, others = names.share(item["city"], item["state"])
+        town_searches = round(searches * share) if share is not None else searches
+        company = town_checks.company_name_check(s.get("keywords") or [], item["search_phrase"],
+                                                 item["state"], autocomplete)
         vpc = float(item["value_per_call"])
-        calls = searches * settings["call_rate"]
+        calls = town_searches * settings["call_rate"]
         rows.append({
             "good_niche": "yes" if r["overall"] >= settings["min_score"] else "no",
             "city": item["city"] or "zip " + item["zips"],
@@ -359,9 +364,14 @@ def rank(settings: dict) -> list[dict]:
             "payout_typical": item["payout_typical"],
             "payout_max": item["payout_max"],
             "value_per_call": vpc,
+            "town_searches_mo": town_searches,
             "searches_mo": searches,
+            "tool_searches_mo": s.get("totalVolume"),
+            "name_share": f"{share:.0%}" if share is not None else "",
+            "shares_name_with": town_checks.describe_others(others),
             "est_calls_mo": round(calls, 1),
             "est_earnings_mo": round(calls * vpc),
+            "company_name_check": company,
             "niche_score": r["overall"],
             "niche_grade": r["grade"],
             "worth": f["ticket"]["grade"],
@@ -382,14 +392,29 @@ def rank(settings: dict) -> list[dict]:
         w = csv.DictWriter(fh, fieldnames=OPPORTUNITY_FIELDS)
         w.writeheader()
         w.writerows(rows)
+    autocomplete.save()
 
     good = [o for o in rows if o["good_niche"] == "yes"]
     print(f"{len(rows):,} checked, {len(good):,} scored {settings['min_score']}+ "
           f"-> {OPPORTUNITIES_FILE.name}")
+    if not names.available:
+        print("  Note: no zip list, so towns that share a name aren't adjusted. "
+              "Run leadsmart.py --get-zip-database.")
+    elif names.basis != "population":
+        print("  Name share is by number of zip codes. For population instead: "
+              "leadsmart.py --get-population")
+    if autocomplete.refused:
+        print(f"  Note: Google autocomplete refused a request ({autocomplete.refused}), so some "
+              f"company-name checks were skipped. They run again next time.")
     for o in rows[:10]:
+        searches = f"{o['town_searches_mo']:,} searches/mo"
+        if o["name_share"] and o["town_searches_mo"] != o["searches_mo"]:
+            searches += (f" = {o['name_share']} of {o['searches_mo']:,}; "
+                         f"name shared with {o['shares_name_with']}")
         print(f"  {o['rank']:>3}. ${o['est_earnings_mo']:>6,}/mo est  {o['niche_score']:>3} {o['niche_grade']}  "
-              f"{o['offer'][:28]:28} {o['city']}, {o['state']}  "
-              f"(${o['value_per_call']:.0f}/call, {o['searches_mo']:,} searches/mo)")
+              f"{o['offer'][:28]:28} {o['city']}, {o['state']}  (${o['value_per_call']:.0f}/call, {searches})")
+        if o["company_name_check"]:
+            print(f"         ! {o['company_name_check']}. Check Google before building.")
     return rows
 
 
@@ -398,9 +423,16 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("step", choices=["shortlist", "run", "rank", "daily"])
     p.add_argument("--export", type=Path, help="LeadSmart coverage CSV (default: newest in leadsmart/)")
     p.add_argument("--checks", type=int, help="niche checks this run (default: settings.ini)")
+    p.add_argument("--no-download", action="store_true",
+                   help="daily: use the newest export already in leadsmart/ instead of downloading")
     args = p.parse_args(argv)
     settings = load_settings()
 
+    if args.step == "daily" and not args.export and not args.no_download:
+        try:
+            leadsmart.download_export()
+        except Exception as e:  # keep going with the newest file already saved
+            print(f"LeadSmart download failed ({e}); using the newest export already saved.")
     if args.step in ("shortlist", "daily"):
         shortlist(settings, args.export)
     status = 0

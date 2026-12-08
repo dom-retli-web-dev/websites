@@ -1,0 +1,99 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Magnolia, Texas, USA",
+    "locationLabel": "Magnolia, Texas, USA",
+    "locationCode": 1026586
+  },
+  "fetchedAt": "2026-12-07T20:56:31",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-magnolia-texas",
+  "report": {
+    "slug": "roofing-magnolia-texas",
+    "niche": "roofing",
+    "locationName": "Magnolia,Texas,United States",
+    "locationCode": 1026586,
+    "overall": 83,
+    "grade": "B",
+    "factors": {
+      "demand": {
+        "grade": "B",
+        "label": "Local demand",
+        "score": 70
+      },
+      "ticket": {
+        "grade": "A",
+        "label": "Ticket price",
+        "score": 90
+      },
+      "mapPack": {
+        "grade": "A",
+        "label": "Map pack opportunity",
+        "score": 85
+      },
+      "competition": {
+        "grade": "A",
+        "label": "Competition",
+        "score": 86
+      }
+    },
+    "createdAt": "2026-11-18T18:19:08.439Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Demand is moderate at about 400 monthly searches. There is a pie here, just not a huge one. The map pack in Magnolia is showing, and the weakest business in it only has 12 reviews. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "money": {
+        "basis": "industry",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265,
+        "matchedService": "roofing"
+      },
+      "adHeat": 0.2,
+      "avgCpc": 17,
+      "topBid": 20.45,
+      "keywords": [
+        {
+          "cpc": 17,
+          "volume": 390,
+          "keyword": "magnolia roofing"
+        },
+        {
+          "cpc": null,
+          "volume": 10,
+          "keyword": "roofing magnolia"
+        }
+      ],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 24,
+      "totalVolume": 400,
+      "directoryCount": 0,
+      "noWebsiteCount": 0,
+      "packAvgReviews": 86,
+      "packBusinesses": [
+        {
+          "title": "Magnolia Home Xperts - Roofing & Construction",
+          "rating": 4.7,
+          "reviews": 43,
+          "hasWebsite": true
+        },
+        {
+          "title": "Redemption Roofing",
+          "rating": 4.9,
+          "reviews": 202,
+          "hasWebsite": true
+        },
+        {
+          "title": "Taylor Roofing & Remodeling",
+          "rating": 5,
+          "reviews": 12,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 202,
+      "weakestReviews": 12,
+      "usedCityFallback": false
+    }
+  }
+}

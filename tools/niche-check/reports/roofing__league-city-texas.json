@@ -1,0 +1,105 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "League City, Texas, USA",
+    "locationLabel": "League City, Texas, USA",
+    "locationCode": 1026551
+  },
+  "fetchedAt": "2026-12-07T20:56:10",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-league-city-texas",
+  "report": {
+    "slug": "roofing-league-city-texas",
+    "niche": "roofing",
+    "locationName": "League City,Texas,United States",
+    "locationCode": 1026551,
+    "overall": 83,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 70,
+        "grade": "B",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 86,
+        "grade": "A",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 85,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-08T01:56:10.830Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Demand is moderate at about 360 monthly searches. There is a pie here, just not a huge one. The map pack in League City is showing, and the weakest business in it only has 17 reviews. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 0.53,
+      "topBid": 99.65,
+      "totalVolume": 360,
+      "avgCompIdx": 28,
+      "packCount": 3,
+      "weakestReviews": 17,
+      "packAvgReviews": 78,
+      "packMaxReviews": 165,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 0,
+      "money": {
+        "basis": "industry",
+        "matchedService": "roofing",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "league city roofing",
+          "volume": 110,
+          "cpc": 0.66
+        },
+        {
+          "keyword": "roofing in league city",
+          "volume": 140,
+          "cpc": 0.26
+        },
+        {
+          "keyword": "roofing league city",
+          "volume": 110,
+          "cpc": 0.66
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "League City Roofing, LLC",
+          "rating": 5,
+          "reviews": 51,
+          "hasWebsite": true
+        },
+        {
+          "title": "League City Roofing Company",
+          "rating": 5,
+          "reviews": 17,
+          "hasWebsite": true
+        },
+        {
+          "title": "Arts Roofing LLC",
+          "rating": 4.9,
+          "reviews": 165,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

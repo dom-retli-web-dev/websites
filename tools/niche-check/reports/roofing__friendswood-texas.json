@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Friendswood, Texas, USA",
+    "locationLabel": "Friendswood, Texas, USA",
+    "locationCode": 1026406
+  },
+  "fetchedAt": "2026-12-07T20:54:21",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-friendswood-texas",
+  "report": {
+    "slug": "roofing-friendswood-texas",
+    "niche": "roofing",
+    "locationName": "Friendswood,Texas,United States",
+    "locationCode": 1026406,
+    "overall": 74,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 60,
+        "grade": "C",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-08T01:54:21.405Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Demand is moderate at about 180 monthly searches. There is a pie here, just not a huge one. The map pack is live in Friendswood and the incumbents are beatable. The weakest one sits at 73 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 44.04,
+      "topBid": 40.09,
+      "totalVolume": 180,
+      "avgCompIdx": 40,
+      "packCount": 3,
+      "weakestReviews": 73,
+      "packAvgReviews": 156,
+      "packMaxReviews": 254,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 0.4,
+      "money": {
+        "basis": "industry",
+        "matchedService": "roofing",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "friendswood roofing",
+          "volume": 90,
+          "cpc": 44.04
+        },
+        {
+          "keyword": "roofing friendswood",
+          "volume": 90,
+          "cpc": 44.04
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Brentwood Roofing",
+          "rating": 5,
+          "reviews": 140,
+          "hasWebsite": true
+        },
+        {
+          "title": "Trinity Roofing",
+          "rating": 4.9,
+          "reviews": 73,
+          "hasWebsite": true
+        },
+        {
+          "title": "Coastal Roofing Specialists LLC",
+          "rating": 4.9,
+          "reviews": 254,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

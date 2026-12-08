@@ -1,0 +1,95 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Bellaire, Texas, USA",
+    "locationLabel": "Bellaire, Texas, USA",
+    "locationCode": 1026217
+  },
+  "fetchedAt": "2026-12-07T20:53:49",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-bellaire-texas",
+  "report": {
+    "slug": "roofing-bellaire-texas",
+    "niche": "roofing",
+    "locationName": "Bellaire,Texas,United States",
+    "locationCode": 1026217,
+    "overall": 78,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 50,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 86,
+        "grade": "A",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 85,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-08T01:53:49.874Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Search demand is on the lighter side at around 50 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Bellaire is showing, and the weakest business in it only has 5 reviews. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 7.45,
+      "topBid": 17.8,
+      "totalVolume": 50,
+      "avgCompIdx": 27,
+      "packCount": 3,
+      "weakestReviews": 5,
+      "packAvgReviews": 80,
+      "packMaxReviews": 134,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 0.1,
+      "money": {
+        "basis": "industry",
+        "matchedService": "roofing",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "bellaire roofing",
+          "volume": 50,
+          "cpc": 7.45
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Garcia Brothers Roofers LLC",
+          "rating": 4.9,
+          "reviews": 134,
+          "hasWebsite": true
+        },
+        {
+          "title": "Roof Repair Services of Bellaire",
+          "rating": 5,
+          "reviews": 5,
+          "hasWebsite": true
+        },
+        {
+          "title": "Ortega Family Roofing LLC",
+          "rating": 4.9,
+          "reviews": 100,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

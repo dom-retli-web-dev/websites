@@ -1,0 +1,104 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Katy, Texas, USA",
+    "locationLabel": "Katy, Texas, USA",
+    "locationCode": 1026515
+  },
+  "fetchedAt": "2026-12-07T20:55:41",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-katy-texas",
+  "report": {
+    "slug": "roofing-katy-texas",
+    "niche": "roofing",
+    "locationName": "Katy,Texas,United States",
+    "locationCode": 1026515,
+    "overall": 86,
+    "grade": "A",
+    "factors": {
+      "demand": {
+        "grade": "B",
+        "label": "Local demand",
+        "score": 80
+      },
+      "ticket": {
+        "grade": "A",
+        "label": "Ticket price",
+        "score": 90
+      },
+      "mapPack": {
+        "grade": "A",
+        "label": "Map pack opportunity",
+        "score": 85
+      },
+      "competition": {
+        "grade": "A",
+        "label": "Competition",
+        "score": 86
+      }
+    },
+    "createdAt": "2026-11-11T11:00:33.764Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Search demand checks out too. Roughly 1,250 monthly searches across the core terms means real people are looking for this every day. The map pack in Katy is showing, and the weakest business in it only has 25 reviews. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Put it together and this one checks out. If I were starting from zero today, this niche in this area would be on my short list.",
+    "stats": {
+      "money": {
+        "basis": "industry",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265,
+        "matchedService": "roofing"
+      },
+      "adHeat": 0.3,
+      "avgCpc": 35.48,
+      "topBid": 73.93,
+      "keywords": [
+        {
+          "cpc": 61.94,
+          "volume": 70,
+          "keyword": "katy roofing"
+        },
+        {
+          "cpc": 23.22,
+          "volume": 590,
+          "keyword": "roofing in katy"
+        },
+        {
+          "cpc": 21.29,
+          "volume": 590,
+          "keyword": "roofing katy"
+        }
+      ],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 43,
+      "totalVolume": 1250,
+      "directoryCount": 0,
+      "noWebsiteCount": 0,
+      "packAvgReviews": 188,
+      "packBusinesses": [
+        {
+          "title": "Texan Roofing",
+          "rating": 5,
+          "reviews": 324,
+          "hasWebsite": true
+        },
+        {
+          "title": "Apex Roofing Solutions, Inc.",
+          "rating": 5,
+          "reviews": 216,
+          "hasWebsite": true
+        },
+        {
+          "title": "Katy Roofing & Remodeling",
+          "rating": 4.7,
+          "reviews": 25,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 324,
+      "weakestReviews": 25,
+      "usedCityFallback": false
+    }
+  }
+}

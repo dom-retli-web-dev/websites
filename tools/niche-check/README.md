@@ -63,21 +63,28 @@ score for the rest of the month (the report then says it was cached).
 `opportunities.py` combines LeadSmart's payout per zip with niche checker scores, to find city and
 offer pairs that both pay well and look winnable.
 
-**Each morning** (LeadSmart refreshes at 8am Central): open
-https://affiliate-bid-coverage.leadsmartinc.com, select all offers, **Export CSV**, and put the
-file in `tools/niche-check/leadsmart/`. Keep its `coverage-YYYY-MM-DD.csv` name; the newest one is
-used. Then:
+**Each morning**, after LeadSmart's 8am Central refresh:
 
 ```bash
 python3 tools/niche-check/opportunities.py daily
 ```
 
-That runs three steps, which also run on their own (`shortlist`, `run`, `rank`):
+That runs four steps. The last three also run on their own (`shortlist`, `run`, `rank`):
 
+0. **download**: fetches the full coverage table from
+   https://affiliate-bid-coverage.leadsmartinc.com, the same data as the page's **Export CSV**
+   button, into `leadsmart/coverage-YYYY-MM-DD.csv` (dated by LeadSmart's last refresh). It takes
+   about 6 minutes for ~260,000 rows. If today's file is already there it is not fetched again; if
+   LeadSmart is mid-refresh it waits for the next run and uses the newest saved file. To download
+   on its own: `python3 tools/niche-check/leadsmart.py --download` (`--force` fetches again).
+   The file has the button's columns plus `offer_key` and `pays_on` (call or appointment, from
+   LeadSmart's own offer groups). `daily --no-download` skips this step; `daily --export FILE` uses
+   a file you exported by hand.
 1. **shortlist**: reads the export, fills in missing cities (see below), combines zips into
    cities, and keeps the city x offer pairs that pass `settings.ini`: minimum payout (separate for
    per-call and per-appointment offers), city size, states. They go into `queue.csv`, highest value
-   per call first. Already-checked pairs keep their results.
+   per call first. Already-checked pairs keep their results, unless their offer's search phrase
+   changed in `offers.csv`: then they go back in the queue to be checked with the new phrase.
 2. **run**: checks the next `checks_per_run` pending pairs with the niche checker. Reports go in
    `reports/` like any other search. A pair checked earlier this month reuses its report instead of
    using a check. At the tool's daily limit it stops, and the next run carries on.
@@ -95,10 +102,40 @@ Value per call: a per-call offer is worth its payout; a per-appointment offer is
 x the booking rate (one booked job per three calls by default). Pest control's "$1–$75" range
 counts as its midpoint.
 
+**Searches a month, and why there are three columns.** The niche checker's count can't be taken
+as it is (checked 7 Dec 2026):
+
+- `tool_searches_mo`: the niche checker's own total. It adds up its phrasings ("roofing conroe" +
+  "conroe roofing" + "roofing in conroe"), but Google often lumps those into one group and gives
+  each the group's total, so the same searches get counted 2 or 3 times.
+- `searches_mo`: phrasings that show the same number counted once.
+- `town_searches_mo`: `searches_mo` x `name_share`, which the earnings estimate uses. The counts are
+  for the phrase typed anywhere in the US, so "huntsville roofing" gives Huntsville, TX the
+  searches of Huntsville, Alabama (and Arkansas, which got the very same number). `name_share` is
+  this town's part of everyone living in a place with that name; `shares_name_with` lists the
+  others. It is by population once the Census Bureau's figures are downloaded (once, about 18 MB
+  read, 0.4 MB kept), otherwise by number of zip codes, which is rougher:
+
+  ```bash
+  python3 tools/niche-check/leadsmart.py --get-population
+  ```
+
+`company_name_check` is a note, not a change to any number. It appears when the town-first
+phrasing has most of the searches ("magnolia roofing" 390 vs "roofing magnolia" 10) and Google
+autocomplete's suggestions read like company names ("... llc", "... reviews", "... and
+construction"). Then many of those searches are people looking for a company of that name, so look
+at Google's results for the phrase before building. Autocomplete answers are kept in
+`.cache/autocomplete.json` for 30 days.
+
+Still not counted: searches without the town's name ("roofer near me" typed in Katy), so real
+demand is likely higher. The niche checker's own score still uses its unadjusted count.
+
 **Search phrases matter.** The niche checker measures demand from exactly two phrases: the search
 phrase plus the city, and the city plus the phrase. "roofing contractor baytown" shows 0 searches
-a month even though Baytown has 80,000 people. If an offer's results all show 0 searches, try a
-more common way people say it in `offers.csv` (e.g. "roofer").
+a month even though Baytown has 80,000 people. The phrases in `offers.csv` were picked from Google
+autocomplete and Google Ads data; `keyword-research.md` has the evidence, and
+`keyword_research.py` gathers it again (`autocomplete`, or `ads` for the niche checker's
+volumes, about 11 lookups a day).
 
 **Missing cities.** About 1 in 9 LeadSmart rows has a zip but no city. `leadsmart.py` fills the
 city from another row with the same zip, then from the GeoNames US zip code list if it is there:

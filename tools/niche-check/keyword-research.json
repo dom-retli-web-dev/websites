@@ -1,0 +1,882 @@
+{
+ "Main Roofing - Nationwide - Variable Rate": {
+  "roofing": [
+   {
+    "keyword": "roofing and roof repairs",
+    "volume": 90500,
+    "cpc": 41.05,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "roofing roof repair",
+    "volume": 90500,
+    "cpc": 41.05,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "roofing and repair",
+    "volume": 90500,
+    "cpc": 41.05,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "roofing and repairs",
+    "volume": 90500,
+    "cpc": 41.05,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "roofing repair",
+    "volume": 90500,
+    "cpc": 41.05,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "repairing roofing",
+    "volume": 90500,
+    "cpc": 41.05,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "repair roofing",
+    "volume": 90500,
+    "cpc": 41.05,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "repair of roofing",
+    "volume": 90500,
+    "cpc": 41.05,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "roofing repairman",
+    "volume": 90500,
+    "cpc": 41.05,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "roofing repairs",
+    "volume": 90500,
+    "cpc": 41.05,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "roofing company near.me",
+    "volume": 301000,
+    "cpc": 33.77,
+    "competition": 15,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "nearme roofing company",
+    "volume": 301000,
+    "cpc": 33.77,
+    "competition": 15,
+    "competitionLabel": "low"
+   }
+  ]
+ },
+ "Main Plumbing - Nationwide - Variable Rate": {
+  "plumber": [
+   {
+    "keyword": "emergency plumber near.me",
+    "volume": 165000,
+    "cpc": 78.92,
+    "competition": 4,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "plumber emergency",
+    "volume": 90500,
+    "cpc": 78.7,
+    "competition": 13,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "emergency plumber",
+    "volume": 90500,
+    "cpc": 78.7,
+    "competition": 13,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "plumber emergencies",
+    "volume": 90500,
+    "cpc": 78.7,
+    "competition": 13,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "toilet repair plumber",
+    "volume": 27100,
+    "cpc": 74.86,
+    "competition": 31,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "plumber toilet repair",
+    "volume": 27100,
+    "cpc": 74.86,
+    "competition": 31,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "plumber services",
+    "volume": 49500,
+    "cpc": 44.36,
+    "competition": 17,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "plumber service",
+    "volume": 49500,
+    "cpc": 44.36,
+    "competition": 17,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "repair plumber",
+    "volume": 22200,
+    "cpc": 38.8,
+    "competition": 4,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "plumber repairs",
+    "volume": 22200,
+    "cpc": 38.8,
+    "competition": 4,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "plumber repair",
+    "volume": 22200,
+    "cpc": 38.8,
+    "competition": 4,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "plumber repairing",
+    "volume": 22200,
+    "cpc": 38.8,
+    "competition": 4,
+    "competitionLabel": "low"
+   }
+  ]
+ },
+ "Main HVAC - Nationwide - Variable Rate": {
+  "hvac": [
+   {
+    "keyword": "repairing hvac system",
+    "volume": 33100,
+    "cpc": 58.82,
+    "competition": 17,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "hvac systems repair",
+    "volume": 33100,
+    "cpc": 58.82,
+    "competition": 17,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "repair hvac system",
+    "volume": 33100,
+    "cpc": 58.82,
+    "competition": 17,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "hvac system repairs",
+    "volume": 33100,
+    "cpc": 58.82,
+    "competition": 17,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "hvac system repair",
+    "volume": 33100,
+    "cpc": 58.82,
+    "competition": 17,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "hvac unit repair",
+    "volume": 33100,
+    "cpc": 58.82,
+    "competition": 17,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "hvac repair near.me",
+    "volume": 60500,
+    "cpc": 36.92,
+    "competition": 6,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "hvac repair",
+    "volume": 74000,
+    "cpc": 33.34,
+    "competition": 8,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "hvac repairman",
+    "volume": 74000,
+    "cpc": 33.34,
+    "competition": 8,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "repairing hvac",
+    "volume": 74000,
+    "cpc": 33.34,
+    "competition": 8,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "hvac repairs",
+    "volume": 74000,
+    "cpc": 33.34,
+    "competition": 8,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "repair hvac",
+    "volume": 74000,
+    "cpc": 33.34,
+    "competition": 8,
+    "competitionLabel": "low"
+   }
+  ]
+ },
+ "Main Electrician - Nationwide - Variable Rate": {
+  "electrician": [
+   {
+    "keyword": "wages of an electrician",
+    "volume": 40500,
+    "cpc": 19.62,
+    "competition": 1,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "electrician starting pay",
+    "volume": 40500,
+    "cpc": 19.62,
+    "competition": 1,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "electrician pay rate",
+    "volume": 40500,
+    "cpc": 19.62,
+    "competition": 1,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "electrician pay rates",
+    "volume": 40500,
+    "cpc": 19.62,
+    "competition": 1,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "pay rate electrician",
+    "volume": 40500,
+    "cpc": 19.62,
+    "competition": 1,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "starting pay electrician",
+    "volume": 40500,
+    "cpc": 19.62,
+    "competition": 1,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "journeyperson electrician",
+    "volume": 14800,
+    "cpc": 11.49,
+    "competition": 10,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "electrician schooling",
+    "volume": 27100,
+    "cpc": 14.77,
+    "competition": 54,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "apprentice programs electrician",
+    "volume": 14800,
+    "cpc": 11.13,
+    "competition": 22,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "electrician unions",
+    "volume": 22200,
+    "cpc": 8.73,
+    "competition": 19,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "electrician labor union",
+    "volume": 22200,
+    "cpc": 8.73,
+    "competition": 19,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "electrician union",
+    "volume": 22200,
+    "cpc": 8.73,
+    "competition": 19,
+    "competitionLabel": "low"
+   }
+  ]
+ },
+ "Main Appliance Repair - Nationwide - Variable Rate": {
+  "appliance repair": [
+   {
+    "keyword": "appliance repair whirlpool dryer",
+    "volume": 40500,
+    "cpc": 15.74,
+    "competition": 22,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "appliance repair samsung dryer",
+    "volume": 60500,
+    "cpc": 13.79,
+    "competition": 26,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "samsung dryer appliance repair",
+    "volume": 60500,
+    "cpc": 13.79,
+    "competition": 26,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "appliance repair whirlpool washer",
+    "volume": 135000,
+    "cpc": 12.14,
+    "competition": 26,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "appliance repair miele",
+    "volume": 8100,
+    "cpc": 15.01,
+    "competition": 26,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "ge oven appliance repair",
+    "volume": 12100,
+    "cpc": 15.22,
+    "competition": 35,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "bosch dishwasher appliance repair",
+    "volume": 60500,
+    "cpc": 12.29,
+    "competition": 31,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "appliance repair bosch dishwasher",
+    "volume": 60500,
+    "cpc": 12.29,
+    "competition": 31,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "appliance repair bosch",
+    "volume": 60500,
+    "cpc": 12.29,
+    "competition": 31,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "appliance repair frigidaire",
+    "volume": 40500,
+    "cpc": 11.73,
+    "competition": 23,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "appliance repair appliance repair",
+    "volume": 110000,
+    "cpc": 11.32,
+    "competition": 34,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "appliance and repair",
+    "volume": 110000,
+    "cpc": 11.32,
+    "competition": 34,
+    "competitionLabel": "low"
+   }
+  ]
+ },
+ "Main Pest Control - Nationwide - Variable Rate": {
+  "pest control": [
+   {
+    "keyword": "pest control and",
+    "volume": 201000,
+    "cpc": 30.72,
+    "competition": 36,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "control of pest",
+    "volume": 201000,
+    "cpc": 30.72,
+    "competition": 36,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "control pest control",
+    "volume": 201000,
+    "cpc": 30.72,
+    "competition": 36,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "pest control control",
+    "volume": 201000,
+    "cpc": 30.72,
+    "competition": 36,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "control pest",
+    "volume": 201000,
+    "cpc": 30.72,
+    "competition": 36,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "control a pest",
+    "volume": 201000,
+    "cpc": 30.72,
+    "competition": 36,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "and pest control",
+    "volume": 201000,
+    "cpc": 30.72,
+    "competition": 36,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "pest and control",
+    "volume": 201000,
+    "cpc": 30.72,
+    "competition": 36,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "pest control pest",
+    "volume": 201000,
+    "cpc": 30.72,
+    "competition": 36,
+    "competitionLabel": "medium"
+   },
+   {
+    "keyword": "pest control roaches",
+    "volume": 135000,
+    "cpc": 26.45,
+    "competition": 29,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "cockroaches pest control",
+    "volume": 135000,
+    "cpc": 26.45,
+    "competition": 29,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "cockroach control pest",
+    "volume": 135000,
+    "cpc": 26.45,
+    "competition": 29,
+    "competitionLabel": "low"
+   }
+  ]
+ },
+ "Main Gutters - Nationwide - Variable Rate - Install only": {
+  "gutters": [
+   {
+    "keyword": "gutters installer",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "installed gutters",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "installing gutters",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "gutters install",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "installation of rain gutters",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "install new gutters",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "rain gutters installation",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "putting up gutters",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "install house gutters",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "install gutters",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "house gutters installed",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "gutters and installation",
+    "volume": 40500,
+    "cpc": 30.23,
+    "competition": 18,
+    "competitionLabel": "low"
+   }
+  ]
+ },
+ "Bath Remodeling": {
+  "bathroom remodel": [
+   {
+    "keyword": "remodel bathroom company",
+    "volume": 27100,
+    "cpc": 49.1,
+    "competition": 15,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "bathroom remodel company",
+    "volume": 27100,
+    "cpc": 49.1,
+    "competition": 15,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "bathroom remodel companies",
+    "volume": 27100,
+    "cpc": 49.1,
+    "competition": 15,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "bathroom remodel near.me",
+    "volume": 110000,
+    "cpc": 37.03,
+    "competition": 11,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "remodel bathroom contractor",
+    "volume": 74000,
+    "cpc": 34.43,
+    "competition": 7,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "remodel bathroom contractors",
+    "volume": 74000,
+    "cpc": 34.43,
+    "competition": 7,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "contractor bathroom remodel",
+    "volume": 74000,
+    "cpc": 34.43,
+    "competition": 7,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "contractors bathroom remodel",
+    "volume": 74000,
+    "cpc": 34.43,
+    "competition": 7,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "bathroom contractor remodel",
+    "volume": 74000,
+    "cpc": 34.43,
+    "competition": 7,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "bathroom remodel contractor",
+    "volume": 74000,
+    "cpc": 34.43,
+    "competition": 7,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "bathroom remodel contractors",
+    "volume": 74000,
+    "cpc": 34.43,
+    "competition": 7,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "remodel a bathroom",
+    "volume": 12100,
+    "cpc": 32.53,
+    "competition": 55,
+    "competitionLabel": "medium"
+   }
+  ]
+ },
+ "Kitchen Remodeling": {
+  "kitchen remodel": [
+   {
+    "keyword": "kitchen remodel contractor",
+    "volume": 49500,
+    "cpc": 24.65,
+    "competition": 3,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "kitchen remodel contractors",
+    "volume": 49500,
+    "cpc": 24.65,
+    "competition": 3,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "remodel kitchen contractor",
+    "volume": 49500,
+    "cpc": 24.65,
+    "competition": 3,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "remodel kitchen contractors",
+    "volume": 49500,
+    "cpc": 24.65,
+    "competition": 3,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "contractor remodel kitchen",
+    "volume": 49500,
+    "cpc": 24.65,
+    "competition": 3,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "contractor kitchen remodel",
+    "volume": 49500,
+    "cpc": 24.65,
+    "competition": 3,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "contractors kitchen remodel",
+    "volume": 49500,
+    "cpc": 24.65,
+    "competition": 3,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "kitchen remodel company",
+    "volume": 5400,
+    "cpc": 31.55,
+    "competition": 6,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "kitchen remodel companies",
+    "volume": 5400,
+    "cpc": 31.55,
+    "competition": 6,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "kitchen remodel near.me",
+    "volume": 90500,
+    "cpc": 19.06,
+    "competition": 6,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "bath and kitchen remodel",
+    "volume": 9900,
+    "cpc": 22.18,
+    "competition": 16,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "bathroom and kitchen remodel",
+    "volume": 9900,
+    "cpc": 22.18,
+    "competition": 16,
+    "competitionLabel": "low"
+   }
+  ]
+ },
+ "Pool Services": {
+  "pool service": [
+   {
+    "keyword": "blue science pool service",
+    "volume": 9900,
+    "cpc": 25.1,
+    "competition": 9,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "pool service cleaner",
+    "volume": 27100,
+    "cpc": 18.22,
+    "competition": 12,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "clean pool service",
+    "volume": 27100,
+    "cpc": 18.22,
+    "competition": 12,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "pool cleaners service",
+    "volume": 27100,
+    "cpc": 18.22,
+    "competition": 12,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "swimming pool cleaners service",
+    "volume": 27100,
+    "cpc": 18.22,
+    "competition": 12,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "pool cleaning service",
+    "volume": 27100,
+    "cpc": 18.22,
+    "competition": 12,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "swimming pool cleaning service",
+    "volume": 27100,
+    "cpc": 18.22,
+    "competition": 12,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "pool clean service",
+    "volume": 27100,
+    "cpc": 18.22,
+    "competition": 12,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "cleaning pool service",
+    "volume": 27100,
+    "cpc": 18.22,
+    "competition": 12,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "pool cleaning and service",
+    "volume": 27100,
+    "cpc": 18.22,
+    "competition": 12,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "pool service cleaning",
+    "volume": 27100,
+    "cpc": 18.22,
+    "competition": 12,
+    "competitionLabel": "low"
+   },
+   {
+    "keyword": "pool maintenance service",
+    "volume": 9900,
+    "cpc": 16.55,
+    "competition": 16,
+    "competitionLabel": "low"
+   }
+  ]
+ }
+}
