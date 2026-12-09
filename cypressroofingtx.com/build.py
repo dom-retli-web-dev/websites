@@ -172,7 +172,7 @@ def schema(page, trail):
     slug, kind = page["slug"], page.get("kind", "page")
     url = SITE + url_path(slug)
     org = {
-        "@type": "Organization",
+        "@type": "RoofingContractor",
         "@id": f"{SITE}/#organization",
         "name": BRAND,
         "url": f"{SITE}/",
