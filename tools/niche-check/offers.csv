@@ -8,26 +8,29 @@
 #   downloaded with leadsmart.py --download carry this per row and it overrides this column;
 #   shortlist prints a note if they ever disagree.
 # include: no = never shortlist this offer (e.g. a vertical you won't build sites for).
-offer,search_phrase,pays_on,include
-Bath Remodeling,bathroom remodel,call,yes
-Biohazard,biohazard cleanup,appointment,yes
-Decking Variable Rate,deck builder,appointment,yes
-Fire Damage,fire damage restoration,appointment,yes
-Foundation Repair,foundation repair,appointment,yes
-Garage Door - Nationwide up to $80,garage door repair,appointment,yes
-Kitchen Remodeling,kitchen remodel,call,yes
-Main Appliance Repair - Nationwide - Variable Rate,appliance repair,call,yes
-Main Electrician - Nationwide - Variable Rate,electrician,call,yes
-Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,yes
-Main HVAC - Nationwide - Variable Rate,hvac,call,yes
-Main Pest Control - Nationwide - Variable Rate,pest control,call,yes
-Main Plumbing - Nationwide - Variable Rate,plumber,call,yes
-Main Roofing - Nationwide - Variable Rate,roofing,call,yes
-Mold Removal,mold remediation,appointment,yes
-Painting,house painters,appointment,yes
-Pool Services,pool service,call,yes
-Siding Services - Up to $120,siding contractor,appointment,yes
-Solar Inbound - Variable Rate,solar panels,appointment,yes
-Water Damage Removal,water damage,appointment,yes
-Waterproofing,basement waterproofing,appointment,yes
-Windows,window replacement,appointment,yes
+# terms: the offer's call rules as LeadSmart gives them (minimum call length, hours, repair vs
+#   replacement, anything else the site should promise or avoid). Wrap in quotes if it has
+#   commas. verify_winners.py shows it next to each town and reminds you while it's blank.
+offer,search_phrase,pays_on,include,terms
+Bath Remodeling,bathroom remodel,call,yes,
+Biohazard,biohazard cleanup,appointment,yes,
+Decking Variable Rate,deck builder,appointment,yes,
+Fire Damage,fire damage restoration,appointment,yes,
+Foundation Repair,foundation repair,appointment,yes,
+Garage Door - Nationwide up to $80,garage door repair,appointment,yes,
+Kitchen Remodeling,kitchen remodel,call,yes,
+Main Appliance Repair - Nationwide - Variable Rate,appliance repair,call,yes,
+Main Electrician - Nationwide - Variable Rate,electrician,call,yes,
+Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,yes,
+Main HVAC - Nationwide - Variable Rate,hvac,call,yes,
+Main Pest Control - Nationwide - Variable Rate,pest control,call,yes,
+Main Plumbing - Nationwide - Variable Rate,plumber,call,yes,
+Main Roofing - Nationwide - Variable Rate,roofing,call,yes,
+Mold Removal,mold remediation,appointment,yes,
+Painting,house painters,appointment,yes,
+Pool Services,pool service,call,yes,
+Siding Services - Up to $120,siding contractor,appointment,yes,
+Solar Inbound - Variable Rate,solar panels,appointment,yes,
+Water Damage Removal,water damage,appointment,yes,
+Waterproofing,basement waterproofing,appointment,yes,
+Windows,window replacement,appointment,yes,

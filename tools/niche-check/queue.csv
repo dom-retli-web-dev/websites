@@ -1,0 +1,1078 @@
+status,city,state,offer,search_phrase,pays_on,payout_typical,payout_max,value_per_call,zip_count,zips,location,report_file,checked_at,note,key
+pending,Goodyear,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,2,85338 85395,,,,,az|goodyear|water damage removal
+pending,Mesa,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,7,85211 85214 85215 85216 85274 85275 85277,,,,,az|mesa|water damage removal
+pending,New River,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,2,85087 85097,,,,,az|new river|water damage removal
+pending,Peoria,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,6,85345 85380 85381 85382 85383 85385,,,,,az|peoria|water damage removal
+pending,Scottsdale,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,7,85252 85255 85261 85262 85266 85267 85271,,,,,az|scottsdale|water damage removal
+pending,Sun City,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,3,85351 85372 85373,,,,,az|sun city|water damage removal
+pending,Sun City West,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,2,85375 85376,,,,,az|sun city west|water damage removal
+pending,Surprise,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,5,85374 85378 85379 85387 85388,,,,,az|surprise|water damage removal
+pending,Shrewsbury,MA,Bath Remodeling,bathroom remodel,call,163.5,163.5,163.5,2,01545 01546,,,,,ma|shrewsbury|bath remodeling
+pending,Westminster,MA,Bath Remodeling,bathroom remodel,call,163.5,163.5,163.5,2,01441 01473,,,,,ma|westminster|bath remodeling
+pending,Caldwell,ID,Water Damage Removal,water damage,appointment,478.0,478.0,157.74,3,83605 83606 83607,,,,,id|caldwell|water damage removal
+pending,Meridian,ID,Water Damage Removal,water damage,appointment,478.0,478.0,157.74,3,83642 83646 83680,,,,,id|meridian|water damage removal
+pending,Nampa,ID,Water Damage Removal,water damage,appointment,478.0,478.0,157.74,5,83651 83652 83653 83686 83687,,,,,id|nampa|water damage removal
+pending,Cleveland,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,157.5,166.25,157.5,2,77327 77328,,,,,tx|cleveland|main roofing - nationwide - variable rate
+pending,Elizabeth,NJ,Main Roofing - Nationwide - Variable Rate,roofing,call,150.42,171.68,150.42,4,07201 07202 07207 07208,,,,,nj|elizabeth|main roofing - nationwide - variable rate
+pending,San Marcos,TX,Water Damage Removal,water damage,appointment,452.0,452.0,149.16,2,78666 78667,,,,,tx|san marcos|water damage removal
+pending,Wesley Chapel,FL,Bath Remodeling,bathroom remodel,call,149.0,149.0,149.0,3,33543 33544 33545,,,,,fl|wesley chapel|bath remodeling
+pending,Zephyrhills,FL,Bath Remodeling,bathroom remodel,call,149.0,149.0,149.0,4,33539 33540 33541 33542,,,,,fl|zephyrhills|bath remodeling
+pending,Edmonds,WA,Bath Remodeling,bathroom remodel,call,149.0,149.0,149.0,2,98020 98026,,,,,wa|edmonds|bath remodeling
+pending,Everett,WA,Bath Remodeling,bathroom remodel,call,149.0,149.0,149.0,7,98201 98203 98204 98206 98207 98208 98213,,,,,wa|everett|bath remodeling
+pending,Lynnwood,WA,Bath Remodeling,bathroom remodel,call,149.0,149.0,149.0,4,98036 98037 98046 98087,,,,,wa|lynnwood|bath remodeling
+pending,Marysville,WA,Bath Remodeling,bathroom remodel,call,149.0,149.0,149.0,2,98270 98271,,,,,wa|marysville|bath remodeling
+pending,Snohomish,WA,Bath Remodeling,bathroom remodel,call,149.0,149.0,149.0,3,98290 98291 98296,,,,,wa|snohomish|bath remodeling
+pending,Bay City,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,148.75,148.75,148.75,2,77404 77414,,,,,tx|bay city|main roofing - nationwide - variable rate
+pending,Brenham,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,148.75,148.75,148.75,2,77833 77834,,,,,tx|brenham|main roofing - nationwide - variable rate
+pending,Bryan,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,148.75,148.75,148.75,7,77801 77802 77803 77805 77806 77807 77808,,,,,tx|bryan|main roofing - nationwide - variable rate
+pending,College Station,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,148.75,148.75,148.75,6,77840 77841 77842 77843 77844 77845,,,,,tx|college station|main roofing - nationwide - variable rate
+pending,Orange,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,148.75,148.75,148.75,3,77630 77631 77632,,,,,tx|orange|main roofing - nationwide - variable rate
+pending,Port Arthur,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,148.75,148.75,148.75,4,77640 77641 77642 77643,,,,,tx|port arthur|main roofing - nationwide - variable rate
+pending,Round Top,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,148.75,148.75,148.75,2,78954 78961,,,,,tx|round top|main roofing - nationwide - variable rate
+pending,Vidor,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,148.75,148.75,148.75,2,77662 77670,,,,,tx|vidor|main roofing - nationwide - variable rate
+pending,Summit,NJ,Main Roofing - Nationwide - Variable Rate,roofing,call,146.22,171.68,146.22,2,07901 07902,,,,,nj|summit|main roofing - nationwide - variable rate
+pending,Westfield,NJ,Main Roofing - Nationwide - Variable Rate,roofing,call,146.22,171.68,146.22,2,07090 07091,,,,,nj|westfield|main roofing - nationwide - variable rate
+pending,Auburn,WA,Water Damage Removal,water damage,appointment,442.5,442.5,146.03,4,98001 98002 98071 98092,,,,,wa|auburn|water damage removal
+pending,Bellevue,WA,Water Damage Removal,water damage,appointment,442.5,442.5,146.03,7,98004 98005 98006 98007 98008 98009 98015,,,,,wa|bellevue|water damage removal
+pending,Federal Way,WA,Water Damage Removal,water damage,appointment,442.5,442.5,146.03,4,98003 98023 98063 98093,,,,,wa|federal way|water damage removal
+pending,Issaquah,WA,Water Damage Removal,water damage,appointment,442.5,442.5,146.03,2,98027 98029,,,,,wa|issaquah|water damage removal
+pending,Kent,WA,Water Damage Removal,water damage,appointment,442.5,442.5,146.03,7,98030 98031 98032 98035 98042 98064 98089,,,,,wa|kent|water damage removal
+pending,Kirkland,WA,Water Damage Removal,water damage,appointment,442.5,442.5,146.03,3,98033 98034 98083,,,,,wa|kirkland|water damage removal
+pending,Redmond,WA,Water Damage Removal,water damage,appointment,442.5,442.5,146.03,3,98052 98053 98073,,,,,wa|redmond|water damage removal
+pending,Renton,WA,Water Damage Removal,water damage,appointment,442.5,442.5,146.03,5,98055 98056 98057 98058 98059,,,,,wa|renton|water damage removal
+pending,Sammamish,WA,Water Damage Removal,water damage,appointment,442.5,442.5,146.03,2,98074 98075,,,,,wa|sammamish|water damage removal
+pending,Woodinville,WA,Water Damage Removal,water damage,appointment,442.5,442.5,146.03,2,98072 98077,,,,,wa|woodinville|water damage removal
+pending,Marco Island,FL,Bath Remodeling,bathroom remodel,call,146.0,146.0,146.0,2,34145 34146,,,,,fl|marco island|bath remodeling
+pending,Bonita Springs,FL,Bath Remodeling,bathroom remodel,call,145.5,145.5,145.5,4,34133 34134 34135 34136,,,,,fl|bonita springs|bath remodeling
+pending,Cape Coral,FL,Bath Remodeling,bathroom remodel,call,145.5,145.5,145.5,8,33904 33909 33910 33914 33915 33990 33991 33993,,,,,fl|cape coral|bath remodeling
+pending,Estero,FL,Bath Remodeling,bathroom remodel,call,145.5,145.5,145.5,2,33928 33929,,,,,fl|estero|bath remodeling
+pending,Fort Myers Beach,FL,Bath Remodeling,bathroom remodel,call,145.5,145.5,145.5,2,33931 33932,,,,,fl|fort myers beach|bath remodeling
+pending,North Fort Myers,FL,Bath Remodeling,bathroom remodel,call,145.5,145.5,145.5,3,33903 33917 33918,,,,,fl|north fort myers|bath remodeling
+pending,Brandon,FL,Bath Remodeling,bathroom remodel,call,145.0,145.0,145.0,2,33510 33511,,,,,fl|brandon|bath remodeling
+pending,Lutz,FL,Bath Remodeling,bathroom remodel,call,145.0,145.0,145.0,4,33548 33549 33558 33559,,,,,fl|lutz|bath remodeling
+pending,Bothell,WA,Water Damage Removal,water damage,appointment,438.25,442.5,144.62,4,98011 98012 98021 98041,,,,,wa|bothell|water damage removal
+pending,Largo,FL,Bath Remodeling,bathroom remodel,call,143.5,143.5,143.5,6,33770 33771 33773 33774 33778 33779,,,,,fl|largo|bath remodeling
+pending,Palm Harbor,FL,Bath Remodeling,bathroom remodel,call,143.5,143.5,143.5,4,34682 34683 34684 34685,,,,,fl|palm harbor|bath remodeling
+pending,Pinellas Park,FL,Bath Remodeling,bathroom remodel,call,143.5,143.5,143.5,3,33780 33781 33782,,,,,fl|pinellas park|bath remodeling
+pending,Seminole,FL,Bath Remodeling,bathroom remodel,call,143.5,143.5,143.5,4,33772 33775 33776 33777,,,,,fl|seminole|bath remodeling
+pending,Tarpon Springs,FL,Bath Remodeling,bathroom remodel,call,143.5,143.5,143.5,2,34688 34689,,,,,fl|tarpon springs|bath remodeling
+pending,Hackensack,NJ,Main Roofing - Nationwide - Variable Rate,roofing,call,143.35,165.95,143.35,2,07601 07602,,,,,nj|hackensack|main roofing - nationwide - variable rate
+pending,Allen,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,75002 75013,,,,,tx|allen|water damage removal
+pending,Bedford,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,3,76021 76022 76095,,,,,tx|bedford|water damage removal
+pending,Cedar Hill,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,75104 75106,,,,,tx|cedar hill|water damage removal
+pending,Coppell,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,75019 75099,,,,,tx|coppell|water damage removal
+pending,Denison,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,75020 75021,,,,,tx|denison|water damage removal
+pending,Desoto,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,75115 75123,,,,,tx|desoto|water damage removal
+pending,Duncanville,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,3,75116 75137 75138,,,,,tx|duncanville|water damage removal
+pending,Euless,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,76039 76040,,,,,tx|euless|water damage removal
+pending,Garland,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,9,75040 75041 75042 75043 75044 75045 75046 75047 75049,,,,,tx|garland|water damage removal
+pending,Grand Prairie,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,5,75050 75051 75052 75053 75054,,,,,tx|grand prairie|water damage removal
+pending,Grapevine,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,76051 76099,,,,,tx|grapevine|water damage removal
+pending,Hurst,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,76053 76054,,,,,tx|hurst|water damage removal
+pending,Irving,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,10,75014 75015 75016 75017 75038 75039 75060 75061 75062 75063,,,,,tx|irving|water damage removal
+pending,Keller,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,76244 76248,,,,,tx|keller|water damage removal
+pending,Lancaster,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,75134 75146,,,,,tx|lancaster|water damage removal
+pending,Mckinney,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,3,75069 75070 75071,,,,,tx|mckinney|water damage removal
+pending,Mesquite,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,5,75149 75150 75181 75185 75187,,,,,tx|mesquite|water damage removal
+pending,North Richland Hills,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,76180 76182,,,,,tx|north richland hills|water damage removal
+pending,Plano,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,9,75023 75024 75025 75026 75074 75075 75086 75093 75094,,,,,tx|plano|water damage removal
+pending,Richardson,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,5,75080 75081 75082 75083 75085,,,,,tx|richardson|water damage removal
+pending,Rockwall,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,75032 75087,,,,,tx|rockwall|water damage removal
+pending,Rowlett,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,3,75030 75088 75089,,,,,tx|rowlett|water damage removal
+pending,Sherman,TX,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,3,75090 75091 75092,,,,,tx|sherman|water damage removal
+pending,Orem,UT,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,3,84057 84058 84097,,,,,ut|orem|water damage removal
+pending,Provo,UT,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,6,84601 84602 84603 84604 84605 84606,,,,,ut|provo|water damage removal
+pending,Edmonds,WA,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,98020 98026,,,,,wa|edmonds|water damage removal
+pending,Everett,WA,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,7,98201 98203 98204 98206 98207 98208 98213,,,,,wa|everett|water damage removal
+pending,Lacey,WA,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,98503 98509,,,,,wa|lacey|water damage removal
+pending,Lynnwood,WA,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,4,98036 98037 98046 98087,,,,,wa|lynnwood|water damage removal
+pending,Marysville,WA,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,2,98270 98271,,,,,wa|marysville|water damage removal
+pending,Snohomish,WA,Water Damage Removal,water damage,appointment,434.0,434.0,143.22,3,98290 98291 98296,,,,,wa|snohomish|water damage removal
+pending,Perth Amboy,NJ,Main Roofing - Nationwide - Variable Rate,roofing,call,141.84,171.68,141.84,2,08861 08862,,,,,nj|perth amboy|main roofing - nationwide - variable rate
+pending,Secaucus,NJ,Main Roofing - Nationwide - Variable Rate,roofing,call,141.84,171.68,141.84,2,07094 07096,,,,,nj|secaucus|main roofing - nationwide - variable rate
+pending,Bothell,WA,Bath Remodeling,bathroom remodel,call,140.25,149.0,140.25,4,98011 98012 98021 98041,,,,,wa|bothell|bath remodeling
+pending,Agoura Hills,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,91301 91376,,,,,ca|agoura hills|main roofing - nationwide - variable rate
+pending,Alhambra,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,6,91801 91802 91803 91804 91896 91899,,,,,ca|alhambra|main roofing - nationwide - variable rate
+pending,Aliso Viejo,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,92656 92698,,,,,ca|aliso viejo|main roofing - nationwide - variable rate
+pending,Altadena,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,91001 91003,,,,,ca|altadena|main roofing - nationwide - variable rate
+pending,Arcadia,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,4,91006 91007 91066 91077,,,,,ca|arcadia|main roofing - nationwide - variable rate
+pending,Artesia,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,90701 90702,,,,,ca|artesia|main roofing - nationwide - variable rate
+pending,Bellflower,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,90706 90707,,,,,ca|bellflower|main roofing - nationwide - variable rate
+pending,Beverly Hills,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,5,90209 90210 90211 90212 90213,,,,,ca|beverly hills|main roofing - nationwide - variable rate
+pending,Brea,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,92821 92822 92823,,,,,ca|brea|main roofing - nationwide - variable rate
+pending,Buena Park,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,4,90620 90621 90622 90624,,,,,ca|buena park|main roofing - nationwide - variable rate
+pending,Calabasas,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,91302 91372,,,,,ca|calabasas|main roofing - nationwide - variable rate
+pending,Camarillo,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,93010 93011 93012,,,,,ca|camarillo|main roofing - nationwide - variable rate
+pending,Canoga Park,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,4,91303 91304 91305 91309,,,,,ca|canoga park|main roofing - nationwide - variable rate
+pending,Canyon Country,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,91351 91386 91387,,,,,ca|canyon country|main roofing - nationwide - variable rate
+pending,Carson,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,5,90745 90746 90747 90749 90895,,,,,ca|carson|main roofing - nationwide - variable rate
+pending,Castaic,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,91310 91384,,,,,ca|castaic|main roofing - nationwide - variable rate
+pending,Chatsworth,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,91311 91313,,,,,ca|chatsworth|main roofing - nationwide - variable rate
+pending,Chino,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,91708 91710,,,,,ca|chino|main roofing - nationwide - variable rate
+pending,City Of Industry,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,91714 91715 91716,,,,,ca|city of industry|main roofing - nationwide - variable rate
+pending,Compton,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,5,90220 90221 90222 90223 90224,,,,,ca|compton|main roofing - nationwide - variable rate
+pending,Corona,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,7,92877 92878 92879 92880 92881 92882 92883,,,,,ca|corona|main roofing - nationwide - variable rate
+pending,Costa Mesa,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,92626 92627 92628,,,,,ca|costa mesa|main roofing - nationwide - variable rate
+pending,Covina,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,91722 91723 91724,,,,,ca|covina|main roofing - nationwide - variable rate
+pending,Culver City,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,4,90230 90231 90232 90233,,,,,ca|culver city|main roofing - nationwide - variable rate
+pending,Downey,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,4,90239 90240 90241 90242,,,,,ca|downey|main roofing - nationwide - variable rate
+pending,Duarte,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,91008 91009 91010,,,,,ca|duarte|main roofing - nationwide - variable rate
+pending,El Monte,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,4,91731 91732 91734 91735,,,,,ca|el monte|main roofing - nationwide - variable rate
+pending,Encino,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,4,91316 91416 91426 91436,,,,,ca|encino|main roofing - nationwide - variable rate
+pending,Fillmore,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,93015 93016,,,,,ca|fillmore|main roofing - nationwide - variable rate
+pending,Fontana,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,5,92331 92334 92335 92336 92337,,,,,ca|fontana|main roofing - nationwide - variable rate
+pending,Fountain Valley,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,92708 92728,,,,,ca|fountain valley|main roofing - nationwide - variable rate
+pending,Fullerton,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,8,92831 92832 92833 92834 92835 92836 92837 92838,,,,,ca|fullerton|main roofing - nationwide - variable rate
+pending,Garden Grove,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,7,92840 92841 92842 92843 92844 92845 92846,,,,,ca|garden grove|main roofing - nationwide - variable rate
+pending,Gardena,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,90247 90248 90249,,,,,ca|gardena|main roofing - nationwide - variable rate
+pending,Glendora,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,91740 91741,,,,,ca|glendora|main roofing - nationwide - variable rate
+pending,Granada Hills,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,91344 91394,,,,,ca|granada hills|main roofing - nationwide - variable rate
+pending,Hawthorne,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,90250 90251,,,,,ca|hawthorne|main roofing - nationwide - variable rate
+pending,Hesperia,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,92340 92344 92345,,,,,ca|hesperia|main roofing - nationwide - variable rate
+pending,Huntington Beach,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,6,92605 92615 92646 92647 92648 92649,,,,,ca|huntington beach|main roofing - nationwide - variable rate
+pending,La Canada Flintridge,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,91011 91012,,,,,ca|la canada flintridge|main roofing - nationwide - variable rate
+pending,La Crescenta,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,91214 91224,,,,,ca|la crescenta|main roofing - nationwide - variable rate
+pending,La Habra,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,90631 90632 90633,,,,,ca|la habra|main roofing - nationwide - variable rate
+pending,La Mirada,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,90637 90638 90639,,,,,ca|la mirada|main roofing - nationwide - variable rate
+pending,La Puente,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,4,91744 91746 91747 91749,,,,,ca|la puente|main roofing - nationwide - variable rate
+pending,Laguna Beach,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,92651 92652,,,,,ca|laguna beach|main roofing - nationwide - variable rate
+pending,Laguna Hills,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,92653 92654,,,,,ca|laguna hills|main roofing - nationwide - variable rate
+pending,Laguna Niguel,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,92607 92677,,,,,ca|laguna niguel|main roofing - nationwide - variable rate
+pending,Lakewood,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,5,90711 90712 90713 90714 90715,,,,,ca|lakewood|main roofing - nationwide - variable rate
+pending,Lancaster,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,6,93534 93535 93536 93539 93584 93586,,,,,ca|lancaster|main roofing - nationwide - variable rate
+pending,Lawndale,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,90260 90261,,,,,ca|lawndale|main roofing - nationwide - variable rate
+pending,Loma Linda,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,92350 92354 92357,,,,,ca|loma linda|main roofing - nationwide - variable rate
+pending,Los Alamitos,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,90720 90721,,,,,ca|los alamitos|main roofing - nationwide - variable rate
+pending,Malibu,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,90263 90264 90265,,,,,ca|malibu|main roofing - nationwide - variable rate
+pending,Manhattan Beach,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,90266 90267,,,,,ca|manhattan beach|main roofing - nationwide - variable rate
+pending,Marina Del Rey,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,2,90292 90295,,,,,ca|marina del rey|main roofing - nationwide - variable rate
+pending,Mission Hills,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,91345 91346 91395,,,,,ca|mission hills|main roofing - nationwide - variable rate
+pending,Mission Viejo,CA,Main Roofing - Nationwide - Variable Rate,roofing,call,140.0,140.0,140.0,3,92690 92691 92692,,,,,ca|mission viejo|main roofing - nationwide - variable rate
+pending,Buford,GA,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,3,30515 30518 30519,,,,,ga|buford|water damage removal
+pending,Duluth,GA,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,5,30095 30096 30097 30098 30099,,,,,ga|duluth|water damage removal
+pending,Lawrenceville,GA,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,6,30042 30043 30044 30045 30046 30049,,,,,ga|lawrenceville|water damage removal
+pending,Lilburn,GA,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,2,30047 30048,,,,,ga|lilburn|water damage removal
+pending,Norcross,GA,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,5,30003 30010 30071 30091 30093,,,,,ga|norcross|water damage removal
+pending,North Metro,GA,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,2,30026 30029,,,,,ga|north metro|water damage removal
+pending,Snellville,GA,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,2,30039 30078,,,,,ga|snellville|water damage removal
+pending,Sandy,UT,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,6,84070 84090 84091 84092 84093 84094,,,,,ut|sandy|water damage removal
+pending,South Jordan,UT,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,2,84009 84095,,,,,ut|south jordan|water damage removal
+pending,West Jordan,UT,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,3,84081 84084 84088,,,,,ut|west jordan|water damage removal
+pending,West Valley City,UT,Water Damage Removal,water damage,appointment,422.0,422.0,139.26,3,84119 84120 84128,,,,,ut|west valley city|water damage removal
+pending,Austell,GA,Water Damage Removal,water damage,appointment,406.5,406.5,134.15,2,30106 30168,,,,,ga|austell|water damage removal
+pending,Kennesaw,GA,Water Damage Removal,water damage,appointment,406.5,406.5,134.15,5,30144 30152 30156 30160 31144,,,,,ga|kennesaw|water damage removal
+pending,Smyrna,GA,Water Damage Removal,water damage,appointment,406.5,406.5,134.15,3,30080 30081 30082,,,,,ga|smyrna|water damage removal
+pending,Acworth,GA,Water Damage Removal,water damage,appointment,402.25,406.5,132.74,2,30101 30102,,,,,ga|acworth|water damage removal
+pending,Beverly Hills,FL,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,2,34464 34465,,,,,fl|beverly hills|bath remodeling
+pending,Crystal River,FL,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,3,34423 34428 34429,,,,,fl|crystal river|bath remodeling
+pending,Hernando,FL,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,2,34441 34442,,,,,fl|hernando|bath remodeling
+pending,Homosassa,FL,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,3,34446 34448 34487,,,,,fl|homosassa|bath remodeling
+pending,Inverness,FL,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,4,34450 34451 34452 34453,,,,,fl|inverness|bath remodeling
+pending,Lecanto,FL,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,2,34460 34461,,,,,fl|lecanto|bath remodeling
+pending,Auburn,WA,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,4,98001 98002 98071 98092,,,,,wa|auburn|bath remodeling
+pending,Bellevue,WA,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,7,98004 98005 98006 98007 98008 98009 98015,,,,,wa|bellevue|bath remodeling
+pending,Federal Way,WA,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,4,98003 98023 98063 98093,,,,,wa|federal way|bath remodeling
+pending,Issaquah,WA,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,2,98027 98029,,,,,wa|issaquah|bath remodeling
+pending,Kent,WA,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,7,98030 98031 98032 98035 98042 98064 98089,,,,,wa|kent|bath remodeling
+pending,Kirkland,WA,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,3,98033 98034 98083,,,,,wa|kirkland|bath remodeling
+pending,Redmond,WA,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,3,98052 98053 98073,,,,,wa|redmond|bath remodeling
+pending,Renton,WA,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,5,98055 98056 98057 98058 98059,,,,,wa|renton|bath remodeling
+pending,Sammamish,WA,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,2,98074 98075,,,,,wa|sammamish|bath remodeling
+pending,Woodinville,WA,Bath Remodeling,bathroom remodel,call,131.5,131.5,131.5,2,98072 98077,,,,,wa|woodinville|bath remodeling
+pending,Boynton Beach,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,9,33424 33425 33426 33435 33436 33437 33472 33473 33474,,,,,fl|boynton beach|water damage removal
+pending,Coral Springs,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,3,33065 33071 33075,,,,,fl|coral springs|water damage removal
+pending,Deerfield Beach,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,3,33441 33442 33443,,,,,fl|deerfield beach|water damage removal
+pending,Delray Beach,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,7,33444 33445 33446 33448 33482 33483 33484,,,,,fl|delray beach|water damage removal
+pending,Hallandale,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,2,33008 33009,,,,,fl|hallandale|water damage removal
+pending,Hialeah,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,10,33002 33010 33011 33012 33013 33014 33015 33016 33017 33018,,,,,fl|hialeah|water damage removal
+pending,Homestead,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,9,33030 33031 33032 33033 33034 33035 33039 33090 33092,,,,,fl|homestead|water damage removal
+pending,Jupiter,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,5,33458 33468 33469 33477 33478,,,,,fl|jupiter|water damage removal
+pending,Lake Worth,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,7,33449 33461 33462 33463 33465 33466 33467,,,,,fl|lake worth|water damage removal
+pending,Miami Beach,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,7,33109 33119 33139 33140 33141 33154 33239,,,,,fl|miami beach|water damage removal
+pending,Opa Locka,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,2,33054 33055,,,,,fl|opa locka|water damage removal
+pending,Palm Beach Gardens,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,2,33410 33418,,,,,fl|palm beach gardens|water damage removal
+pending,Pembroke Pines,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,2,33028 33082,,,,,fl|pembroke pines|water damage removal
+pending,Port Saint Lucie,FL,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,8,34952 34953 34983 34984 34985 34986 34987 34988,,,,,fl|port saint lucie|water damage removal
+pending,Alpharetta,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,5,30004 30005 30009 30022 30023,,,,,ga|alpharetta|water damage removal
+pending,Canton,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,3,30114 30115 30169,,,,,ga|canton|water damage removal
+pending,Cumming,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,3,30028 30040 30041,,,,,ga|cumming|water damage removal
+pending,Decatur,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,8,30030 30031 30032 30033 30034 30035 30036 30037,,,,,ga|decatur|water damage removal
+pending,Gainesville,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,5,30501 30503 30504 30506 30507,,,,,ga|gainesville|water damage removal
+pending,Lithonia,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,2,30038 30058,,,,,ga|lithonia|water damage removal
+pending,Mcdonough,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,2,30252 30253,,,,,ga|mcdonough|water damage removal
+pending,Roswell,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,3,30075 30076 30077,,,,,ga|roswell|water damage removal
+pending,Stone Mountain,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,4,30083 30086 30087 30088,,,,,ga|stone mountain|water damage removal
+pending,Tucker,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,2,30084 30085,,,,,ga|tucker|water damage removal
+pending,Woodstock,GA,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,2,30188 30189,,,,,ga|woodstock|water damage removal
+pending,Antioch,TN,Water Damage Removal,water damage,appointment,398.0,398.0,131.34,2,37011 37013,,,,,tn|antioch|water damage removal
+pending,Englewood,FL,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,34223 34224 34295,,,,,fl|englewood|kitchen remodeling
+pending,Nokomis,FL,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,34274 34275,,,,,fl|nokomis|kitchen remodeling
+pending,North Port,FL,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,6,34286 34287 34288 34289 34290 34291,,,,,fl|north port|kitchen remodeling
+pending,Palmetto,FL,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,34220 34221,,,,,fl|palmetto|kitchen remodeling
+pending,Venice,FL,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,4,34284 34285 34292 34293,,,,,fl|venice|kitchen remodeling
+pending,Alpharetta,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,5,30004 30005 30009 30022 30023,,,,,ga|alpharetta|kitchen remodeling
+pending,Austell,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,30106 30168,,,,,ga|austell|kitchen remodeling
+pending,Buford,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,30515 30518 30519,,,,,ga|buford|kitchen remodeling
+pending,Conyers,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,30012 30013 30094,,,,,ga|conyers|kitchen remodeling
+pending,Decatur,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,8,30030 30031 30032 30033 30034 30035 30036 30037,,,,,ga|decatur|kitchen remodeling
+pending,Douglasville,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,4,30133 30134 30135 30154,,,,,ga|douglasville|kitchen remodeling
+pending,Duluth,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,5,30095 30096 30097 30098 30099,,,,,ga|duluth|kitchen remodeling
+pending,Forest Park,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,30297 30298,,,,,ga|forest park|kitchen remodeling
+pending,Jonesboro,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,30236 30237 30238,,,,,ga|jonesboro|kitchen remodeling
+pending,Kennesaw,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,5,30144 30152 30156 30160 31144,,,,,ga|kennesaw|kitchen remodeling
+pending,Lawrenceville,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,6,30042 30043 30044 30045 30046 30049,,,,,ga|lawrenceville|kitchen remodeling
+pending,Lilburn,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,30047 30048,,,,,ga|lilburn|kitchen remodeling
+pending,Lithonia,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,30038 30058,,,,,ga|lithonia|kitchen remodeling
+pending,Monroe,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,30655 30656,,,,,ga|monroe|kitchen remodeling
+pending,Morrow,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,30260 30287,,,,,ga|morrow|kitchen remodeling
+pending,Norcross,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,5,30003 30010 30071 30091 30093,,,,,ga|norcross|kitchen remodeling
+pending,North Metro,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,30026 30029,,,,,ga|north metro|kitchen remodeling
+pending,Riverdale,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,30274 30296,,,,,ga|riverdale|kitchen remodeling
+pending,Roswell,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,30075 30076 30077,,,,,ga|roswell|kitchen remodeling
+pending,Smyrna,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,30080 30081 30082,,,,,ga|smyrna|kitchen remodeling
+pending,Snellville,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,30039 30078,,,,,ga|snellville|kitchen remodeling
+pending,Stone Mountain,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,4,30083 30086 30087 30088,,,,,ga|stone mountain|kitchen remodeling
+pending,Tucker,GA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,30084 30085,,,,,ga|tucker|kitchen remodeling
+pending,Acton,MA,Bath Remodeling,bathroom remodel,call,130.0,130.0,130.0,2,01718 01720,,,,,ma|acton|bath remodeling
+pending,Billerica,MA,Bath Remodeling,bathroom remodel,call,130.0,130.0,130.0,2,01821 01822,,,,,ma|billerica|bath remodeling
+pending,Burlington,MA,Bath Remodeling,bathroom remodel,call,130.0,130.0,130.0,2,01803 01805,,,,,ma|burlington|bath remodeling
+pending,Framingham,MA,Bath Remodeling,bathroom remodel,call,130.0,130.0,130.0,5,01701 01702 01703 01704 01705,,,,,ma|framingham|bath remodeling
+pending,Groton,MA,Bath Remodeling,bathroom remodel,call,130.0,130.0,130.0,3,01450 01470 01471,,,,,ma|groton|bath remodeling
+pending,Lexington,MA,Bath Remodeling,bathroom remodel,call,130.0,130.0,130.0,2,02420 02421,,,,,ma|lexington|bath remodeling
+pending,Lowell,MA,Bath Remodeling,bathroom remodel,call,130.0,130.0,130.0,5,01850 01851 01852 01853 01854,,,,,ma|lowell|bath remodeling
+pending,North Reading,MA,Bath Remodeling,bathroom remodel,call,130.0,130.0,130.0,2,01864 01889,,,,,ma|north reading|bath remodeling
+pending,Waltham,MA,Bath Remodeling,bathroom remodel,call,130.0,130.0,130.0,4,02451 02452 02453 02454,,,,,ma|waltham|bath remodeling
+pending,Woburn,MA,Bath Remodeling,bathroom remodel,call,130.0,130.0,130.0,3,01801 01813 01815,,,,,ma|woburn|bath remodeling
+pending,Dublin,OH,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,43016 43017,,,,,oh|dublin|kitchen remodeling
+pending,Fairfield,OH,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,45014 45018,,,,,oh|fairfield|kitchen remodeling
+pending,Groveport,OH,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,43125 43195 43199,,,,,oh|groveport|kitchen remodeling
+pending,Hamilton,OH,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,4,45011 45012 45013 45015,,,,,oh|hamilton|kitchen remodeling
+pending,Lockbourne,OH,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,43137 43194,,,,,oh|lockbourne|kitchen remodeling
+pending,Miamisburg,OH,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,45342 45343,,,,,oh|miamisburg|kitchen remodeling
+pending,Middletown,OH,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,45042 45044,,,,,oh|middletown|kitchen remodeling
+pending,Reynoldsburg,OH,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,43068 43069,,,,,oh|reynoldsburg|kitchen remodeling
+pending,West Chester,OH,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,45069 45071,,,,,oh|west chester|kitchen remodeling
+pending,Westerville,OH,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,43081 43082 43086,,,,,oh|westerville|kitchen remodeling
+pending,Auburn,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,4,98001 98002 98071 98092,,,,,wa|auburn|kitchen remodeling
+pending,Bellevue,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,7,98004 98005 98006 98007 98008 98009 98015,,,,,wa|bellevue|kitchen remodeling
+pending,Bellingham,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,5,98225 98226 98227 98228 98229,,,,,wa|bellingham|kitchen remodeling
+pending,Blaine,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,98230 98231,,,,,wa|blaine|kitchen remodeling
+pending,Bothell,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,4,98011 98012 98021 98041,,,,,wa|bothell|kitchen remodeling
+pending,Edmonds,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,98020 98026,,,,,wa|edmonds|kitchen remodeling
+pending,Everett,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,7,98201 98203 98204 98206 98207 98208 98213,,,,,wa|everett|kitchen remodeling
+pending,Federal Way,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,4,98003 98023 98063 98093,,,,,wa|federal way|kitchen remodeling
+pending,Gig Harbor,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,98329 98332 98335,,,,,wa|gig harbor|kitchen remodeling
+pending,Issaquah,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,98027 98029,,,,,wa|issaquah|kitchen remodeling
+pending,Kent,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,7,98030 98031 98032 98035 98042 98064 98089,,,,,wa|kent|kitchen remodeling
+pending,Kirkland,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,98033 98034 98083,,,,,wa|kirkland|kitchen remodeling
+pending,Lakewood,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,5,98439 98496 98497 98498 98499,,,,,wa|lakewood|kitchen remodeling
+pending,Lynnwood,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,4,98036 98037 98046 98087,,,,,wa|lynnwood|kitchen remodeling
+pending,Marysville,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,98270 98271,,,,,wa|marysville|kitchen remodeling
+pending,Puyallup,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,5,98371 98372 98373 98374 98375,,,,,wa|puyallup|kitchen remodeling
+pending,Redmond,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,98052 98053 98073,,,,,wa|redmond|kitchen remodeling
+pending,Renton,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,5,98055 98056 98057 98058 98059,,,,,wa|renton|kitchen remodeling
+pending,Sammamish,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,98074 98075,,,,,wa|sammamish|kitchen remodeling
+pending,Snohomish,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,3,98290 98291 98296,,,,,wa|snohomish|kitchen remodeling
+pending,Sumner,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,98352 98390,,,,,wa|sumner|kitchen remodeling
+pending,Woodinville,WA,Kitchen Remodeling,kitchen remodel,call,130.0,130.0,130.0,2,98072 98077,,,,,wa|woodinville|kitchen remodeling
+pending,Alachua,FL,Bath Remodeling,bathroom remodel,call,127.0,127.0,127.0,2,32615 32616,,,,,fl|alachua|bath remodeling
+pending,Port Charlotte,FL,Bath Remodeling,bathroom remodel,call,127.0,127.0,127.0,6,33948 33949 33952 33953 33954 33981,,,,,fl|port charlotte|bath remodeling
+pending,Punta Gorda,FL,Bath Remodeling,bathroom remodel,call,127.0,127.0,127.0,6,33950 33951 33955 33980 33982 33983,,,,,fl|punta gorda|bath remodeling
+pending,Gig Harbor,WA,Bath Remodeling,bathroom remodel,call,126.0,126.0,126.0,3,98329 98332 98335,,,,,wa|gig harbor|bath remodeling
+pending,Lakewood,WA,Bath Remodeling,bathroom remodel,call,126.0,126.0,126.0,5,98439 98496 98497 98498 98499,,,,,wa|lakewood|bath remodeling
+pending,Puyallup,WA,Bath Remodeling,bathroom remodel,call,126.0,126.0,126.0,5,98371 98372 98373 98374 98375,,,,,wa|puyallup|bath remodeling
+pending,Sumner,WA,Bath Remodeling,bathroom remodel,call,126.0,126.0,126.0,2,98352 98390,,,,,wa|sumner|bath remodeling
+pending,Chiefland,FL,Bath Remodeling,bathroom remodel,call,125.5,125.5,125.5,2,32626 32644,,,,,fl|chiefland|bath remodeling
+pending,Belleview,FL,Bath Remodeling,bathroom remodel,call,122.0,122.0,122.0,2,34420 34421,,,,,fl|belleview|bath remodeling
+pending,Dunnellon,FL,Bath Remodeling,bathroom remodel,call,122.0,131.5,122.0,5,34430 34431 34432 34433 34434,,,,,fl|dunnellon|bath remodeling
+pending,Ocklawaha,FL,Bath Remodeling,bathroom remodel,call,122.0,122.0,122.0,2,32179 32183,,,,,fl|ocklawaha|bath remodeling
+pending,Silver Springs,FL,Bath Remodeling,bathroom remodel,call,122.0,122.0,122.0,2,34488 34489,,,,,fl|silver springs|bath remodeling
+pending,Summerfield,FL,Bath Remodeling,bathroom remodel,call,122.0,122.0,122.0,2,34491 34492,,,,,fl|summerfield|bath remodeling
+pending,Boynton Beach,FL,Fire Damage,fire damage restoration,appointment,365.5,365.5,120.62,9,33424 33425 33426 33435 33436 33437 33472 33473 33474,,,,,fl|boynton beach|fire damage
+pending,Delray Beach,FL,Fire Damage,fire damage restoration,appointment,365.5,365.5,120.62,7,33444 33445 33446 33448 33482 33483 33484,,,,,fl|delray beach|fire damage
+pending,Jupiter,FL,Fire Damage,fire damage restoration,appointment,365.5,365.5,120.62,5,33458 33468 33469 33477 33478,,,,,fl|jupiter|fire damage
+pending,Lake Worth,FL,Fire Damage,fire damage restoration,appointment,365.5,365.5,120.62,7,33449 33461 33462 33463 33465 33466 33467,,,,,fl|lake worth|fire damage
+pending,Palm Beach Gardens,FL,Fire Damage,fire damage restoration,appointment,365.5,365.5,120.62,2,33410 33418,,,,,fl|palm beach gardens|fire damage
+pending,Arlington Heights,IL,Fire Damage,fire damage restoration,appointment,351.5,351.5,116.0,2,60004 60005,,,,,il|arlington heights|fire damage
+pending,Glenview,IL,Fire Damage,fire damage restoration,appointment,351.5,351.5,116.0,2,60025 60026,,,,,il|glenview|fire damage
+pending,Schaumburg,IL,Fire Damage,fire damage restoration,appointment,351.5,351.5,116.0,4,60173 60193 60194 60195,,,,,il|schaumburg|fire damage
+pending,Brighton,CO,Main Plumbing - Nationwide - Variable Rate,plumber,call,115.0,115.0,115.0,3,80601 80602 80603,,,,,co|brighton|main plumbing - nationwide - variable rate
+pending,Brandon,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,4,33508 33509 33510 33511,,,,,fl|brandon|fire damage
+pending,Dunedin,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,2,34697 34698,,,,,fl|dunedin|fire damage
+pending,Largo,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,6,33770 33771 33773 33774 33778 33779,,,,,fl|largo|fire damage
+pending,Lutz,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,4,33548 33549 33558 33559,,,,,fl|lutz|fire damage
+pending,Palm Harbor,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,4,34682 34683 34684 34685,,,,,fl|palm harbor|fire damage
+pending,Pinellas Park,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,3,33780 33781 33782,,,,,fl|pinellas park|fire damage
+pending,Plant City,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,5,33563 33564 33565 33566 33567,,,,,fl|plant city|fire damage
+pending,Riverview,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,4,33568 33569 33578 33579,,,,,fl|riverview|fire damage
+pending,Ruskin,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,2,33570 33575,,,,,fl|ruskin|fire damage
+pending,Seffner,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,2,33583 33584,,,,,fl|seffner|fire damage
+pending,Seminole,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,4,33772 33775 33776 33777,,,,,fl|seminole|fire damage
+pending,Sun City Center,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,2,33571 33573,,,,,fl|sun city center|fire damage
+pending,Tarpon Springs,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,2,34688 34689,,,,,fl|tarpon springs|fire damage
+pending,Valrico,FL,Fire Damage,fire damage restoration,appointment,345.5,345.5,114.02,3,33594 33595 33596,,,,,fl|valrico|fire damage
+pending,Brooksville,FL,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,7,34601 34602 34603 34604 34605 34613 34614,,,,,fl|brooksville|bath remodeling
+pending,Clermont,FL,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,5,34711 34712 34713 34714 34715,,,,,fl|clermont|bath remodeling
+pending,Eustis,FL,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,3,32726 32727 32736,,,,,fl|eustis|bath remodeling
+pending,Interlachen,FL,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,2,32148 32149,,,,,fl|interlachen|bath remodeling
+pending,Lady Lake,FL,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,2,32158 32159,,,,,fl|lady lake|bath remodeling
+pending,Leesburg,FL,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,4,34748 34749 34788 34789,,,,,fl|leesburg|bath remodeling
+pending,Mount Dora,FL,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,2,32756 32757,,,,,fl|mount dora|bath remodeling
+pending,Palatka,FL,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,2,32177 32178,,,,,fl|palatka|bath remodeling
+pending,Spring Hill,FL,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,6,34606 34607 34608 34609 34610 34611,,,,,fl|spring hill|bath remodeling
+pending,The Villages,FL,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,2,32162 32163,,,,,fl|the villages|bath remodeling
+pending,Anderson,IN,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,8,46011 46012 46013 46014 46015 46016 46017 46018,,,,,in|anderson|bath remodeling
+pending,Fishers,IN,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,3,46037 46038 46085,,,,,in|fishers|bath remodeling
+pending,Marion,IN,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,2,46952 46953,,,,,in|marion|bath remodeling
+pending,Muncie,IN,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,7,47302 47303 47304 47305 47306 47307 47308,,,,,in|muncie|bath remodeling
+pending,Richmond,IN,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,2,47374 47375,,,,,in|richmond|bath remodeling
+pending,Bellingham,WA,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,5,98225 98226 98227 98228 98229,,,,,wa|bellingham|bath remodeling
+pending,Blaine,WA,Bath Remodeling,bathroom remodel,call,114.0,114.0,114.0,2,98230 98231,,,,,wa|blaine|bath remodeling
+pending,Aliso Viejo,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92656 92698,,,,,ca|aliso viejo|fire damage
+pending,Blythe,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92225 92226,,,,,ca|blythe|fire damage
+pending,Brea,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92821 92822 92823,,,,,ca|brea|fire damage
+pending,Buena Park,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,4,90620 90621 90622 90624,,,,,ca|buena park|fire damage
+pending,Cathedral City,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92234 92235,,,,,ca|cathedral city|fire damage
+pending,Corona,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,7,92877 92878 92879 92880 92881 92882 92883,,,,,ca|corona|fire damage
+pending,Costa Mesa,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92626 92627 92628,,,,,ca|costa mesa|fire damage
+pending,Desert Hot Springs,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92240 92241,,,,,ca|desert hot springs|fire damage
+pending,Fountain Valley,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92708 92728,,,,,ca|fountain valley|fire damage
+pending,Fullerton,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,8,92831 92832 92833 92834 92835 92836 92837 92838,,,,,ca|fullerton|fire damage
+pending,Garden Grove,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,7,92840 92841 92842 92843 92844 92845 92846,,,,,ca|garden grove|fire damage
+pending,Hemet,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,4,92543 92544 92545 92546,,,,,ca|hemet|fire damage
+pending,Huntington Beach,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,6,92605 92615 92646 92647 92648 92649,,,,,ca|huntington beach|fire damage
+pending,Indio,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92201 92202 92203,,,,,ca|indio|fire damage
+pending,La Habra,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,90631 90632 90633,,,,,ca|la habra|fire damage
+pending,La Quinta,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92247 92248 92253,,,,,ca|la quinta|fire damage
+pending,Laguna Beach,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92651 92652,,,,,ca|laguna beach|fire damage
+pending,Laguna Hills,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92653 92654,,,,,ca|laguna hills|fire damage
+pending,Laguna Niguel,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92607 92677,,,,,ca|laguna niguel|fire damage
+pending,Lake Elsinore,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92530 92531 92532,,,,,ca|lake elsinore|fire damage
+pending,Los Alamitos,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,90720 90721,,,,,ca|los alamitos|fire damage
+pending,Menifee,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,4,92584 92585 92586 92587,,,,,ca|menifee|fire damage
+pending,Mission Viejo,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92690 92691 92692,,,,,ca|mission viejo|fire damage
+pending,Moreno Valley,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,7,92551 92552 92553 92554 92555 92556 92557,,,,,ca|moreno valley|fire damage
+pending,Murrieta,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92562 92563 92564,,,,,ca|murrieta|fire damage
+pending,Newport Beach,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,6,92658 92659 92660 92661 92662 92663,,,,,ca|newport beach|fire damage
+pending,Palm Desert,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,4,92211 92255 92260 92261,,,,,ca|palm desert|fire damage
+pending,Palm Springs,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92262 92263 92264,,,,,ca|palm springs|fire damage
+pending,Perris,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,4,92570 92571 92572 92599,,,,,ca|perris|fire damage
+pending,Placentia,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92870 92871,,,,,ca|placentia|fire damage
+pending,San Clemente,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92672 92673 92674,,,,,ca|san clemente|fire damage
+pending,San Jacinto,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92581 92582 92583,,,,,ca|san jacinto|fire damage
+pending,San Juan Capistrano,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92675 92693,,,,,ca|san juan capistrano|fire damage
+pending,Temecula,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,5,92589 92590 92591 92592 92593,,,,,ca|temecula|fire damage
+pending,Trabuco Canyon,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,2,92678 92679,,,,,ca|trabuco canyon|fire damage
+pending,Tustin,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92780 92781 92782,,,,,ca|tustin|fire damage
+pending,Westminster,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92683 92684 92685,,,,,ca|westminster|fire damage
+pending,Yorba Linda,CA,Fire Damage,fire damage restoration,appointment,345.0,345.0,113.85,3,92885 92886 92887,,,,,ca|yorba linda|fire damage
+pending,Usaf Academy,CO,Fire Damage,fire damage restoration,appointment,341.5,341.5,112.7,2,80840 80841,,,,,co|usaf academy|fire damage
+pending,Poway,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,109.38,122.5,109.38,2,92064 92074,,,,,ca|poway|main hvac - nationwide - variable rate
+pending,Lebanon,PA,Main Plumbing - Nationwide - Variable Rate,plumber,call,108.5,108.5,108.5,2,17042 17046,,,,,pa|lebanon|main plumbing - nationwide - variable rate
+pending,Mechanicsburg,PA,Main Plumbing - Nationwide - Variable Rate,plumber,call,108.5,108.5,108.5,2,17050 17055,,,,,pa|mechanicsburg|main plumbing - nationwide - variable rate
+pending,York,PA,Main Plumbing - Nationwide - Variable Rate,plumber,call,108.5,108.5,108.5,9,17401 17402 17403 17404 17405 17406 17407 17408 17415,,,,,pa|york|main plumbing - nationwide - variable rate
+pending,Alpine,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,91901 91903,,,,,ca|alpine|fire damage
+pending,Bonita,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,91902 91908,,,,,ca|bonita|fire damage
+pending,Carlsbad,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,6,92008 92009 92010 92011 92013 92018,,,,,ca|carlsbad|fire damage
+pending,Chula Vista,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,8,91909 91910 91911 91912 91913 91914 91915 91921,,,,,ca|chula vista|fire damage
+pending,Coronado,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,92118 92178,,,,,ca|coronado|fire damage
+pending,El Cajon,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,4,92019 92020 92021 92022,,,,,ca|el cajon|fire damage
+pending,Encinitas,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,92023 92024,,,,,ca|encinitas|fire damage
+pending,Escondido,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,7,92025 92026 92027 92029 92030 92033 92046,,,,,ca|escondido|fire damage
+pending,Fallbrook,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,92028 92088,,,,,ca|fallbrook|fire damage
+pending,Imperial Beach,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,91932 91933,,,,,ca|imperial beach|fire damage
+pending,La Jolla,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,5,92037 92038 92039 92092 92093,,,,,ca|la jolla|fire damage
+pending,La Mesa,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,4,91941 91942 91943 91944,,,,,ca|la mesa|fire damage
+pending,Lemon Grove,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,91945 91946,,,,,ca|lemon grove|fire damage
+pending,National City,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,91950 91951,,,,,ca|national city|fire damage
+pending,Oceanside,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,7,92049 92051 92052 92054 92056 92057 92058,,,,,ca|oceanside|fire damage
+pending,Poway,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,92064 92074,,,,,ca|poway|fire damage
+pending,Rancho Santa Fe,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,92067 92091,,,,,ca|rancho santa fe|fire damage
+pending,San Marcos,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,4,92069 92078 92079 92096,,,,,ca|san marcos|fire damage
+pending,San Ysidro,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,92143 92173,,,,,ca|san ysidro|fire damage
+pending,Santee,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,92071 92072,,,,,ca|santee|fire damage
+pending,Spring Valley,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,4,91976 91977 91978 91979,,,,,ca|spring valley|fire damage
+pending,Tecate,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,91980 91987,,,,,ca|tecate|fire damage
+pending,Vista,CA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,4,92081 92083 92084 92085,,,,,ca|vista|fire damage
+pending,Canton,GA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,3,30114 30115 30169,,,,,ga|canton|fire damage
+pending,Woodstock,GA,Fire Damage,fire damage restoration,appointment,328.0,328.0,108.24,2,30188 30189,,,,,ga|woodstock|fire damage
+pending,Antioch,TN,Biohazard,biohazard cleanup,appointment,319.0,319.0,105.27,2,37011 37013,,,,,tn|antioch|biohazard
+pending,Goodlettsville,TN,Biohazard,biohazard cleanup,appointment,319.0,319.0,105.27,2,37070 37072,,,,,tn|goodlettsville|biohazard
+pending,Madison,TN,Biohazard,biohazard cleanup,appointment,319.0,319.0,105.27,2,37115 37116,,,,,tn|madison|biohazard
+pending,Fountain Valley,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,104.12,115.5,104.12,2,92708 92728,,,,,ca|fountain valley|main plumbing - nationwide - variable rate
+pending,Avondale,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,2,85323 85392,,,,,az|avondale|fire damage
+pending,Buckeye,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,2,85326 85396,,,,,az|buckeye|fire damage
+pending,Cave Creek,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,2,85327 85331,,,,,az|cave creek|fire damage
+pending,Chandler,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,8,85224 85225 85226 85244 85246 85248 85249 85286,,,,,az|chandler|fire damage
+pending,Fountain Hills,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,2,85268 85269,,,,,az|fountain hills|fire damage
+pending,Gilbert,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,7,85233 85234 85295 85296 85297 85298 85299,,,,,az|gilbert|fire damage
+pending,Goodyear,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,2,85338 85395,,,,,az|goodyear|fire damage
+pending,New River,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,2,85087 85097,,,,,az|new river|fire damage
+pending,Peoria,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,6,85345 85380 85381 85382 85383 85385,,,,,az|peoria|fire damage
+pending,San Tan Valley,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,3,85140 85143 85144,,,,,az|san tan valley|fire damage
+pending,Sun City,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,3,85351 85372 85373,,,,,az|sun city|fire damage
+pending,Sun City West,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,2,85375 85376,,,,,az|sun city west|fire damage
+pending,Surprise,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,5,85374 85378 85379 85387 85388,,,,,az|surprise|fire damage
+pending,Tempe,AZ,Fire Damage,fire damage restoration,appointment,315.0,315.0,103.95,7,85280 85281 85282 85283 85284 85285 85287,,,,,az|tempe|fire damage
+pending,Burbank,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,6,91501 91502 91504 91505 91506 91508,,,,,ca|burbank|bath remodeling
+pending,Camarillo,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,3,93010 93011 93012,,,,,ca|camarillo|bath remodeling
+pending,Canoga Park,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,91303 91304,,,,,ca|canoga park|bath remodeling
+pending,Canyon Country,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,91351 91387,,,,,ca|canyon country|bath remodeling
+pending,Carpinteria,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,93013 93014,,,,,ca|carpinteria|bath remodeling
+pending,Encino,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,91316 91436,,,,,ca|encino|bath remodeling
+pending,Fillmore,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,93015 93016,,,,,ca|fillmore|bath remodeling
+pending,Goleta,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,4,93116 93117 93118 93199,,,,,ca|goleta|bath remodeling
+pending,Lompoc,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,3,93436 93437 93438,,,,,ca|lompoc|bath remodeling
+pending,Malibu,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,90263 90265,,,,,ca|malibu|bath remodeling
+pending,Moorpark,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,93020 93021,,,,,ca|moorpark|bath remodeling
+pending,Newbury Park,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,91319 91320,,,,,ca|newbury park|bath remodeling
+pending,North Hollywood,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,4,91601 91602 91605 91606,,,,,ca|north hollywood|bath remodeling
+pending,Northridge,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,3,91324 91325 91330,,,,,ca|northridge|bath remodeling
+pending,Ojai,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,93023 93024,,,,,ca|ojai|bath remodeling
+pending,Oxnard,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,7,93030 93031 93032 93033 93034 93035 93036,,,,,ca|oxnard|bath remodeling
+pending,Port Hueneme,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,93041 93044,,,,,ca|port hueneme|bath remodeling
+pending,Santa Maria,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,5,93454 93455 93456 93457 93458,,,,,ca|santa maria|bath remodeling
+pending,Santa Monica,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,5,90401 90402 90403 90404 90405,,,,,ca|santa monica|bath remodeling
+pending,Santa Paula,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,93060 93061,,,,,ca|santa paula|bath remodeling
+pending,Sherman Oaks,CA,Bath Remodeling,bathroom remodel,call,102.0,102.0,102.0,2,91403 91423,,,,,ca|sherman oaks|bath remodeling
+pending,Fort Collins,CO,Main Plumbing - Nationwide - Variable Rate,plumber,call,101.5,101.5,101.5,9,80521 80522 80523 80524 80525 80526 80527 80528 80553,,,,,co|fort collins|main plumbing - nationwide - variable rate
+pending,Greeley,CO,Main Plumbing - Nationwide - Variable Rate,plumber,call,101.5,101.5,101.5,6,80631 80632 80633 80634 80638 80639,,,,,co|greeley|main plumbing - nationwide - variable rate
+pending,Loveland,CO,Main Plumbing - Nationwide - Variable Rate,plumber,call,101.5,101.5,101.5,3,80537 80538 80539,,,,,co|loveland|main plumbing - nationwide - variable rate
+pending,Windsor,CO,Main Plumbing - Nationwide - Variable Rate,plumber,call,101.5,101.5,101.5,2,80550 80551,,,,,co|windsor|main plumbing - nationwide - variable rate
+pending,Birmingham,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,2,48009 48012,,,,,mi|birmingham|biohazard
+pending,Bloomfield Hills,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,3,48301 48302 48304,,,,,mi|bloomfield hills|biohazard
+pending,Clarkston,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,2,48346 48347,,,,,mi|clarkston|biohazard
+pending,Farmington,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,6,48331 48332 48333 48334 48335 48336,,,,,mi|farmington|biohazard
+pending,Highland,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,2,48356 48357,,,,,mi|highland|biohazard
+pending,Milford,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,2,48380 48381,,,,,mi|milford|biohazard
+pending,Novi,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,4,48374 48375 48376 48377,,,,,mi|novi|biohazard
+pending,Royal Oak,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,3,48067 48068 48073,,,,,mi|royal oak|biohazard
+pending,Southfield,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,6,48033 48034 48037 48075 48076 48086,,,,,mi|southfield|biohazard
+pending,Waterford,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,3,48327 48328 48329,,,,,mi|waterford|biohazard
+pending,West Bloomfield,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,4,48322 48323 48324 48325,,,,,mi|west bloomfield|biohazard
+pending,White Lake,MI,Biohazard,biohazard cleanup,appointment,307.0,307.0,101.31,2,48383 48386,,,,,mi|white lake|biohazard
+pending,Tustin,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,98.56,100.8,98.56,3,92780 92781 92782,,,,,ca|tustin|main plumbing - nationwide - variable rate
+pending,Yorba Linda,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,98.56,100.8,98.56,3,92885 92886 92887,,,,,ca|yorba linda|main plumbing - nationwide - variable rate
+pending,North Las Vegas,NV,Main HVAC - Nationwide - Variable Rate,hvac,call,98.0,105.0,98.0,10,89030 89031 89032 89033 89036 89081 89084 89085 89086 89087,,,,,nv|north las vegas|main hvac - nationwide - variable rate
+pending,USAF Academy,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,97.08,97.08,97.08,2,80840 80841,,,,,co|usaf academy|main hvac - nationwide - variable rate
+pending,Woodland Park,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,97.08,97.08,97.08,2,80863 80866,,,,,co|woodland park|main hvac - nationwide - variable rate
+pending,,,Main HVAC - Nationwide - Variable Rate,hvac,call,96.25,96.25,96.25,1,92164,,,,,|zip 92164|main hvac - nationwide - variable rate
+pending,Carlsbad,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,96.25,122.5,96.25,6,92008 92009 92010 92011 92013 92018,,,,,ca|carlsbad|main hvac - nationwide - variable rate
+pending,Encinitas,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,96.25,96.25,96.25,2,92023 92024,,,,,ca|encinitas|main hvac - nationwide - variable rate
+pending,Escondido,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,96.25,96.25,96.25,7,92025 92026 92027 92029 92030 92033 92046,,,,,ca|escondido|main hvac - nationwide - variable rate
+pending,Fallbrook,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,96.25,96.25,96.25,2,92028 92088,,,,,ca|fallbrook|main hvac - nationwide - variable rate
+pending,La Jolla,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,96.25,122.5,96.25,5,92037 92038 92039 92092 92093,,,,,ca|la jolla|main hvac - nationwide - variable rate
+pending,Oceanside,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,96.25,96.25,96.25,7,92049 92051 92052 92054 92056 92057 92058,,,,,ca|oceanside|main hvac - nationwide - variable rate
+pending,Rancho Santa Fe,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,96.25,96.25,96.25,2,92067 92091,,,,,ca|rancho santa fe|main hvac - nationwide - variable rate
+pending,San Marcos,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,96.25,96.25,96.25,4,92069 92078 92079 92096,,,,,ca|san marcos|main hvac - nationwide - variable rate
+pending,Vista,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,96.25,96.25,96.25,4,92081 92083 92084 92085,,,,,ca|vista|main hvac - nationwide - variable rate
+pending,Santee,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,94.67,122.5,94.67,2,92071 92072,,,,,ca|santee|main hvac - nationwide - variable rate
+pending,Aliso Viejo,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,2,92656 92698,,,,,ca|aliso viejo|main plumbing - nationwide - variable rate
+pending,Artesia,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,2,90701 90702,,,,,ca|artesia|main plumbing - nationwide - variable rate
+pending,Bellflower,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,2,90706 90707,,,,,ca|bellflower|main plumbing - nationwide - variable rate
+pending,Brea,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,118.13,92.75,3,92821 92822 92823,,,,,ca|brea|main plumbing - nationwide - variable rate
+pending,Buena Park,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,4,90620 90621 90622 90624,,,,,ca|buena park|main plumbing - nationwide - variable rate
+pending,City Of Industry,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,3,91714 91715 91716,,,,,ca|city of industry|main plumbing - nationwide - variable rate
+pending,Compton,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,5,90220 90221 90222 90223 90224,,,,,ca|compton|main plumbing - nationwide - variable rate
+pending,Costa Mesa,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,3,92626 92627 92628,,,,,ca|costa mesa|main plumbing - nationwide - variable rate
+pending,Downey,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,4,90239 90240 90241 90242,,,,,ca|downey|main plumbing - nationwide - variable rate
+pending,Garden Grove,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,123.17,92.75,7,92840 92841 92842 92843 92844 92845 92846,,,,,ca|garden grove|main plumbing - nationwide - variable rate
+pending,Gardena,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,3,90247 90248 90249,,,,,ca|gardena|main plumbing - nationwide - variable rate
+pending,La Habra,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,115.5,92.75,3,90631 90632 90633,,,,,ca|la habra|main plumbing - nationwide - variable rate
+pending,La Mirada,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,100.8,92.75,3,90637 90638 90639,,,,,ca|la mirada|main plumbing - nationwide - variable rate
+pending,Laguna Hills,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,2,92653 92654,,,,,ca|laguna hills|main plumbing - nationwide - variable rate
+pending,Lakewood,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,5,90711 90712 90713 90714 90715,,,,,ca|lakewood|main plumbing - nationwide - variable rate
+pending,Los Alamitos,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,2,90720 90721,,,,,ca|los alamitos|main plumbing - nationwide - variable rate
+pending,Mission Viejo,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,3,92690 92691 92692,,,,,ca|mission viejo|main plumbing - nationwide - variable rate
+pending,Monterey Park,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,3,91754 91755 91756,,,,,ca|monterey park|main plumbing - nationwide - variable rate
+pending,Newport Beach,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,118.13,92.75,6,92658 92659 92660 92661 92662 92663,,,,,ca|newport beach|main plumbing - nationwide - variable rate
+pending,Norwalk,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,3,90650 90651 90652,,,,,ca|norwalk|main plumbing - nationwide - variable rate
+pending,Pico Rivera,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,3,90660 90661 90662,,,,,ca|pico rivera|main plumbing - nationwide - variable rate
+pending,Placentia,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,2,92870 92871,,,,,ca|placentia|main plumbing - nationwide - variable rate
+pending,Redondo Beach,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,2,90277 90278,,,,,ca|redondo beach|main plumbing - nationwide - variable rate
+pending,San Clemente,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,3,92672 92673 92674,,,,,ca|san clemente|main plumbing - nationwide - variable rate
+pending,San Gabriel,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,92.75,92.75,3,91775 91776 91778,,,,,ca|san gabriel|main plumbing - nationwide - variable rate
+pending,Westminster,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,118.13,92.75,3,92683 92684 92685,,,,,ca|westminster|main plumbing - nationwide - variable rate
+pending,Whittier,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,92.75,118.13,92.75,10,90601 90602 90603 90604 90605 90606 90607 90608 90609 90610,,,,,ca|whittier|main plumbing - nationwide - variable rate
+pending,Parker,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,92.58,97.65,92.58,2,80134 80138,,,,,co|parker|main hvac - nationwide - variable rate
+pending,Cedar Hill,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,2,75104 75106,,,,,tx|cedar hill|biohazard
+pending,Coppell,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,2,75019 75099,,,,,tx|coppell|biohazard
+pending,Desoto,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,2,75115 75123,,,,,tx|desoto|biohazard
+pending,Duncanville,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,3,75116 75137 75138,,,,,tx|duncanville|biohazard
+pending,Garland,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,9,75040 75041 75042 75043 75044 75045 75046 75047 75049,,,,,tx|garland|biohazard
+pending,Grand Prairie,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,5,75050 75051 75052 75053 75054,,,,,tx|grand prairie|biohazard
+pending,Irving,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,10,75014 75015 75016 75017 75038 75039 75060 75061 75062 75063,,,,,tx|irving|biohazard
+pending,Lancaster,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,2,75134 75146,,,,,tx|lancaster|biohazard
+pending,Mesquite,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,5,75149 75150 75181 75185 75187,,,,,tx|mesquite|biohazard
+pending,Richardson,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,5,75080 75081 75082 75083 75085,,,,,tx|richardson|biohazard
+pending,Rowlett,TX,Biohazard,biohazard cleanup,appointment,277.0,277.0,91.41,3,75030 75088 75089,,,,,tx|rowlett|biohazard
+pending,Laguna Beach,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,91.0,92.75,91.0,2,92651 92652,,,,,ca|laguna beach|main plumbing - nationwide - variable rate
+pending,Huntington Beach,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,90.38,100.8,90.38,6,92605 92615 92646 92647 92648 92649,,,,,ca|huntington beach|main plumbing - nationwide - variable rate
+pending,Port Saint Lucie,FL,Main HVAC - Nationwide - Variable Rate,hvac,call,90.04,96.08,90.04,8,34952 34953 34983 34984 34985 34986 34987 34988,,,,,fl|port saint lucie|main hvac - nationwide - variable rate
+pending,Park City,UT,Main HVAC - Nationwide - Variable Rate,hvac,call,89.78,89.78,89.78,3,84060 84068 84098,,,,,ut|park city|main hvac - nationwide - variable rate
+pending,Aliso Viejo,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,92656 92698,,,,,ca|aliso viejo|main hvac - nationwide - variable rate
+pending,Artesia,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,90701 90702,,,,,ca|artesia|main hvac - nationwide - variable rate
+pending,Bellflower,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,90706 90707,,,,,ca|bellflower|main hvac - nationwide - variable rate
+pending,Brea,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,3,92821 92822 92823,,,,,ca|brea|main hvac - nationwide - variable rate
+pending,Buena Park,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,4,90620 90621 90622 90624,,,,,ca|buena park|main hvac - nationwide - variable rate
+pending,Chino,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,91708 91710,,,,,ca|chino|main hvac - nationwide - variable rate
+pending,Corona,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,7,92877 92878 92879 92880 92881 92882 92883,,,,,ca|corona|main hvac - nationwide - variable rate
+pending,Costa Mesa,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,3,92626 92627 92628,,,,,ca|costa mesa|main hvac - nationwide - variable rate
+pending,Fountain Valley,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,92708 92728,,,,,ca|fountain valley|main hvac - nationwide - variable rate
+pending,Fullerton,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,8,92831 92832 92833 92834 92835 92836 92837 92838,,,,,ca|fullerton|main hvac - nationwide - variable rate
+pending,Garden Grove,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,7,92840 92841 92842 92843 92844 92845 92846,,,,,ca|garden grove|main hvac - nationwide - variable rate
+pending,Huntington Beach,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,6,92605 92615 92646 92647 92648 92649,,,,,ca|huntington beach|main hvac - nationwide - variable rate
+pending,La Habra,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,3,90631 90632 90633,,,,,ca|la habra|main hvac - nationwide - variable rate
+pending,La Mirada,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,3,90637 90638 90639,,,,,ca|la mirada|main hvac - nationwide - variable rate
+pending,Laguna Beach,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,92651 92652,,,,,ca|laguna beach|main hvac - nationwide - variable rate
+pending,Laguna Hills,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,92653 92654,,,,,ca|laguna hills|main hvac - nationwide - variable rate
+pending,Laguna Niguel,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,92607 92677,,,,,ca|laguna niguel|main hvac - nationwide - variable rate
+pending,Lakewood,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,5,90711 90712 90713 90714 90715,,,,,ca|lakewood|main hvac - nationwide - variable rate
+pending,Los Alamitos,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,90720 90721,,,,,ca|los alamitos|main hvac - nationwide - variable rate
+pending,Mission Viejo,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,3,92690 92691 92692,,,,,ca|mission viejo|main hvac - nationwide - variable rate
+pending,Newport Beach,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,94.5,89.25,6,92658 92659 92660 92661 92662 92663,,,,,ca|newport beach|main hvac - nationwide - variable rate
+pending,Ontario,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,4,91758 91761 91762 91764,,,,,ca|ontario|main hvac - nationwide - variable rate
+pending,Placentia,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,92870 92871,,,,,ca|placentia|main hvac - nationwide - variable rate
+pending,Pomona,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,94.5,89.25,4,91766 91767 91768 91769,,,,,ca|pomona|main hvac - nationwide - variable rate
+pending,Rancho Cucamonga,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,5,91701 91729 91730 91737 91739,,,,,ca|rancho cucamonga|main hvac - nationwide - variable rate
+pending,San Clemente,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,3,92672 92673 92674,,,,,ca|san clemente|main hvac - nationwide - variable rate
+pending,San Juan Capistrano,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,92675 92693,,,,,ca|san juan capistrano|main hvac - nationwide - variable rate
+pending,Trabuco Canyon,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,2,92678 92679,,,,,ca|trabuco canyon|main hvac - nationwide - variable rate
+pending,Tustin,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,3,92780 92781 92782,,,,,ca|tustin|main hvac - nationwide - variable rate
+pending,Westminster,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,3,92683 92684 92685,,,,,ca|westminster|main hvac - nationwide - variable rate
+pending,Yorba Linda,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,89.25,89.25,89.25,3,92885 92886 92887,,,,,ca|yorba linda|main hvac - nationwide - variable rate
+pending,Braintree,MA,Main Plumbing - Nationwide - Variable Rate,plumber,call,88.5,94.5,88.5,2,02184 02185,,,,,ma|braintree|main plumbing - nationwide - variable rate
+pending,Santa Fe Springs,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,88.38,92.75,88.38,2,90670 90671,,,,,ca|santa fe springs|main plumbing - nationwide - variable rate
+pending,Wilmington,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,88.38,92.75,88.38,2,90744 90748,,,,,ca|wilmington|main plumbing - nationwide - variable rate
+pending,Fullerton,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,88.0,115.5,88.0,8,92831 92832 92833 92834 92835 92836 92837 92838,,,,,ca|fullerton|main plumbing - nationwide - variable rate
+pending,Arvada,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,87.5,87.5,87.5,7,80001 80002 80003 80004 80005 80006 80007,,,,,co|arvada|main hvac - nationwide - variable rate
+pending,Castle Rock,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,87.5,97.65,87.5,3,80104 80108 80109,,,,,co|castle rock|main hvac - nationwide - variable rate
+pending,Englewood,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,87.5,87.5,87.5,7,80110 80111 80112 80113 80150 80151 80155,,,,,co|englewood|main hvac - nationwide - variable rate
+pending,Evergreen,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,87.5,87.5,87.5,2,80437 80439,,,,,co|evergreen|main hvac - nationwide - variable rate
+pending,Golden,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,87.5,87.5,87.5,4,80401 80402 80403 80419,,,,,co|golden|main hvac - nationwide - variable rate
+pending,Wheat Ridge,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,87.5,87.5,87.5,2,80033 80034,,,,,co|wheat ridge|main hvac - nationwide - variable rate
+pending,North Las Vegas,NV,Main Plumbing - Nationwide - Variable Rate,plumber,call,87.5,87.5,87.5,10,89030 89031 89032 89033 89036 89081 89084 89085 89086 89087,,,,,nv|north las vegas|main plumbing - nationwide - variable rate
+pending,Bridgeport,CT,Biohazard,biohazard cleanup,appointment,260.0,260.0,85.8,10,06601 06602 06604 06605 06606 06607 06608 06610 06673 06699,,,,,ct|bridgeport|biohazard
+pending,Danbury,CT,Biohazard,biohazard cleanup,appointment,260.0,260.0,85.8,6,06810 06811 06813 06814 06816 06817,,,,,ct|danbury|biohazard
+pending,Fairfield,CT,Biohazard,biohazard cleanup,appointment,260.0,260.0,85.8,3,06824 06825 06828,,,,,ct|fairfield|biohazard
+pending,Greenwich,CT,Biohazard,biohazard cleanup,appointment,260.0,260.0,85.8,3,06830 06831 06836,,,,,ct|greenwich|biohazard
+pending,Norwalk,CT,Biohazard,biohazard cleanup,appointment,260.0,260.0,85.8,10,06850 06851 06852 06853 06854 06855 06856 06857 06858 06860,,,,,ct|norwalk|biohazard
+pending,Ridgefield,CT,Biohazard,biohazard cleanup,appointment,260.0,260.0,85.8,2,06877 06879,,,,,ct|ridgefield|biohazard
+pending,Stratford,CT,Biohazard,biohazard cleanup,appointment,260.0,260.0,85.8,2,06614 06615,,,,,ct|stratford|biohazard
+pending,Westport,CT,Biohazard,biohazard cleanup,appointment,260.0,260.0,85.8,4,06880 06881 06888 06889,,,,,ct|westport|biohazard
+pending,Longmont,CO,Main Plumbing - Nationwide - Variable Rate,plumber,call,84.25,94.0,84.25,4,80501 80502 80503 80504,,,,,co|longmont|main plumbing - nationwide - variable rate
+pending,,,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,1,80295,,,,,|zip 80295|main hvac - nationwide - variable rate
+pending,Beverly Hills,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,5,90209 90210 90211 90212 90213,,,,,ca|beverly hills|main hvac - nationwide - variable rate
+pending,Blythe,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,84.0,84.0,84.0,2,92225 92226,,,,,ca|blythe|main plumbing - nationwide - variable rate
+pending,Canyon Country,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,3,91351 91386 91387,,,,,ca|canyon country|main hvac - nationwide - variable rate
+pending,Carson,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,84.0,92.75,84.0,5,90745 90746 90747 90749 90895,,,,,ca|carson|main plumbing - nationwide - variable rate
+pending,Gardena,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,3,90247 90248 90249,,,,,ca|gardena|main hvac - nationwide - variable rate
+pending,La Quinta,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,84.0,84.0,84.0,3,92247 92248 92253,,,,,ca|la quinta|main plumbing - nationwide - variable rate
+pending,Lawndale,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,2,90260 90261,,,,,ca|lawndale|main hvac - nationwide - variable rate
+pending,Redondo Beach,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,2,90277 90278,,,,,ca|redondo beach|main hvac - nationwide - variable rate
+pending,Torrance,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,10,90501 90502 90503 90504 90505 90506 90507 90508 90509 90510,,,,,ca|torrance|main hvac - nationwide - variable rate
+pending,Brighton,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,3,80601 80602 80603,,,,,co|brighton|main hvac - nationwide - variable rate
+pending,Commerce City,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,2,80022 80037,,,,,co|commerce city|main hvac - nationwide - variable rate
+pending,Westminster,CO,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,4,80030 80031 80035 80036,,,,,co|westminster|main hvac - nationwide - variable rate
+pending,Jupiter,FL,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,5,33458 33468 33469 33477 33478,,,,,fl|jupiter|main hvac - nationwide - variable rate
+pending,Stuart,FL,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,4,34994 34995 34996 34997,,,,,fl|stuart|main hvac - nationwide - variable rate
+pending,Lebanon,PA,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,2,17042 17046,,,,,pa|lebanon|main hvac - nationwide - variable rate
+pending,Mechanicsburg,PA,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,2,17050 17055,,,,,pa|mechanicsburg|main hvac - nationwide - variable rate
+pending,York,PA,Main HVAC - Nationwide - Variable Rate,hvac,call,84.0,84.0,84.0,9,17401 17402 17403 17404 17405 17406 17407 17408 17415,,,,,pa|york|main hvac - nationwide - variable rate
+pending,Euclid,OH,Biohazard,biohazard cleanup,appointment,253.0,253.0,83.49,3,44117 44123 44132,,,,,oh|euclid|biohazard
+pending,Strongsville,OH,Biohazard,biohazard cleanup,appointment,253.0,253.0,83.49,2,44136 44149,,,,,oh|strongsville|biohazard
+pending,Madison,AL,Main HVAC - Nationwide - Variable Rate,hvac,call,83.47,83.47,83.47,3,35756 35757 35758,,,,,al|madison|main hvac - nationwide - variable rate
+pending,Covina,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,83.47,102.38,83.47,3,91722 91723 91724,,,,,ca|covina|main hvac - nationwide - variable rate
+pending,Dorchester,MA,Main HVAC - Nationwide - Variable Rate,hvac,call,83.47,85.68,83.47,3,02121 02122 02125,,,,,ma|dorchester|main hvac - nationwide - variable rate
+pending,Carrollton,TX,Biohazard,biohazard cleanup,appointment,250.75,277.0,82.75,4,75006 75007 75010 75011,,,,,tx|carrollton|biohazard
+pending,Bridgewater,MA,Main Plumbing - Nationwide - Variable Rate,plumber,call,82.5,82.5,82.5,2,02324 02325,,,,,ma|bridgewater|main plumbing - nationwide - variable rate
+pending,Duxbury,MA,Main Plumbing - Nationwide - Variable Rate,plumber,call,82.5,82.5,82.5,2,02331 02332,,,,,ma|duxbury|main plumbing - nationwide - variable rate
+pending,Hingham,MA,Main Plumbing - Nationwide - Variable Rate,plumber,call,82.5,82.5,82.5,2,02043 02044,,,,,ma|hingham|main plumbing - nationwide - variable rate
+pending,Middleboro,MA,Main Plumbing - Nationwide - Variable Rate,plumber,call,82.5,82.5,82.5,3,02344 02346 02349,,,,,ma|middleboro|main plumbing - nationwide - variable rate
+pending,Plymouth,MA,Main Plumbing - Nationwide - Variable Rate,plumber,call,82.5,82.5,82.5,3,02360 02361 02362,,,,,ma|plymouth|main plumbing - nationwide - variable rate
+pending,Cedar Park,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,82.25,82.25,82.25,2,78613 78630,,,,,tx|cedar park|main hvac - nationwide - variable rate
+pending,Georgetown,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,82.25,82.25,82.25,4,78626 78627 78628 78633,,,,,tx|georgetown|main hvac - nationwide - variable rate
+pending,Leander,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,82.25,82.25,82.25,3,78641 78645 78646,,,,,tx|leander|main hvac - nationwide - variable rate
+pending,Round Rock,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,82.25,82.25,82.25,6,78664 78665 78680 78681 78682 78683,,,,,tx|round rock|main hvac - nationwide - variable rate
+pending,Avondale,AZ,Main Plumbing - Nationwide - Variable Rate,plumber,call,82.0,82.0,82.0,2,85323 85392,,,,,az|avondale|main plumbing - nationwide - variable rate
+pending,Goodyear,AZ,Main Plumbing - Nationwide - Variable Rate,plumber,call,82.0,82.0,82.0,2,85338 85395,,,,,az|goodyear|main plumbing - nationwide - variable rate
+pending,Peoria,AZ,Main Plumbing - Nationwide - Variable Rate,plumber,call,82.0,83.6,82.0,6,85345 85380 85381 85382 85383 85385,,,,,az|peoria|main plumbing - nationwide - variable rate
+pending,Sun City,AZ,Main Plumbing - Nationwide - Variable Rate,plumber,call,82.0,82.0,82.0,3,85351 85372 85373,,,,,az|sun city|main plumbing - nationwide - variable rate
+pending,Surprise,AZ,Main Plumbing - Nationwide - Variable Rate,plumber,call,82.0,82.0,82.0,5,85374 85378 85379 85387 85388,,,,,az|surprise|main plumbing - nationwide - variable rate
+pending,Camp Lejeune,NC,Biohazard,biohazard cleanup,appointment,247.5,247.5,81.67,2,28542 28547,,,,,nc|camp lejeune|biohazard
+pending,Jacksonville,NC,Biohazard,biohazard cleanup,appointment,247.5,247.5,81.67,3,28540 28541 28546,,,,,nc|jacksonville|biohazard
+pending,Johns Island,SC,Biohazard,biohazard cleanup,appointment,247.5,247.5,81.67,2,29455 29457,,,,,sc|johns island|biohazard
+pending,Mount Pleasant,SC,Biohazard,biohazard cleanup,appointment,247.5,247.5,81.67,3,29464 29465 29466,,,,,sc|mount pleasant|biohazard
+pending,North Charleston,SC,Biohazard,biohazard cleanup,appointment,247.5,247.5,81.67,5,29405 29415 29418 29419 29420,,,,,sc|north charleston|biohazard
+pending,Conroe,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,81.2,81.2,81.2,8,77301 77302 77303 77304 77305 77306 77384 77385,,,,,tx|conroe|main hvac - nationwide - variable rate
+pending,Cypress,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,81.2,81.2,81.2,3,77410 77429 77433,,,,,tx|cypress|main hvac - nationwide - variable rate
+pending,Kingwood,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,81.2,81.2,81.2,3,77325 77339 77345,,,,,tx|kingwood|main hvac - nationwide - variable rate
+pending,Magnolia,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,81.2,81.2,81.2,3,77353 77354 77355,,,,,tx|magnolia|main hvac - nationwide - variable rate
+pending,South Jordan,UT,Main HVAC - Nationwide - Variable Rate,hvac,call,81.11,83.47,81.11,2,84009 84095,,,,,ut|south jordan|main hvac - nationwide - variable rate
+pending,Chagrin Falls,OH,Biohazard,biohazard cleanup,appointment,245.5,253.0,81.02,2,44022 44023,,,,,oh|chagrin falls|biohazard
+pending,Laguna Niguel,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,80.5,92.75,80.5,2,92607 92677,,,,,ca|laguna niguel|main plumbing - nationwide - variable rate
+pending,San Juan Capistrano,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,80.5,92.75,80.5,2,92675 92693,,,,,ca|san juan capistrano|main plumbing - nationwide - variable rate
+pending,Bedford,TX,Biohazard,biohazard cleanup,appointment,242.5,242.5,80.03,3,76021 76022 76095,,,,,tx|bedford|biohazard
+pending,Euless,TX,Biohazard,biohazard cleanup,appointment,242.5,242.5,80.03,2,76039 76040,,,,,tx|euless|biohazard
+pending,Grapevine,TX,Biohazard,biohazard cleanup,appointment,242.5,242.5,80.03,2,76051 76099,,,,,tx|grapevine|biohazard
+pending,Hurst,TX,Biohazard,biohazard cleanup,appointment,242.5,242.5,80.03,2,76053 76054,,,,,tx|hurst|biohazard
+pending,Keller,TX,Biohazard,biohazard cleanup,appointment,242.5,242.5,80.03,2,76244 76248,,,,,tx|keller|biohazard
+pending,North Richland Hills,TX,Biohazard,biohazard cleanup,appointment,242.5,242.5,80.03,2,76180 76182,,,,,tx|north richland hills|biohazard
+pending,La Puente,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,79.87,92.75,79.87,4,91744 91746 91747 91749,,,,,ca|la puente|main plumbing - nationwide - variable rate
+pending,West Covina,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,79.84,120.43,79.84,4,91790 91791 91792 91793,,,,,ca|west covina|main plumbing - nationwide - variable rate
+pending,Agoura Hills,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,79.62,89.25,79.62,2,91301 91376,,,,,ca|agoura hills|main hvac - nationwide - variable rate
+pending,Braintree,MA,Main HVAC - Nationwide - Variable Rate,hvac,call,79.28,85.68,79.28,2,02184 02185,,,,,ma|braintree|main hvac - nationwide - variable rate
+pending,West Covina,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,79.19,102.38,79.19,4,91790 91791 91792 91793,,,,,ca|west covina|main hvac - nationwide - variable rate
+pending,,,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,1,92164,,,,,|zip 92164|main plumbing - nationwide - variable rate
+pending,Bonita,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,2,91902 91908,,,,,ca|bonita|main plumbing - nationwide - variable rate
+pending,Carlsbad,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,6,92008 92009 92010 92011 92013 92018,,,,,ca|carlsbad|main plumbing - nationwide - variable rate
+pending,Chula Vista,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,81.9,78.75,8,91909 91910 91911 91912 91913 91914 91915 91921,,,,,ca|chula vista|main plumbing - nationwide - variable rate
+pending,Coronado,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,2,92118 92178,,,,,ca|coronado|main plumbing - nationwide - variable rate
+pending,El Cajon,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,4,92019 92020 92021 92022,,,,,ca|el cajon|main plumbing - nationwide - variable rate
+pending,Encinitas,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,2,92023 92024,,,,,ca|encinitas|main plumbing - nationwide - variable rate
+pending,Escondido,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,7,92025 92026 92027 92029 92030 92033 92046,,,,,ca|escondido|main plumbing - nationwide - variable rate
+pending,Fairfield,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,2,94533 94534,,,,,ca|fairfield|main hvac - nationwide - variable rate
+pending,La Jolla,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,5,92037 92038 92039 92092 92093,,,,,ca|la jolla|main plumbing - nationwide - variable rate
+pending,La Mesa,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,4,91941 91942 91943 91944,,,,,ca|la mesa|main plumbing - nationwide - variable rate
+pending,Lemon Grove,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,2,91945 91946,,,,,ca|lemon grove|main plumbing - nationwide - variable rate
+pending,Murrieta,CA,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,3,92562 92563 92564,,,,,ca|murrieta|main hvac - nationwide - variable rate
+pending,National City,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,2,91950 91951,,,,,ca|national city|main plumbing - nationwide - variable rate
+pending,Poway,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,2,92064 92074,,,,,ca|poway|main plumbing - nationwide - variable rate
+pending,Rancho Santa Fe,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,2,92067 92091,,,,,ca|rancho santa fe|main plumbing - nationwide - variable rate
+pending,San Marcos,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,4,92069 92078 92079 92096,,,,,ca|san marcos|main plumbing - nationwide - variable rate
+pending,San Ysidro,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,2,92143 92173,,,,,ca|san ysidro|main plumbing - nationwide - variable rate
+pending,Santee,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,2,92071 92072,,,,,ca|santee|main plumbing - nationwide - variable rate
+pending,Spring Valley,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,86.32,78.75,4,91976 91977 91978 91979,,,,,ca|spring valley|main plumbing - nationwide - variable rate
+pending,Vista,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.75,78.75,78.75,4,92081 92083 92084 92085,,,,,ca|vista|main plumbing - nationwide - variable rate
+pending,Cape Coral,FL,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,8,33904 33909 33910 33914 33915 33990 33991 33993,,,,,fl|cape coral|main hvac - nationwide - variable rate
+pending,North Fort Myers,FL,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,3,33903 33917 33918,,,,,fl|north fort myers|main hvac - nationwide - variable rate
+pending,Acworth,GA,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,2,30101 30102,,,,,ga|acworth|main hvac - nationwide - variable rate
+pending,Smyrna,GA,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,3,30080 30081 30082,,,,,ga|smyrna|main hvac - nationwide - variable rate
+pending,Woodstock,GA,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,2,30188 30189,,,,,ga|woodstock|main hvac - nationwide - variable rate
+pending,Coeur d'Alene,ID,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,2,83814 83815,,,,,id|coeur d'alene|main hvac - nationwide - variable rate
+pending,Allen,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,2,75002 75013,,,,,tx|allen|main hvac - nationwide - variable rate
+pending,Bedford,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,3,76021 76022 76095,,,,,tx|bedford|main hvac - nationwide - variable rate
+pending,Carrollton,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,4,75006 75007 75010 75011,,,,,tx|carrollton|main hvac - nationwide - variable rate
+pending,Coppell,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,2,75019 75099,,,,,tx|coppell|main hvac - nationwide - variable rate
+pending,Denton,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,10,76201 76202 76203 76204 76205 76206 76207 76208 76209 76210,,,,,tx|denton|main hvac - nationwide - variable rate
+pending,Euless,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,2,76039 76040,,,,,tx|euless|main hvac - nationwide - variable rate
+pending,Flower Mound,TX,Main HVAC - Nationwide - Variable Rate,hvac,call,78.75,78.75,78.75,3,75022 75027 75028,,,,,tx|flower mound|main hvac - nationwide - variable rate
+pending,Farmingdale,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,2,11735 11737,,,,,ny|farmingdale|biohazard
+pending,Floral Park,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,2,11001 11002,,,,,ny|floral park|biohazard
+pending,Garden City,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,3,11530 11531 11599,,,,,ny|garden city|biohazard
+pending,Great Neck,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,7,11020 11021 11022 11023 11024 11026 11027,,,,,ny|great neck|biohazard
+pending,Hempstead,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,3,11549 11550 11551,,,,,ny|hempstead|biohazard
+pending,Hicksville,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,5,11801 11802 11815 11819 11854,,,,,ny|hicksville|biohazard
+pending,Holtsville,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,3,00501 00544 11742,,,,,ny|holtsville|biohazard
+pending,Jericho,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,2,11753 11853,,,,,ny|jericho|biohazard
+pending,Melville,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,3,11747 11760 11775,,,,,ny|melville|biohazard
+pending,New Hyde Park,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,2,11040 11042,,,,,ny|new hyde park|biohazard
+pending,Port Washington,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,6,11050 11051 11052 11053 11054 11055,,,,,ny|port washington|biohazard
+pending,Rockville Centre,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,2,11570 11571,,,,,ny|rockville centre|biohazard
+pending,Southampton,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,2,11968 11969,,,,,ny|southampton|biohazard
+pending,Stony Brook,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,2,11790 11794,,,,,ny|stony brook|biohazard
+pending,Syosset,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,2,11773 11791,,,,,ny|syosset|biohazard
+pending,Uniondale,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,3,11553 11555 11556,,,,,ny|uniondale|biohazard
+pending,Valley Stream,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,3,11580 11581 11582,,,,,ny|valley stream|biohazard
+pending,West Babylon,NY,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,2,11704 11707,,,,,ny|west babylon|biohazard
+pending,Novelty,OH,Biohazard,biohazard cleanup,appointment,238.0,238.0,78.54,2,44072 44073,,,,,oh|novelty|biohazard
+pending,Sierra Madre,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.12,92.75,78.12,2,91024 91025,,,,,ca|sierra madre|main plumbing - nationwide - variable rate
+pending,Walnut,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,78.12,92.75,78.12,2,91788 91789,,,,,ca|walnut|main plumbing - nationwide - variable rate
+pending,Park City,UT,Main Plumbing - Nationwide - Variable Rate,plumber,call,77.77,77.77,77.77,3,84060 84068 84098,,,,,ut|park city|main plumbing - nationwide - variable rate
+pending,Cathedral City,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,77.0,84.0,77.0,2,92234 92235,,,,,ca|cathedral city|main plumbing - nationwide - variable rate
+pending,Palm Desert,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,77.0,84.0,77.0,4,92211 92255 92260 92261,,,,,ca|palm desert|main plumbing - nationwide - variable rate
+pending,Ontario,CA,Main Plumbing - Nationwide - Variable Rate,plumber,call,76.56,92.75,76.56,4,91758 91761 91762 91764,,,,,ca|ontario|main plumbing - nationwide - variable rate
+pending,Greer,SC,Main Plumbing - Nationwide - Variable Rate,plumber,call,76.0,76.0,76.0,3,29650 29651 29652,,,,,sc|greer|main plumbing - nationwide - variable rate
+pending,Simpsonville,SC,Main Plumbing - Nationwide - Variable Rate,plumber,call,76.0,76.0,76.0,2,29680 29681,,,,,sc|simpsonville|main plumbing - nationwide - variable rate
+pending,Massillon,OH,Biohazard,biohazard cleanup,appointment,229.5,229.5,75.73,3,44646 44647 44648,,,,,oh|massillon|biohazard
+pending,Coeur D Alene,ID,Main Plumbing - Nationwide - Variable Rate,plumber,call,75.63,75.63,75.63,2,83814 83816,,,,,id|coeur d alene|main plumbing - nationwide - variable rate
+pending,Buckeye,AZ,Main Plumbing - Nationwide - Variable Rate,plumber,call,75.54,96.08,75.54,2,85326 85396,,,,,az|buckeye|main plumbing - nationwide - variable rate
+pending,Maricopa,AZ,Main Plumbing - Nationwide - Variable Rate,plumber,call,75.54,96.08,75.54,2,85138 85139,,,,,az|maricopa|main plumbing - nationwide - variable rate
+pending,Arvada,CO,Main Plumbing - Nationwide - Variable Rate,plumber,call,75.25,78.26,75.25,7,80001 80002 80003 80004 80005 80006 80007,,,,,co|arvada|main plumbing - nationwide - variable rate
+pending,Castle Rock,CO,Main Plumbing - Nationwide - Variable Rate,plumber,call,75.25,84.28,75.25,3,80104 80108 80109,,,,,co|castle rock|main plumbing - nationwide - variable rate
+pending,Englewood,CO,Main Plumbing - Nationwide - Variable Rate,plumber,call,75.25,84.28,75.25,7,80110 80111 80112 80113 80150 80151 80155,,,,,co|englewood|main plumbing - nationwide - variable rate
+pending,Parker,CO,Main Plumbing - Nationwide - Variable Rate,plumber,call,75.25,75.25,75.25,2,80134 80138,,,,,co|parker|main plumbing - nationwide - variable rate
+pending,Acworth,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30101 30102,,,,,ga|acworth|main gutters - nationwide - variable rate - install only
+pending,Alpharetta,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,5,30004 30005 30009 30022 30023,,,,,ga|alpharetta|main gutters - nationwide - variable rate - install only
+pending,Athens,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,6,30601 30602 30605 30606 30607 30609,,,,,ga|athens|main gutters - nationwide - variable rate - install only
+pending,Austell,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30106 30168,,,,,ga|austell|main gutters - nationwide - variable rate - install only
+pending,Buford,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30518 30519,,,,,ga|buford|main gutters - nationwide - variable rate - install only
+pending,Canton,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,3,30114 30115 30169,,,,,ga|canton|main gutters - nationwide - variable rate - install only
+pending,Cartersville,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30120 30121,,,,,ga|cartersville|main gutters - nationwide - variable rate - install only
+pending,Commerce,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30529 30530,,,,,ga|commerce|main gutters - nationwide - variable rate - install only
+pending,Conyers,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,3,30012 30013 30094,,,,,ga|conyers|main gutters - nationwide - variable rate - install only
+pending,Covington,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30014 30016,,,,,ga|covington|main gutters - nationwide - variable rate - install only
+pending,Cumming,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,3,30028 30040 30041,,,,,ga|cumming|main gutters - nationwide - variable rate - install only
+pending,Dallas,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30132 30157,,,,,ga|dallas|main gutters - nationwide - variable rate - install only
+pending,Decatur,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,5,30030 30032 30033 30034 30035,,,,,ga|decatur|main gutters - nationwide - variable rate - install only
+pending,Douglasville,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30134 30135,,,,,ga|douglasville|main gutters - nationwide - variable rate - install only
+pending,Duluth,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,3,30095 30096 30097,,,,,ga|duluth|main gutters - nationwide - variable rate - install only
+pending,Fayetteville,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30214 30215,,,,,ga|fayetteville|main gutters - nationwide - variable rate - install only
+pending,Gainesville,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,4,30501 30504 30506 30507,,,,,ga|gainesville|main gutters - nationwide - variable rate - install only
+pending,Jonesboro,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,3,30236 30237 30238,,,,,ga|jonesboro|main gutters - nationwide - variable rate - install only
+pending,Kennesaw,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30144 30152,,,,,ga|kennesaw|main gutters - nationwide - variable rate - install only
+pending,Lawrenceville,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,4,30043 30044 30045 30046,,,,,ga|lawrenceville|main gutters - nationwide - variable rate - install only
+pending,Lithonia,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30038 30058,,,,,ga|lithonia|main gutters - nationwide - variable rate - install only
+pending,Marietta,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,8,30008 30060 30062 30064 30066 30067 30068 30069,,,,,ga|marietta|main gutters - nationwide - variable rate - install only
+pending,Mcdonough,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30252 30253,,,,,ga|mcdonough|main gutters - nationwide - variable rate - install only
+pending,Monroe,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30655 30656,,,,,ga|monroe|main gutters - nationwide - variable rate - install only
+pending,Norcross,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,5,30003 30010 30071 30091 30093,,,,,ga|norcross|main gutters - nationwide - variable rate - install only
+pending,North Metro,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30026 30029,,,,,ga|north metro|main gutters - nationwide - variable rate - install only
+pending,Riverdale,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30274 30296,,,,,ga|riverdale|main gutters - nationwide - variable rate - install only
+pending,Roswell,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,3,30075 30076 30077,,,,,ga|roswell|main gutters - nationwide - variable rate - install only
+pending,Smyrna,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30080 30082,,,,,ga|smyrna|main gutters - nationwide - variable rate - install only
+pending,Snellville,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30039 30078,,,,,ga|snellville|main gutters - nationwide - variable rate - install only
+pending,Stone Mountain,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,3,30083 30087 30088,,,,,ga|stone mountain|main gutters - nationwide - variable rate - install only
+pending,Woodstock,GA,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,2,30188 30189,,,,,ga|woodstock|main gutters - nationwide - variable rate - install only
+pending,Traverse City,MI,Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,75.0,75.0,75.0,3,49684 49685 49686,,,,,mi|traverse city|main gutters - nationwide - variable rate - install only
+pending,Spring Grove,PA,Main Plumbing - Nationwide - Variable Rate,plumber,call,74.88,108.5,74.88,2,17354 17362,,,,,pa|spring grove|main plumbing - nationwide - variable rate
+pending,Palmetto,FL,Main Plumbing - Nationwide - Variable Rate,plumber,call,74.5,74.5,74.5,2,34220 34221,,,,,fl|palmetto|main plumbing - nationwide - variable rate
+pending,Leawood,KS,Main Plumbing - Nationwide - Variable Rate,plumber,call,74.5,74.5,74.5,3,66206 66209 66211,,,,,ks|leawood|main plumbing - nationwide - variable rate
+pending,Bountiful,UT,Biohazard,biohazard cleanup,appointment,225.0,225.0,74.25,2,84010 84011,,,,,ut|bountiful|biohazard
+pending,Clearfield,UT,Biohazard,biohazard cleanup,appointment,225.0,225.0,74.25,3,84015 84016 84089,,,,,ut|clearfield|biohazard
+pending,Layton,UT,Biohazard,biohazard cleanup,appointment,225.0,225.0,74.25,2,84040 84041,,,,,ut|layton|biohazard
+pending,Logan,UT,Biohazard,biohazard cleanup,appointment,225.0,225.0,74.25,4,84321 84322 84323 84341,,,,,ut|logan|biohazard
+pending,Orem,UT,Biohazard,biohazard cleanup,appointment,225.0,225.0,74.25,3,84057 84058 84097,,,,,ut|orem|biohazard
+pending,Provo,UT,Biohazard,biohazard cleanup,appointment,225.0,225.0,74.25,6,84601 84602 84603 84604 84605 84606,,,,,ut|provo|biohazard
+pending,Arroyo Grande,CA,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,93420 93421,,,,,ca|arroyo grande|biohazard
+pending,Atascadero,CA,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,93422 93423,,,,,ca|atascadero|biohazard
+pending,Crescent City,CA,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,95531 95532,,,,,ca|crescent city|biohazard
+pending,Grover Beach,CA,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,93433 93483,,,,,ca|grover beach|biohazard
+pending,Los Osos,CA,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,93402 93412,,,,,ca|los osos|biohazard
+pending,Morro Bay,CA,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,93442 93443,,,,,ca|morro bay|biohazard
+pending,Oceano,CA,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,93445 93475,,,,,ca|oceano|biohazard
+pending,Paso Robles,CA,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,93446 93447,,,,,ca|paso robles|biohazard
+pending,Pismo Beach,CA,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,93448 93449,,,,,ca|pismo beach|biohazard
+pending,San Luis Obispo,CA,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,8,93401 93403 93405 93406 93407 93408 93409 93410,,,,,ca|san luis obispo|biohazard
+pending,Broomfield,CO,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,4,80020 80021 80023 80038,,,,,co|broomfield|biohazard
+pending,Estes Park,CO,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,80511 80517,,,,,co|estes park|biohazard
+pending,Fort Collins,CO,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,9,80521 80522 80523 80524 80525 80526 80527 80528 80553,,,,,co|fort collins|biohazard
+pending,Greeley,CO,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,6,80631 80632 80633 80634 80638 80639,,,,,co|greeley|biohazard
+pending,Longmont,CO,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,4,80501 80502 80503 80504,,,,,co|longmont|biohazard
+pending,Loveland,CO,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,3,80537 80538 80539,,,,,co|loveland|biohazard
+pending,Windsor,CO,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,80550 80551,,,,,co|windsor|biohazard
+pending,Bristol,CT,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,06010 06011,,,,,ct|bristol|biohazard
+pending,Cheshire,CT,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,3,06408 06410 06411,,,,,ct|cheshire|biohazard
+pending,East Hartford,CT,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,4,06108 06118 06128 06138,,,,,ct|east hartford|biohazard
+pending,Enfield,CT,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,06082 06083,,,,,ct|enfield|biohazard
+pending,Farmington,CT,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,3,06030 06032 06034,,,,,ct|farmington|biohazard
+pending,Groton,CT,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,2,06340 06349,,,,,ct|groton|biohazard
+pending,Hamden,CT,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,3,06514 06517 06518,,,,,ct|hamden|biohazard
+pending,Manchester,CT,Biohazard,biohazard cleanup,appointment,224.5,224.5,74.09,4,06040 06041 06042 06045,,,,,ct|manchester|biohazard
+pending,Palmetto,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,63.78,69.3,63.78,2,34220 34221,,,,,fl|palmetto|main electrician - nationwide - variable rate
+pending,Richland,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,61.05,67.09,61.05,2,99352 99354,,,,,wa|richland|main electrician - nationwide - variable rate
+pending,Lemon Grove,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,61.03,74.81,61.03,2,91945 91946,,,,,ca|lemon grove|main electrician - nationwide - variable rate
+pending,Auburn,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,59.24,64.58,59.24,4,98001 98002 98071 98092,,,,,wa|auburn|main electrician - nationwide - variable rate
+pending,Pasco,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,59.0,63.0,59.0,2,99301 99302,,,,,wa|pasco|main electrician - nationwide - variable rate
+pending,Burlingame,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,58.1,58.1,58.1,2,94010 94011,,,,,ca|burlingame|main electrician - nationwide - variable rate
+pending,Daly City,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,58.1,58.1,58.1,4,94014 94015 94016 94017,,,,,ca|daly city|main electrician - nationwide - variable rate
+pending,Menlo Park,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,58.1,58.1,58.1,2,94025 94026,,,,,ca|menlo park|main electrician - nationwide - variable rate
+pending,Redwood City,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,58.1,58.1,58.1,5,94061 94062 94063 94064 94065,,,,,ca|redwood city|main electrician - nationwide - variable rate
+pending,San Mateo,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,58.1,58.1,58.1,5,94401 94402 94403 94404 94497,,,,,ca|san mateo|main electrician - nationwide - variable rate
+pending,South San Francisco,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,58.1,58.1,58.1,2,94080 94083,,,,,ca|south san francisco|main electrician - nationwide - variable rate
+pending,Bonita Springs,FL,Kitchen Remodeling,kitchen remodel,call,55.5,55.5,55.5,2,34134 34135,,,,,fl|bonita springs|kitchen remodeling
+pending,Cape Coral,FL,Kitchen Remodeling,kitchen remodel,call,55.5,55.5,55.5,6,33904 33909 33914 33990 33991 33993,,,,,fl|cape coral|kitchen remodeling
+pending,Fort Myers,FL,Kitchen Remodeling,kitchen remodel,call,55.5,55.5,55.5,10,33901 33905 33907 33908 33912 33913 33916 33919 33966 33967,,,,,fl|fort myers|kitchen remodeling
+pending,North Fort Myers,FL,Kitchen Remodeling,kitchen remodel,call,55.5,55.5,55.5,2,33903 33917,,,,,fl|north fort myers|kitchen remodeling
+pending,Dumfries,VA,Windows,window replacement,appointment,167.0,167.0,55.11,2,22025 22026,,,,,va|dumfries|windows
+pending,Woodbridge,VA,Windows,window replacement,appointment,167.0,167.0,55.11,3,22191 22192 22193,,,,,va|woodbridge|windows
+pending,Kennewick,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,55.0,63.0,55.0,3,99336 99337 99338,,,,,wa|kennewick|main electrician - nationwide - variable rate
+pending,Yakima,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,55.0,55.0,55.0,7,98901 98902 98903 98904 98907 98908 98909,,,,,wa|yakima|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,1,98054,,,,,|zip 98054|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,1,98060,,,,,|zip 98060|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,1,98130,,,,,|zip 98130|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,1,98132,,,,,|zip 98132|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,1,98140,,,,,|zip 98140|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,1,98150,,,,,|zip 98150|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,1,98151,,,,,|zip 98151|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,1,98171,,,,,|zip 98171|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,1,98184,,,,,|zip 98184|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,1,98205,,,,,|zip 98205|main electrician - nationwide - variable rate
+pending,Bellevue,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,7,98004 98005 98006 98007 98008 98009 98015,,,,,wa|bellevue|main electrician - nationwide - variable rate
+pending,Bothell,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,4,98011 98012 98021 98041,,,,,wa|bothell|main electrician - nationwide - variable rate
+pending,Edmonds,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,2,98020 98026,,,,,wa|edmonds|main electrician - nationwide - variable rate
+pending,Everett,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,64.58,53.9,7,98201 98203 98204 98206 98207 98208 98213,,,,,wa|everett|main electrician - nationwide - variable rate
+pending,Federal Way,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,4,98003 98023 98063 98093,,,,,wa|federal way|main electrician - nationwide - variable rate
+pending,Issaquah,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,2,98027 98029,,,,,wa|issaquah|main electrician - nationwide - variable rate
+pending,Kent,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,7,98030 98031 98032 98035 98042 98064 98089,,,,,wa|kent|main electrician - nationwide - variable rate
+pending,Kirkland,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,3,98033 98034 98083,,,,,wa|kirkland|main electrician - nationwide - variable rate
+pending,Lynnwood,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,64.58,53.9,4,98036 98037 98046 98087,,,,,wa|lynnwood|main electrician - nationwide - variable rate
+pending,Marysville,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,2,98270 98271,,,,,wa|marysville|main electrician - nationwide - variable rate
+pending,Mount Vernon,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,2,98273 98274,,,,,wa|mount vernon|main electrician - nationwide - variable rate
+pending,Redmond,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,3,98052 98053 98073,,,,,wa|redmond|main electrician - nationwide - variable rate
+pending,Renton,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,5,98055 98056 98057 98058 98059,,,,,wa|renton|main electrician - nationwide - variable rate
+pending,Sammamish,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,2,98074 98075,,,,,wa|sammamish|main electrician - nationwide - variable rate
+pending,Snohomish,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,3,98290 98291 98296,,,,,wa|snohomish|main electrician - nationwide - variable rate
+pending,Woodinville,WA,Main Electrician - Nationwide - Variable Rate,electrician,call,53.9,53.9,53.9,2,98072 98077,,,,,wa|woodinville|main electrician - nationwide - variable rate
+pending,Holland,MI,Main Electrician - Nationwide - Variable Rate,electrician,call,53.69,53.69,53.69,2,49423 49424,,,,,mi|holland|main electrician - nationwide - variable rate
+pending,Arvada,CO,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,5,80002 80003 80004 80005 80007,,,,,co|arvada|kitchen remodeling
+pending,Aurora,CO,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,10,80010 80011 80012 80013 80014 80015 80016 80017 80018 80045,,,,,co|aurora|kitchen remodeling
+pending,Boulder,CO,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,6,80301 80302 80303 80304 80305 80309,,,,,co|boulder|kitchen remodeling
+pending,Broomfield,CO,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,3,80020 80021 80023,,,,,co|broomfield|kitchen remodeling
+pending,Castle Rock,CO,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,3,80104 80108 80109,,,,,co|castle rock|kitchen remodeling
+pending,Englewood,CO,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,4,80110 80111 80112 80113,,,,,co|englewood|kitchen remodeling
+pending,Golden,CO,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,3,80401 80403 80419,,,,,co|golden|kitchen remodeling
+pending,Littleton,CO,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,10,80120 80121 80122 80123 80125 80126 80127 80128 80129 80130,,,,,co|littleton|kitchen remodeling
+pending,Longmont,CO,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,80501 80503,,,,,co|longmont|kitchen remodeling
+pending,Parker,CO,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,80134 80138,,,,,co|parker|kitchen remodeling
+pending,Boca Raton,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,9,33428 33431 33432 33433 33434 33486 33487 33496 33498,,,,,fl|boca raton|kitchen remodeling
+pending,Boynton Beach,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,6,33426 33435 33436 33437 33472 33473,,,,,fl|boynton beach|kitchen remodeling
+pending,Coral Springs,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,33065 33071,,,,,fl|coral springs|kitchen remodeling
+pending,Deerfield Beach,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,33441 33442,,,,,fl|deerfield beach|kitchen remodeling
+pending,Delray Beach,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,5,33444 33445 33446 33483 33484,,,,,fl|delray beach|kitchen remodeling
+pending,Hialeah,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,7,33010 33012 33013 33014 33015 33016 33018,,,,,fl|hialeah|kitchen remodeling
+pending,Hollywood,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,9,33019 33020 33021 33023 33024 33025 33026 33027 33029,,,,,fl|hollywood|kitchen remodeling
+pending,Jupiter,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,33458 33477,,,,,fl|jupiter|kitchen remodeling
+pending,Lake Worth,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,5,33449 33461 33462 33463 33467,,,,,fl|lake worth|kitchen remodeling
+pending,Miami Beach,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,5,33109 33139 33140 33141 33154,,,,,fl|miami beach|kitchen remodeling
+pending,Opa Locka,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,33054 33055,,,,,fl|opa locka|kitchen remodeling
+pending,Palm Beach Gardens,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,33410 33418,,,,,fl|palm beach gardens|kitchen remodeling
+pending,Pompano Beach,FL,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,10,33060 33062 33063 33064 33066 33067 33068 33069 33073 33076,,,,,fl|pompano beach|kitchen remodeling
+pending,Arlington,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,10,22201 22202 22203 22204 22205 22206 22207 22209 22213 22214,,,,,va|arlington|kitchen remodeling
+pending,Ashburn,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,20147 20148,,,,,va|ashburn|kitchen remodeling
+pending,Centreville,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,20120 20121,,,,,va|centreville|kitchen remodeling
+pending,Chantilly,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,20151 20152,,,,,va|chantilly|kitchen remodeling
+pending,Fairfax,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,5,22030 22031 22032 22033 22035,,,,,va|fairfax|kitchen remodeling
+pending,Falls Church,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,5,22041 22042 22043 22044 22046,,,,,va|falls church|kitchen remodeling
+pending,Herndon,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,3,20170 20171 20192,,,,,va|herndon|kitchen remodeling
+pending,Leesburg,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,20175 20176,,,,,va|leesburg|kitchen remodeling
+pending,McLean,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,22101 22102,,,,,va|mclean|kitchen remodeling
+pending,Middleburg,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,2,20117 20118,,,,,va|middleburg|kitchen remodeling
+pending,Reston,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,3,20190 20191 20194,,,,,va|reston|kitchen remodeling
+pending,Springfield,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,4,22150 22151 22152 22153,,,,,va|springfield|kitchen remodeling
+pending,Sterling,VA,Kitchen Remodeling,kitchen remodel,call,53.0,53.0,53.0,3,20164 20165 20166,,,,,va|sterling|kitchen remodeling
+pending,Agoura Hills,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91301 91376,,,,,ca|agoura hills|mold removal
+pending,Beverly Hills,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,5,90209 90210 90211 90212 90213,,,,,ca|beverly hills|mold removal
+pending,Burbank,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,7,91502 91504 91505 91506 91521 91522 91523,,,,,ca|burbank|mold removal
+pending,Canoga Park,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,4,91303 91304 91305 91309,,,,,ca|canoga park|mold removal
+pending,Canyon Country,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91351 91386,,,,,ca|canyon country|mold removal
+pending,Chatsworth,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91311 91313,,,,,ca|chatsworth|mold removal
+pending,Culver City,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,3,90230 90231 90232,,,,,ca|culver city|mold removal
+pending,Encino,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,4,91316 91416 91426 91436,,,,,ca|encino|mold removal
+pending,Granada Hills,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91344 91394,,,,,ca|granada hills|mold removal
+pending,Malibu,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,3,90263 90264 90265,,,,,ca|malibu|mold removal
+pending,Marina Del Rey,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,90292 90295,,,,,ca|marina del rey|mold removal
+pending,Mission Hills,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,3,91345 91346 91395,,,,,ca|mission hills|mold removal
+pending,Newhall,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91321 91322,,,,,ca|newhall|mold removal
+pending,North Hollywood,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,9,91601 91602 91603 91605 91606 91609 91615 91616 91618,,,,,ca|north hollywood|mold removal
+pending,Northridge,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,5,91324 91325 91327 91328 91330,,,,,ca|northridge|mold removal
+pending,Pacoima,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,3,91331 91333 91334,,,,,ca|pacoima|mold removal
+pending,Panorama City,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91402 91412,,,,,ca|panorama city|mold removal
+pending,Reseda,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91335 91337,,,,,ca|reseda|mold removal
+pending,San Fernando,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91340 91341,,,,,ca|san fernando|mold removal
+pending,Santa Clarita,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,4,91350 91380 91382 91390,,,,,ca|santa clarita|mold removal
+pending,Sherman Oaks,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,3,91403 91413 91423,,,,,ca|sherman oaks|mold removal
+pending,Studio City,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91604 91614,,,,,ca|studio city|mold removal
+pending,Sun Valley,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91352 91353,,,,,ca|sun valley|mold removal
+pending,Sylmar,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91342 91392,,,,,ca|sylmar|mold removal
+pending,Tarzana,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91356 91357,,,,,ca|tarzana|mold removal
+pending,Valencia,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,3,91354 91355 91385,,,,,ca|valencia|mold removal
+pending,Valley Village,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91607 91617,,,,,ca|valley village|mold removal
+pending,Venice,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,90291 90294,,,,,ca|venice|mold removal
+pending,West Hills,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91307 91308,,,,,ca|west hills|mold removal
+pending,Winnetka,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,2,91306 91396,,,,,ca|winnetka|mold removal
+pending,Woodland Hills,CA,Mold Removal,mold remediation,appointment,160.0,160.0,52.8,4,91364 91365 91367 91371,,,,,ca|woodland hills|mold removal
+pending,Eustis,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,52.62,59.85,52.62,2,32726 32736,,,,,fl|eustis|main electrician - nationwide - variable rate
+pending,Maitland,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,52.62,59.85,52.62,2,32751 32794,,,,,fl|maitland|main electrician - nationwide - variable rate
+pending,Winter Park,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,52.62,59.85,52.62,4,32789 32790 32792 32793,,,,,fl|winter park|main electrician - nationwide - variable rate
+pending,Alameda,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,94501 94502,,,,,ca|alameda|main electrician - nationwide - variable rate
+pending,Aptos,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,95001 95003,,,,,ca|aptos|main electrician - nationwide - variable rate
+pending,Campbell,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,3,95008 95009 95011,,,,,ca|campbell|main electrician - nationwide - variable rate
+pending,Carmel,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,93922 93923,,,,,ca|carmel|main electrician - nationwide - variable rate
+pending,Castro Valley,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,94546 94552,,,,,ca|castro valley|main electrician - nationwide - variable rate
+pending,Cupertino,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,95014 95015,,,,,ca|cupertino|main electrician - nationwide - variable rate
+pending,Danville,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,94506 94526,,,,,ca|danville|main electrician - nationwide - variable rate
+pending,Fremont,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,5,94536 94537 94538 94539 94555,,,,,ca|fremont|main electrician - nationwide - variable rate
+pending,Gilroy,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,95020 95021,,,,,ca|gilroy|main electrician - nationwide - variable rate
+pending,Hayward,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,7,94540 94541 94542 94543 94544 94545 94557,,,,,ca|hayward|main electrician - nationwide - variable rate
+pending,Livermore,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,94550 94551,,,,,ca|livermore|main electrician - nationwide - variable rate
+pending,Los Altos,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,3,94022 94023 94024,,,,,ca|los altos|main electrician - nationwide - variable rate
+pending,Los Gatos,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,4,95030 95031 95032 95033,,,,,ca|los gatos|main electrician - nationwide - variable rate
+pending,Milpitas,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,95035 95036,,,,,ca|milpitas|main electrician - nationwide - variable rate
+pending,Monterey,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,4,93940 93942 93943 93944,,,,,ca|monterey|main electrician - nationwide - variable rate
+pending,Morgan Hill,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,95037 95038,,,,,ca|morgan hill|main electrician - nationwide - variable rate
+pending,Mountain View,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,6,94035 94039 94040 94041 94042 94043,,,,,ca|mountain view|main electrician - nationwide - variable rate
+pending,Palo Alto,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,6,94301 94302 94303 94304 94306 94309,,,,,ca|palo alto|main electrician - nationwide - variable rate
+pending,San Leandro,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,3,94577 94578 94579,,,,,ca|san leandro|main electrician - nationwide - variable rate
+pending,San Ramon,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,94582 94583,,,,,ca|san ramon|main electrician - nationwide - variable rate
+pending,Santa Clara,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,7,95050 95051 95052 95053 95054 95055 95056,,,,,ca|santa clara|main electrician - nationwide - variable rate
+pending,Santa Cruz,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,6,95060 95061 95062 95063 95064 95065,,,,,ca|santa cruz|main electrician - nationwide - variable rate
+pending,Saratoga,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,95070 95071,,,,,ca|saratoga|main electrician - nationwide - variable rate
+pending,Scotts Valley,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,95066 95067,,,,,ca|scotts valley|main electrician - nationwide - variable rate
+pending,Sunnyvale,CA,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,5,94085 94086 94087 94088 94089,,,,,ca|sunnyvale|main electrician - nationwide - variable rate
+pending,Coeur d'Alene,ID,Main Electrician - Nationwide - Variable Rate,electrician,call,52.5,52.5,52.5,2,83814 83815,,,,,id|coeur d'alene|main electrician - nationwide - variable rate
+pending,Allen,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75002 75013,,,,,tx|allen|pool services
+pending,Athens,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75751 75752,,,,,tx|athens|pool services
+pending,Baytown,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77520 77521,,,,,tx|baytown|pool services
+pending,Beaumont,TX,Pool Services,pool service,call,52.5,52.5,52.5,8,77701 77702 77703 77705 77706 77707 77708 77713,,,,,tx|beaumont|pool services
+pending,Bedford,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,76021 76022,,,,,tx|bedford|pool services
+pending,Boerne,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,78006 78015,,,,,tx|boerne|pool services
+pending,Bryan,TX,Pool Services,pool service,call,52.5,52.5,52.5,5,77801 77802 77803 77807 77808,,,,,tx|bryan|pool services
+pending,Carrollton,TX,Pool Services,pool service,call,52.5,52.5,52.5,4,75006 75007 75010 75011,,,,,tx|carrollton|pool services
+pending,Cleburne,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,76031 76033,,,,,tx|cleburne|pool services
+pending,Cleveland,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77327 77328,,,,,tx|cleveland|pool services
+pending,College Station,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77840 77845,,,,,tx|college station|pool services
+pending,Conroe,TX,Pool Services,pool service,call,52.5,52.5,52.5,7,77301 77302 77303 77304 77306 77384 77385,,,,,tx|conroe|pool services
+pending,Corsicana,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75109 75110,,,,,tx|corsicana|pool services
+pending,Cypress,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77429 77433,,,,,tx|cypress|pool services
+pending,Denison,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75020 75021,,,,,tx|denison|pool services
+pending,Denton,TX,Pool Services,pool service,call,52.5,52.5,52.5,10,76201 76202 76203 76204 76205 76206 76207 76208 76209 76210,,,,,tx|denton|pool services
+pending,Duncanville,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75116 75137,,,,,tx|duncanville|pool services
+pending,Euless,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,76039 76040,,,,,tx|euless|pool services
+pending,Flower Mound,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75022 75028,,,,,tx|flower mound|pool services
+pending,Frisco,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,75033 75034 75035,,,,,tx|frisco|pool services
+pending,Galveston,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,77550 77551 77554,,,,,tx|galveston|pool services
+pending,Garland,TX,Pool Services,pool service,call,52.5,52.5,52.5,9,75040 75041 75042 75043 75044 75045 75046 75047 75049,,,,,tx|garland|pool services
+pending,Georgetown,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,78626 78628 78633,,,,,tx|georgetown|pool services
+pending,Gilmer,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75644 75645,,,,,tx|gilmer|pool services
+pending,Granbury,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,76048 76049,,,,,tx|granbury|pool services
+pending,Grand Prairie,TX,Pool Services,pool service,call,52.5,52.5,52.5,5,75050 75051 75052 75053 75054,,,,,tx|grand prairie|pool services
+pending,Greenville,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75401 75402,,,,,tx|greenville|pool services
+pending,Humble,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,77338 77346 77396,,,,,tx|humble|pool services
+pending,Huntsville,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77320 77340,,,,,tx|huntsville|pool services
+pending,Hurst,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,76053 76054,,,,,tx|hurst|pool services
+pending,Irving,TX,Pool Services,pool service,call,52.5,52.5,52.5,10,75014 75015 75016 75017 75038 75039 75060 75061 75062 75063,,,,,tx|irving|pool services
+pending,Katy,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,77449 77450 77493,,,,,tx|katy|pool services
+pending,Keller,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,76244 76248,,,,,tx|keller|pool services
+pending,Killeen,TX,Pool Services,pool service,call,52.5,52.5,52.5,4,76541 76542 76543 76549,,,,,tx|killeen|pool services
+pending,Kingwood,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77339 77345,,,,,tx|kingwood|pool services
+pending,Leander,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,78641 78645,,,,,tx|leander|pool services
+pending,Lewisville,TX,Pool Services,pool service,call,52.5,52.5,52.5,4,75029 75057 75067 75077,,,,,tx|lewisville|pool services
+pending,Longview,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75604 75605,,,,,tx|longview|pool services
+pending,Lufkin,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75901 75904,,,,,tx|lufkin|pool services
+pending,Mabank,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75147 75156,,,,,tx|mabank|pool services
+pending,Magnolia,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77354 77355,,,,,tx|magnolia|pool services
+pending,Mckinney,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,75069 75070 75071,,,,,tx|mckinney|pool services
+pending,Mesquite,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,75149 75150 75181,,,,,tx|mesquite|pool services
+pending,Missouri City,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77459 77489,,,,,tx|missouri city|pool services
+pending,New Braunfels,TX,Pool Services,pool service,call,52.5,52.5,52.5,4,78130 78131 78132 78135,,,,,tx|new braunfels|pool services
+pending,North Richland Hills,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,76180 76182,,,,,tx|north richland hills|pool services
+pending,Palestine,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75801 75803,,,,,tx|palestine|pool services
+pending,Paris,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75460 75462,,,,,tx|paris|pool services
+pending,Pasadena,TX,Pool Services,pool service,call,52.5,52.5,52.5,6,77502 77503 77504 77505 77506 77507,,,,,tx|pasadena|pool services
+pending,Pearland,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77581 77584,,,,,tx|pearland|pool services
+pending,Plano,TX,Pool Services,pool service,call,52.5,52.5,52.5,9,75023 75024 75025 75026 75074 75075 75086 75093 75094,,,,,tx|plano|pool services
+pending,Port Arthur,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77640 77642,,,,,tx|port arthur|pool services
+pending,Richardson,TX,Pool Services,pool service,call,52.5,52.5,52.5,4,75080 75081 75082 75083,,,,,tx|richardson|pool services
+pending,Richmond,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,77406 77407 77469,,,,,tx|richmond|pool services
+pending,Rockwall,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75032 75087,,,,,tx|rockwall|pool services
+pending,Round Rock,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,78664 78665 78681,,,,,tx|round rock|pool services
+pending,Rowlett,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,75030 75088 75089,,,,,tx|rowlett|pool services
+pending,San Marcos,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,78666 78667,,,,,tx|san marcos|pool services
+pending,Santa Fe,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77510 77517,,,,,tx|santa fe|pool services
+pending,Sherman,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75090 75092,,,,,tx|sherman|pool services
+pending,Spring,TX,Pool Services,pool service,call,52.5,52.5,52.5,8,77373 77379 77380 77381 77382 77386 77388 77389,,,,,tx|spring|pool services
+pending,Sugar Land,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,77478 77479 77498,,,,,tx|sugar land|pool services
+pending,Temple,TX,Pool Services,pool service,call,52.5,52.5,52.5,3,76501 76502 76504,,,,,tx|temple|pool services
+pending,Terrell,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75160 75161,,,,,tx|terrell|pool services
+pending,Texas City,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77590 77591,,,,,tx|texas city|pool services
+pending,Tyler,TX,Pool Services,pool service,call,52.5,52.5,52.5,9,75701 75702 75703 75704 75705 75706 75707 75708 75709,,,,,tx|tyler|pool services
+pending,Waco,TX,Pool Services,pool service,call,52.5,52.5,52.5,8,76701 76704 76705 76706 76707 76708 76711 76798,,,,,tx|waco|pool services
+pending,Waxahachie,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,75165 75167,,,,,tx|waxahachie|pool services
+pending,Weatherford,TX,Pool Services,pool service,call,52.5,52.5,52.5,4,76085 76086 76087 76088,,,,,tx|weatherford|pool services
+pending,Wichita Falls,TX,Pool Services,pool service,call,52.5,52.5,52.5,7,76301 76302 76305 76306 76308 76309 76310,,,,,tx|wichita falls|pool services
+pending,Willis,TX,Pool Services,pool service,call,52.5,52.5,52.5,2,77318 77378,,,,,tx|willis|pool services
+pending,Quantico,VA,Windows,window replacement,appointment,159.0,167.0,52.47,2,22134 22135,,,,,va|quantico|windows
+pending,Ashburn,VA,Windows,window replacement,appointment,158.5,158.5,52.3,2,20147 20148,,,,,va|ashburn|windows
+pending,Leesburg,VA,Windows,window replacement,appointment,158.5,158.5,52.3,2,20175 20176,,,,,va|leesburg|windows
+pending,Sterling,VA,Windows,window replacement,appointment,158.5,158.5,52.3,3,20164 20165 20166,,,,,va|sterling|windows
+pending,Beltsville,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20704 20705,,,,,md|beltsville|windows
+pending,Bowie,MD,Windows,window replacement,appointment,157.5,157.5,51.98,7,20715 20716 20717 20718 20719 20720 20721,,,,,md|bowie|windows
+pending,Capitol Heights,MD,Windows,window replacement,appointment,157.5,157.5,51.98,5,20731 20743 20790 20791 20799,,,,,md|capitol heights|windows
+pending,College Park,MD,Windows,window replacement,appointment,157.5,157.5,51.98,3,20740 20741 20742,,,,,md|college park|windows
+pending,District Heights,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20747 20753,,,,,md|district heights|windows
+pending,Fort Washington,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20744 20749,,,,,md|fort washington|windows
+pending,Gaithersburg,MD,Windows,window replacement,appointment,157.5,157.5,51.98,5,20877 20878 20879 20882 20899,,,,,md|gaithersburg|windows
+pending,Germantown,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20874 20876,,,,,md|germantown|windows
+pending,Greenbelt,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20768 20770,,,,,md|greenbelt|windows
+pending,Hyattsville,MD,Windows,window replacement,appointment,157.5,157.5,51.98,6,20781 20782 20783 20784 20785 20788,,,,,md|hyattsville|windows
+pending,Lanham,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20703 20706,,,,,md|lanham|windows
+pending,Laurel,MD,Windows,window replacement,appointment,157.5,157.5,51.98,7,20707 20708 20709 20723 20724 20725 20726,,,,,md|laurel|windows
+pending,Oxon Hill,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20745 20750,,,,,md|oxon hill|windows
+pending,Riverdale,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20737 20738,,,,,md|riverdale|windows
+pending,Rockville,MD,Windows,window replacement,appointment,157.5,157.5,51.98,4,20850 20851 20852 20853,,,,,md|rockville|windows
+pending,Silver Spring,MD,Windows,window replacement,appointment,157.5,157.5,51.98,7,20901 20902 20903 20904 20905 20906 20910,,,,,md|silver spring|windows
+pending,Southern Md Facility,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20697 20797,,,,,md|southern md facility|windows
+pending,Suitland,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20746 20752,,,,,md|suitland|windows
+pending,Takoma Park,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20912 20913,,,,,md|takoma park|windows
+pending,Temple Hills,MD,Windows,window replacement,appointment,157.5,157.5,51.98,2,20748 20757,,,,,md|temple hills|windows
+pending,Upper Marlboro,MD,Windows,window replacement,appointment,157.5,157.5,51.98,5,20772 20773 20774 20775 20792,,,,,md|upper marlboro|windows
+pending,Altamonte Springs,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,51.98,59.85,51.98,3,32701 32714 32716,,,,,fl|altamonte springs|main electrician - nationwide - variable rate
+pending,Frederick,MD,Windows,window replacement,appointment,155.5,155.5,51.32,4,21701 21702 21703 21704,,,,,md|frederick|windows
+pending,Edmond,OK,Main Electrician - Nationwide - Variable Rate,electrician,call,51.1,51.1,51.1,6,73003 73012 73013 73025 73034 73083,,,,,ok|edmond|main electrician - nationwide - variable rate
+pending,Aliso Viejo,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,2,92656 92698,,,,,ca|aliso viejo|mold removal
+pending,Brea,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,3,92821 92822 92823,,,,,ca|brea|mold removal
+pending,Buena Park,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,4,90620 90621 90622 90624,,,,,ca|buena park|mold removal
+pending,Costa Mesa,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,3,92626 92627 92628,,,,,ca|costa mesa|mold removal
+pending,Fountain Valley,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,2,92708 92728,,,,,ca|fountain valley|mold removal
+pending,Fullerton,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,8,92831 92832 92833 92834 92835 92836 92837 92838,,,,,ca|fullerton|mold removal
+pending,Garden Grove,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,7,92840 92841 92842 92843 92844 92845 92846,,,,,ca|garden grove|mold removal
+pending,Huntington Beach,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,6,92605 92615 92646 92647 92648 92649,,,,,ca|huntington beach|mold removal
+pending,La Habra,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,3,90631 90632 90633,,,,,ca|la habra|mold removal
+pending,Laguna Beach,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,2,92651 92652,,,,,ca|laguna beach|mold removal
+pending,Laguna Hills,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,2,92653 92654,,,,,ca|laguna hills|mold removal
+pending,Laguna Niguel,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,2,92607 92677,,,,,ca|laguna niguel|mold removal
+pending,Los Alamitos,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,2,90720 90721,,,,,ca|los alamitos|mold removal
+pending,Mission Viejo,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,3,92690 92691 92692,,,,,ca|mission viejo|mold removal
+pending,Newport Beach,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,6,92658 92659 92660 92661 92662 92663,,,,,ca|newport beach|mold removal
+pending,Placentia,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,2,92870 92871,,,,,ca|placentia|mold removal
+pending,San Clemente,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,3,92672 92673 92674,,,,,ca|san clemente|mold removal
+pending,San Juan Capistrano,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,2,92675 92693,,,,,ca|san juan capistrano|mold removal
+pending,Trabuco Canyon,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,2,92678 92679,,,,,ca|trabuco canyon|mold removal
+pending,Tustin,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,3,92780 92781 92782,,,,,ca|tustin|mold removal
+pending,Westminster,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,3,92683 92684 92685,,,,,ca|westminster|mold removal
+pending,Yorba Linda,CA,Mold Removal,mold remediation,appointment,154.0,154.0,50.82,3,92885 92886 92887,,,,,ca|yorba linda|mold removal
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,1,33439,,,,,|zip 33439|main electrician - nationwide - variable rate
+pending,,,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,1,33447,,,,,|zip 33447|main electrician - nationwide - variable rate
+pending,Boynton Beach,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,9,33424 33425 33426 33435 33436 33437 33472 33473 33474,,,,,fl|boynton beach|main electrician - nationwide - variable rate
+pending,Delray Beach,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,7,33444 33445 33446 33448 33482 33483 33484,,,,,fl|delray beach|main electrician - nationwide - variable rate
+pending,Hobe Sound,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,2,33455 33475,,,,,fl|hobe sound|main electrician - nationwide - variable rate
+pending,Jensen Beach,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,2,34957 34958,,,,,fl|jensen beach|main electrician - nationwide - variable rate
+pending,Jupiter,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,5,33458 33468 33469 33477 33478,,,,,fl|jupiter|main electrician - nationwide - variable rate
+pending,Lake Worth,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,8,33449 33460 33461 33462 33463 33465 33466 33467,,,,,fl|lake worth|main electrician - nationwide - variable rate
+pending,Palm Beach Gardens,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,2,33410 33418,,,,,fl|palm beach gardens|main electrician - nationwide - variable rate
+pending,Palm City,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,2,34990 34991,,,,,fl|palm city|main electrician - nationwide - variable rate
+pending,Port Saint Lucie,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,8,34952 34953 34983 34984 34985 34986 34987 34988,,,,,fl|port saint lucie|main electrician - nationwide - variable rate
+pending,Stuart,FL,Main Electrician - Nationwide - Variable Rate,electrician,call,50.75,50.75,50.75,4,34994 34995 34996 34997,,,,,fl|stuart|main electrician - nationwide - variable rate
+pending,Arlington,VA,Windows,window replacement,appointment,153.5,153.5,50.66,10,22201 22202 22203 22204 22205 22206 22207 22209 22213 22214,,,,,va|arlington|windows
+pending,Manassas,VA,Windows,window replacement,appointment,153.5,167.0,50.66,4,20109 20110 20111 20112,,,,,va|manassas|windows
+pending,Towson,MD,Windows,window replacement,appointment,153.0,153.0,50.49,3,21204 21252 21286,,,,,md|towson|windows
+pending,Bel Air,MD,Windows,window replacement,appointment,152.5,152.5,50.33,2,21014 21015,,,,,md|bel air|windows
+pending,Chantilly,VA,Windows,window replacement,appointment,151.25,158.5,49.91,2,20151 20152,,,,,va|chantilly|windows
+pending,Waldorf,MD,Windows,window replacement,appointment,151.0,151.0,49.83,3,20601 20602 20603,,,,,md|waldorf|windows
+pending,Fredericksburg,VA,Windows,window replacement,appointment,151.0,151.0,49.83,8,22401 22402 22403 22404 22405 22406 22407 22408,,,,,va|fredericksburg|windows
+pending,Stafford,VA,Windows,window replacement,appointment,151.0,151.0,49.83,3,22554 22555 22556,,,,,va|stafford|windows
+pending,Warrenton,VA,Windows,window replacement,appointment,151.0,151.0,49.83,2,20186 20187,,,,,va|warrenton|windows
+done,Alvin,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77511 77512,"Alvin, Texas, USA",roofing__alvin-texas,2026-12-07T20:53:16,,tx|alvin|main roofing - nationwide - variable rate
+done,Angleton,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77515 77516,"Angleton, Texas, USA",roofing__angleton-texas,2026-12-07T20:53:26,,tx|angleton|main roofing - nationwide - variable rate
+done,Baytown,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,4,77520 77521 77522 77523,"Baytown, Texas, USA",roofing__baytown-texas,2026-12-07T20:53:40,,tx|baytown|main roofing - nationwide - variable rate
+done,Bellaire,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77401 77402,"Bellaire, Texas, USA",roofing__bellaire-texas,2026-12-07T20:53:49,,tx|bellaire|main roofing - nationwide - variable rate
+done,Conroe,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,8,77301 77302 77303 77304 77305 77306 77384 77385,"Conroe, Texas, USA",roofing__conroe-texas,2026-12-07T20:54:04,,tx|conroe|main roofing - nationwide - variable rate
+done,Cypress,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,3,77410 77429 77433,"Cypress, Texas, USA",roofing__cypress-texas,2026-12-07T20:54:08,,tx|cypress|main roofing - nationwide - variable rate
+done,Freeport,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77541 77542,"Freeport, Texas, USA",roofing__freeport-texas,2026-12-07T20:54:14,,tx|freeport|main roofing - nationwide - variable rate
+done,Friendswood,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77546 77549,"Friendswood, Texas, USA",roofing__friendswood-texas,2026-12-07T20:54:21,,tx|friendswood|main roofing - nationwide - variable rate
+done,Galveston,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,6,77550 77551 77552 77553 77554 77555,"Galveston, Texas, USA",roofing__galveston-texas,2026-12-07T20:54:28,,tx|galveston|main roofing - nationwide - variable rate
+done,Humble,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,4,77338 77346 77347 77396,"Humble, Texas, USA",roofing__humble-texas,2026-12-07T20:55:05,,tx|humble|main roofing - nationwide - variable rate
+done,Huntsville,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,8,77320 77340 77341 77342 77343 77344 77348 77349,"Huntsville, Texas, USA",roofing__huntsville-texas,2026-12-07T20:55:37,,tx|huntsville|main roofing - nationwide - variable rate
+done,Katy,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,6,77449 77450 77491 77492 77493 77494,"Katy, Texas, USA",roofing__katy-texas,2026-12-07T20:55:41,,tx|katy|main roofing - nationwide - variable rate
+done,Kingwood,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,3,77325 77339 77345,"Kingwood, Texas, USA",roofing__kingwood-texas,2026-12-07T20:55:47,,tx|kingwood|main roofing - nationwide - variable rate
+done,La Porte,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77571 77572,"La Porte, Texas, USA",roofing__la-porte-texas,2026-12-07T20:55:54,,tx|la porte|main roofing - nationwide - variable rate
+done,League City,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77573 77574,"League City, Texas, USA",roofing__league-city-texas,2026-12-07T20:56:10,,tx|league city|main roofing - nationwide - variable rate
+done,Livingston,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77351 77399,"Livingston, Texas, USA",roofing__livingston-texas,2026-12-07T20:56:27,,tx|livingston|main roofing - nationwide - variable rate
+done,Magnolia,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,3,77353 77354 77355,"Magnolia, Texas, USA",roofing__magnolia-texas,2026-12-07T20:56:31,,tx|magnolia|main roofing - nationwide - variable rate
+done,Missouri City,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77459 77489,"Missouri City, Texas, USA",roofing__missouri-city-texas,2026-12-07T20:56:37,,tx|missouri city|main roofing - nationwide - variable rate
+done,Montgomery,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77316 77356,"Montgomery, Texas, USA",roofing__montgomery-texas,2026-12-07T20:56:47,,tx|montgomery|main roofing - nationwide - variable rate
+done,Pasadena,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,8,77501 77502 77503 77504 77505 77506 77507 77508,"Pasadena, Texas, USA",roofing__pasadena-texas,2026-12-07T20:56:59,,tx|pasadena|main roofing - nationwide - variable rate
+done,Pearland,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,3,77581 77584 77588,"Pearland, Texas, USA",roofing__pearland-texas,2026-12-07T20:57:24,,tx|pearland|main roofing - nationwide - variable rate
+done,Richmond,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,3,77406 77407 77469,"Richmond, Texas, USA",roofing__richmond-texas,2026-12-07T20:57:52,,tx|richmond|main roofing - nationwide - variable rate
+done,Santa Fe,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77510 77517,"Santa Fe, Texas, USA",roofing__santa-fe-texas,2026-12-07T20:57:59,,tx|santa fe|main roofing - nationwide - variable rate
+done,Stafford,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77477 77497,"Stafford, Texas, USA",roofing__stafford-texas,2026-12-07T20:58:17,,tx|stafford|main roofing - nationwide - variable rate
+done,Sugar Land,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,5,77478 77479 77487 77496 77498,"Sugar Land, Texas, USA",roofing__sugar-land-texas,2026-12-07T20:58:21,,tx|sugar land|main roofing - nationwide - variable rate
+done,Texas City,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,3,77590 77591 77592,"Texas City, Texas, USA",roofing__texas-city-texas,2026-12-07T23:43:36,,tx|texas city|main roofing - nationwide - variable rate
+done,Tomball,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77375 77377,"Tomball, Texas, USA",roofing__tomball-texas,2026-12-07T23:43:54,,tx|tomball|main roofing - nationwide - variable rate
+done,Willis,TX,Main Roofing - Nationwide - Variable Rate,roofing,call,166.25,166.25,166.25,2,77318 77378,"Willis, Texas, USA",roofing__willis-texas,2026-12-07T23:44:10,,tx|willis|main roofing - nationwide - variable rate
+done,Avondale,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,2,85323 85392,"Avondale, Arizona, USA",water-damage__avondale-arizona,2026-12-07T23:44:16,,az|avondale|water damage removal
+done,Buckeye,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,2,85326 85396,"Buckeye, Arizona, USA",water-damage__buckeye-arizona,2026-12-07T23:44:51,,az|buckeye|water damage removal
+done,Cave Creek,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,2,85327 85331,"Cave Creek, Arizona, USA",water-damage__cave-creek-arizona,2026-12-07T23:45:40,,az|cave creek|water damage removal
+done,Chandler,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,2,85244 85246,"Chandler, Arizona, USA",water-damage__chandler-arizona,2026-12-07T23:45:47,,az|chandler|water damage removal
+done,Fountain Hills,AZ,Water Damage Removal,water damage,appointment,497.5,497.5,164.18,2,85268 85269,"Fountain Hills, Arizona, USA",water-damage__fountain-hills-arizona,2026-12-07T23:45:53,,az|fountain hills|water damage removal

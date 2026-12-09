@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Cave Creek, Arizona, USA",
+    "locationLabel": "Cave Creek, Arizona, USA",
+    "locationCode": 1013385
+  },
+  "fetchedAt": "2026-12-07T23:45:40",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-cave-creek-arizona",
+  "report": {
+    "slug": "water-damage-cave-creek-arizona",
+    "niche": "water damage",
+    "locationName": "Cave Creek,Arizona,United States",
+    "locationCode": 1013385,
+    "overall": 65,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 82,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 92,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-08T04:45:40.206Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Cave Creek is showing, and the weakest business in it only has 9 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 9,
+      "packAvgReviews": 60,
+      "packMaxReviews": 101,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "1-800 Water Damage of Phoenix",
+          "rating": 5,
+          "reviews": 69,
+          "hasWebsite": true
+        },
+        {
+          "title": "Water Fighters Restoration",
+          "rating": 4.7,
+          "reviews": 101,
+          "hasWebsite": true
+        },
+        {
+          "title": "Aqua Dry Water Damage Restoration",
+          "rating": 5,
+          "reviews": 9,
+          "hasWebsite": false
+        }
+      ]
+    }
+  }
+}

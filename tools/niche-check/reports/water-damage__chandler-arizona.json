@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Chandler, Arizona, USA",
+    "locationLabel": "Chandler, Arizona, USA",
+    "locationCode": 1013387
+  },
+  "fetchedAt": "2026-12-07T23:45:47",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-chandler-arizona",
+  "report": {
+    "slug": "water-damage-chandler-arizona",
+    "niche": "water damage",
+    "locationName": "Chandler,Arizona,United States",
+    "locationCode": 1013387,
+    "overall": 55,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 70,
+        "grade": "B",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 44,
+        "grade": "D",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 50,
+        "grade": "D",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-08T04:45:47.379Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Demand is moderate at about 480 monthly searches. There is a pie here, just not a huge one. The map pack here is dug in. The weakest business already has 451 reviews, so cracking it takes patience. Competition is the catch here. The results are held by established players, so ranking takes patience and a real content push. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 480,
+      "avgCompIdx": 0,
+      "packCount": 3,
+      "weakestReviews": 451,
+      "packAvgReviews": 791,
+      "packMaxReviews": 1100,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage chandler",
+          "volume": 480,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "A1 Restoration",
+          "rating": 5,
+          "reviews": 822,
+          "hasWebsite": false
+        },
+        {
+          "title": "24 Hour Flood Pros of Arizona",
+          "rating": 5,
+          "reviews": 1100,
+          "hasWebsite": true
+        },
+        {
+          "title": "Gateway Restoration",
+          "rating": 4.9,
+          "reviews": 451,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}
