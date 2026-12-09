@@ -219,7 +219,7 @@ def hero(page, trail):
     if kind == "home":
         return f"""<section class="hero hero--home">
 <img class="hero__art" src="{asset('assets/images/hero-shingle-roof-closeup.jpg')}" width="1600" height="900" alt="" fetchpriority="high">
-<div class="wrap"><div class="hero__copy"><h1>{esc(page['h1'])}</h1>{lead}{buttons}
+<div class="wrap"><div class="hero__copy"><p class="hero__eyebrow">Roofing help for Cypress homes</p><h1>{esc(page['h1'])}</h1>{lead}{buttons}
 <ul class="hero__points"><li>Repair, replacement and storm damage</li><li>Free to request, no obligation</li><li>ZIPs 77429, 77433 and 77410</li></ul></div></div></section>"""
     cta = buttons if kind in ("service", "area", "guide") else ""
     return f"""<section class="hero hero--page"><div class="wrap">{crumbs_html(trail)}

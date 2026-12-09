@@ -79,9 +79,12 @@ p { margin-bottom: 1rem; color: var(--ink-soft); }
 .hero--home { position: relative; overflow: hidden; }
 .hero__art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .hero--home::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(18, 53, 44, .93) 0%, rgba(18, 53, 44, .8) 45%, rgba(18, 53, 44, .4) 100%); }
-.hero--home .wrap { position: relative; z-index: 2; padding-top: 74px; padding-bottom: 90px; min-height: 540px; }
+.hero--home .wrap { position: relative; z-index: 2; padding-top: 96px; padding-bottom: 96px; }
+.hero .hero__eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .82rem; font-weight: 700; color: var(--clay); margin-bottom: 12px; }
+.hero--home h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); line-height: 1.1; max-width: 13ch; margin-bottom: 18px; }
+.hero--home .hero__lead { max-width: 46ch; }
 .hero__copy { max-width: 600px; }
-.hero__points { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 26px; font-size: .95rem; color: rgba(255, 255, 255, .9); }
+.hero__points { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 30px; font-size: .95rem; color: rgba(255, 255, 255, .9); }
 .hero__points li::before { content: "\2713\00a0"; color: var(--clay); font-weight: 800; }
 .hero--page { padding: 30px 0 44px; }
 .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; font-size: .86rem; margin-bottom: 18px; color: rgba(255, 255, 255, .75); }
@@ -192,7 +195,7 @@ td { color: var(--ink-soft); }
   .nav__call { display: none; }
   .form-row { grid-template-columns: 1fr; }
   .section { padding: 44px 0; }
-  .hero--home .wrap { padding-top: 40px; padding-bottom: 48px; min-height: 0; }
+  .hero--home .wrap { padding-top: 56px; padding-bottom: 60px; }
   .hero__cta .btn { flex: 1 1 100%; }
   .callbar {
     display: grid; grid-template-columns: 1.4fr 1fr; gap: 8px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
