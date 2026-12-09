@@ -143,7 +143,7 @@ def footer():
 <p>{call_link('footer-phone')}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>Services</h2><ul>{services}</ul></div>
 <div><h2>Areas</h2><ul><li><a href="/">Roofing in Cypress</a></li>{areas}<li><a href="/service-areas">All service areas</a></li></ul></div>
-<div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/how-your-request-works">How your request works</a></li><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/accessibility">Accessibility</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/how-your-request-works">How your request works</a></li><li><a href="/faq">Roofing FAQ</a></li><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/accessibility">Accessibility</a></li></ul></div>
 </div>
 <p class="footer-note">{BRAND} is a referral service, not a roofing contractor. We do not inspect, repair or replace roofs, and we do not adjust insurance claims. Your request goes to an independent local contractor who gives you the estimate and does the work. We may be paid for that referral. We do not operate a staffed office in Cypress.</p>
 <p class="footer-note">&copy; {UPDATED[:4]} {BRAND}</p>
