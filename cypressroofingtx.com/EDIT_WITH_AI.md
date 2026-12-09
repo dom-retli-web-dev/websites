@@ -11,11 +11,10 @@ their cache-busting hashes). Set `UPDATED` in `build.py` when content really cha
 
 ## Going live
 
-The build writes `wrangler.jsonc` only when `PHONE` and `FORM_ENDPOINT` are set. Without it the
-deploy workflow ignores this folder, so the placeholder number (281-555-0100) cannot go live.
+The site is live with a **placeholder phone number** (281-555-0100, a fictional number). When
+LeadSmart gives you the real one:
 
-1. In `build.py` set `PHONE`, `FORM_ENDPOINT` (a new Formspree form, not another site's) and
-   optionally `TRACKING_SCRIPT` (WhatConverts).
+1. In `build.py` set `PHONE` and optionally `TRACKING_SCRIPT` (WhatConverts).
 2. Build, commit, push to `main`.
 3. Cloudflare → Email Routing: forward `contact@cypressroofingtx.com` to your inbox. The site
    publishes that address.

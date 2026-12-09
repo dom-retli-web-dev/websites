@@ -4,9 +4,8 @@
     python3 cypressroofingtx.com/build.py
 
 Edit the settings below or a file in content/, run this, then commit the result.
-The site becomes deployable (wrangler.jsonc is written) once FORM_ENDPOINT is set.
-While PHONE is empty the site runs in form-only mode: no phone numbers, call buttons or
-tel: links anywhere. Set PHONE (and TRACKING_SCRIPT) when the call tracking number exists.
+PHONE is a fictional placeholder until the call tracking number exists. Replace it (and set
+TRACKING_SCRIPT), run this script, commit.
 """
 import datetime
 import hashlib
@@ -16,7 +15,7 @@ import re
 from pathlib import Path
 
 # ---------------------------------------------------------------- settings
-PHONE = ""           # call tracking number, e.g. "281-000-0000". Empty = form-only site
+PHONE = "281-555-0100"  # PLACEHOLDER (555-01xx is a reserved fictional range). Replace with the call tracking number
 FORM_ENDPOINT = "https://formspree.io/f/moewjdvk"  # this site's own Formspree form
 TRACKING_SCRIPT = "" # WhatConverts script src, e.g. "//s.example.com/000000.js"
 UPDATED = "2026-12-08"  # date of the last content change (sitemap and article dates)
@@ -33,9 +32,8 @@ PUBLIC = ROOT / "public"
 ASSETS = PUBLIC / "assets"
 
 LIVE = bool(FORM_ENDPOINT)
-HAS_PHONE = bool(PHONE)
 PHONE_SHOWN = PHONE
-TEL = "+1" + re.sub(r"\D", "", PHONE)[-10:] if HAS_PHONE else ""
+TEL = "+1" + re.sub(r"\D", "", PHONE)[-10:]
 
 SERVICES = [
     ("roof-repair", "Roof Repair"),
@@ -78,28 +76,9 @@ def call_link(cls, label=None):
     return f'<a class="{cls} wc-phone" href="tel:{TEL}">{label or PHONE_SHOWN}</a>'
 
 
-def main_cta(cls, label="Call "):
-    """Phone button when there is a number, otherwise the estimate button."""
-    if HAS_PHONE:
-        return call_link(cls, label + PHONE_SHOWN)
-    return f'<a class="{cls}" href="/estimate">Get a Free Estimate</a>'
-
-
-def second_cta(cls):
-    return f'<a class="{cls}" href="/estimate">Get a Free Estimate</a>' if HAS_PHONE else ""
-
-
-def phone_blocks(text):
-    """<!--ph-->..<!--/ph--> shows only with a phone; <!--nph-->..<!--/nph--> only without."""
-    keep, drop = ("ph", "nph") if HAS_PHONE else ("nph", "ph")
-    text = re.sub(rf"<!--{drop}-->.*?<!--/{drop}-->", "", text, flags=re.S)
-    return re.sub(rf"<!--/?{keep}-->", "", text)
-
-
 def tokens(text):
     """Placeholders usable inside content files."""
-    out = phone_blocks(text)
-    out = out.replace("{{phone}}", call_link("tel") if HAS_PHONE else "")
+    out = text.replace("{{phone}}", call_link("tel"))
     out = out.replace("{{email}}", f'<a href="mailto:{EMAIL}">{EMAIL}</a>')
     out = out.replace("{{form}}", estimate_form())
     out = re.sub(r"\{\{img:([\w./-]+)\}\}", lambda m: asset(f"assets/images/{m[1]}"), out)
@@ -144,7 +123,7 @@ def header(slug):
 <li>{link('/about', 'About')}</li>
 <li>{link('/estimate', 'Free Estimate')}</li>
 </ul>
-{main_cta('btn nav__call', '')}
+{call_link('btn nav__call')}
 </nav></header>"""
 
 
@@ -154,7 +133,7 @@ def footer():
 <div class="footer-grid">
 <div><p class="footer-brand">{BRAND}</p>
 <p>Roofing help for homes in Cypress and northwest Harris County. One request, then a local roofing contractor follows up.</p>
-<p>{call_link('footer-phone') + '<br>' if HAS_PHONE else ''}<a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
+<p>{call_link('footer-phone')}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>Services</h2><ul>{services}</ul></div>
 <div><h2>Areas</h2><ul><li><a href="/">Roofing in Cypress</a></li><li><a href="/roofing-tomball-tx">Roofing in Tomball</a></li><li><a href="/roofing-jersey-village-tx">Roofing in Jersey Village</a></li><li><a href="/roofing-hockley-tx">Roofing in Hockley</a></li><li><a href="/service-areas">All service areas</a></li></ul></div>
 <div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/how-your-request-works">How your request works</a></li><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/accessibility">Accessibility</a></li></ul></div>
@@ -162,7 +141,7 @@ def footer():
 <p class="footer-note">{BRAND} is a referral service, not a roofing contractor. We do not inspect, repair or replace roofs, and we do not adjust insurance claims. Your request goes to an independent local contractor who gives you the estimate and does the work. We may be paid for that referral. We do not operate a staffed office in Cypress.</p>
 <p class="footer-note">&copy; {UPDATED[:4]} {BRAND}</p>
 </div></footer>
-<div class="callbar{'' if HAS_PHONE else ' callbar--one'}">{main_cta('btn')}{'<a class="btn btn--light" href="/estimate">Free Estimate</a>' if HAS_PHONE else ''}</div>"""
+<div class="callbar">{call_link('btn', 'Call ' + PHONE_SHOWN)}<a class="btn btn--light" href="/estimate">Free Estimate</a></div>"""
 
 
 def breadcrumb_trail(page, pages):
@@ -195,8 +174,7 @@ def schema(page, trail):
         "description": "Referral service that connects homeowners in Cypress, Texas with independent local roofing contractors.",
         "areaServed": [{"@type": "Place", "name": f"{town}, TX"} for town in SERVICE_AREAS],
     }
-    if HAS_PHONE:
-        org["telephone"] = TEL
+    org["telephone"] = TEL
     website = {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": BRAND,
                "publisher": {"@id": org["@id"]}}
     webpage = {"@type": {"about": "AboutPage", "contact": "ContactPage"}.get(slug, "WebPage"),
@@ -228,7 +206,8 @@ def schema(page, trail):
 
 def hero(page, trail):
     kind = page.get("kind", "page")
-    buttons = f'<div class="hero__cta">{main_cta("btn btn--lg")}{second_cta("btn btn--lg btn--outline")}</div>'
+    buttons = (f'<div class="hero__cta">{call_link("btn btn--lg", "Call " + PHONE_SHOWN)}'
+               '<a class="btn btn--lg btn--outline" href="/estimate">Get a Free Estimate</a></div>')
     lead = f'<p class="hero__lead">{page["lead"]}</p>' if "lead" in page else ""
     if kind == "home":
         return f"""<section class="hero hero--home">
@@ -248,14 +227,14 @@ def aside(page, pages):
         related = f'<div class="card"><h2>Related</h2><ul class="related">{links}</ul></div>'
     return f"""<aside class="aside"><div class="card card--cta"><h2>Talk to a local roofer</h2>
 <p>Describe the problem once. A contractor who covers your ZIP follows up.</p>
-{main_cta('btn btn--block')}{'<a class="btn btn--outline btn--block" href="/estimate">Send a request</a>' if HAS_PHONE else ''}</div>{related}</aside>"""
+{call_link('btn btn--block')}<a class="btn btn--outline btn--block" href="/estimate">Send a request</a></div>{related}</aside>"""
 
 
 def cta_band(page):
     town = page.get("town", "Cypress")
     return f"""<section class="cta-band"><div class="wrap"><h2>Need a roofer in {esc(town)}?</h2>
 <p>Tell us what you are seeing. A local roofing contractor will follow up. Free to request, no obligation.</p>
-<div class="hero__cta">{main_cta('btn btn--lg')}{second_cta('btn btn--lg btn--outline')}</div></div></section>"""
+<div class="hero__cta">{call_link('btn btn--lg', 'Call ' + PHONE_SHOWN)}<a class="btn btn--lg btn--outline" href="/estimate">Get a Free Estimate</a></div></div></section>"""
 
 
 def render(page, pages):
@@ -360,8 +339,8 @@ def main():
     print(f"Built {len(pages)} pages into {PUBLIC}")
     if not LIVE:
         print("PREVIEW ONLY: set FORM_ENDPOINT in build.py. No wrangler.jsonc, so nothing deploys.")
-    if not HAS_PHONE:
-        print("Form-only mode: no phone numbers on the site. Set PHONE when the call tracking number exists.")
+    if PHONE.startswith("281-555-01"):
+        print("Note: PHONE is still the fictional placeholder.")
 
 
 if __name__ == "__main__":
