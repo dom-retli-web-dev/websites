@@ -101,7 +101,8 @@ That runs four steps. The last three also run on their own (`shortlist`, `run`, 
 Files you edit:
 
 - `offers.csv`: each LeadSmart offer's search phrase for the niche checker, whether it pays per
-  call or per booked appointment, and `include` (set `no` to skip an offer).
+  call or per booked appointment, `include` (set `no` to skip an offer), and `terms` (the offer's
+  call rules once LeadSmart tells you them; see below).
 - `settings.ini`: the thresholds and the guesses behind the earnings estimate (call rate,
   booking rate). Every setting has a comment.
 
@@ -153,3 +154,71 @@ python3 tools/niche-check/leadsmart.py --get-zip-database
 
 That downloads `zipcodes/US.zip` (about 630 KB, CC BY 4.0, www.geonames.org) once. Zips with no
 city anywhere stay in, checked as the zip code itself (`include_zip_only` in `settings.ini`).
+
+## Checking the winners before building
+
+`verify_winners.py` does the by-hand check of the best towns in `opportunities.csv` and says how
+each looks: **looks good**, **mixed** or **tough**.
+
+```bash
+python3 tools/niche-check/verify_winners.py                       # top towns, by settings.ini [verify]
+python3 tools/niche-check/verify_winners.py --town "Cypress, TX"  # just this one (repeat --town for more)
+```
+
+With no `--town`, it picks the top earners with ease 80+ and $200+/mo, skipping possible company
+names. All of these are in `[verify]` in `settings.ini`. For each town:
+
+1. **Google, searched from inside the town** ("roofing cypress tx", as `search` in settings.ini
+   sets it):
+   - **Map pack:** is it still the one the niche checker saw, and how many reviews does the
+     weakest business have? It counts as open at 30 or fewer.
+   - **Top 10:** soft spots are:
+     - directories (Yelp, Angi, BBB, manufacturers' contractor finders, national stores and lead
+       sites), plus "best of" list pages whose title starts "Top 10…", "Best…" or "Find…";
+     - free-hosted sites (someone.weebly.com, wixsite, GoDaddy Sites, …);
+     - sites registered under 3 years ago.
+
+     Strong spots are local sites registered 10+ years ago. Registration dates come from the
+     registries' public lookup (RDAP) and are kept in `.cache/domain-ages.json`. DataForSEO gives
+     result links as Google redirects; the real site is read from the address Google shows under
+     each title.
+   - Ads and Google Guaranteed ads on the page are noted too.
+   - Verdict: **looks good** = map pack open and 3+ soft spots. **tough** = neither. **mixed** =
+     one of the two.
+2. **LeadSmart:** whether it still lists the offer in the town's zips, at what payout, from the
+   newest export. LeadSmart's data has no call rules, so ask them once per offer about minimum
+   call length, hours, and repair vs replacement. Note the answers in the `terms` column of
+   `offers.csv`. Each report then shows them, and the script reminds you while they're blank.
+3. **Domain names:** which of the `domains` patterns in settings.ini aren't registered yet
+   (katyroofingpros.com, ...). A registrar may still charge a premium price for some.
+
+It writes `verify/<offer>__<town>.md` for each town (the map pack and the top 10 in full, with a
+link to the exact Google page that was read) and `verify/verified.csv`, one row per town, newest
+check, best first.
+
+**Google results need a DataForSEO account.** It uses their live Google results, about 0.2 cents
+a search. Put the login in `tools/niche-check/.env`, which git ignores:
+
+```
+DATAFORSEO_LOGIN=you@example.com
+DATAFORSEO_PASSWORD=the API password from the dashboard's API Access tab (not your account password)
+```
+
+Without it, the LeadSmart and domain checks still run. Each town is searched at most once a day:
+a rerun the same day reuses `.cache/serp/` (`--fresh` searches again).
+
+**Searches from inside the town** (optional, about 9 cents per job + town):
+
+```bash
+python3 tools/niche-check/verify_winners.py --town "Cypress, TX" --search-counts
+```
+
+This adds Google Ads monthly searches made by people inside the town, for the phrases in
+`[search counts]` in `settings.ini` ("roofing", "roofer near me", "roof repair", ...). It includes
+searches without the town's name, which the niche checker can't see, and gives a second earnings
+estimate from them. Google gives phrases it lumps together (roofer / roofing) the same number;
+those are counted once. The numbers update monthly, so a job + town is looked up at most once a
+month (`.cache/search-counts/`), and later runs show the saved numbers for free.
+
+Run paid lookups from your own Terminal. Claude's sandboxed shell cuts long answers off
+partway, and DataForSEO still charges for those.

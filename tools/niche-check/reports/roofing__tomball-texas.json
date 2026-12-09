@@ -1,0 +1,105 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Tomball, Texas, USA",
+    "locationLabel": "Tomball, Texas, USA",
+    "locationCode": 1026847
+  },
+  "fetchedAt": "2026-12-07T23:43:54",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-tomball-texas",
+  "report": {
+    "slug": "roofing-tomball-texas",
+    "niche": "roofing",
+    "locationName": "Tomball,Texas,United States",
+    "locationCode": 1026847,
+    "overall": 70,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 60,
+        "grade": "C",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 66,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 55,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-08T04:43:54.305Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Demand is moderate at about 240 monthly searches. There is a pie here, just not a huge one. The map pack here is dug in. The weakest business already has 114 reviews, so cracking it takes patience. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 3.82,
+      "topBid": 0,
+      "totalVolume": 240,
+      "avgCompIdx": 64,
+      "packCount": 3,
+      "weakestReviews": 114,
+      "packAvgReviews": 294,
+      "packMaxReviews": 421,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 0,
+      "money": {
+        "basis": "industry",
+        "matchedService": "roofing",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "roofing in tomball",
+          "volume": 110,
+          "cpc": 3.82
+        },
+        {
+          "keyword": "roofing tomball",
+          "volume": 110,
+          "cpc": 3.82
+        },
+        {
+          "keyword": "tomball roofing",
+          "volume": 20,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "JC&C Roofing Company",
+          "rating": 4.8,
+          "reviews": 421,
+          "hasWebsite": true
+        },
+        {
+          "title": "Roof Top Innovations Roofing Contractor",
+          "rating": 4.9,
+          "reviews": 347,
+          "hasWebsite": true
+        },
+        {
+          "title": "Vista Roofing and Restoration",
+          "rating": 4.9,
+          "reviews": 114,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}
