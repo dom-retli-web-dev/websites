@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="system-ui,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#16231f">
+<rect width="800" height="470" fill="#fff"/>
+<path d="M60 420L220 80h300L360 420z" fill="#d9b98a"/>
+<path d="M92 352h300M125 282h300M158 212h300M190 142h300" stroke="#b79461" stroke-width="3"/>
+<path d="M92 352L220 80h300L392 352z" fill="#8b9a9c"/>
+<path d="M60 420h300l8-16H68z" fill="#f28a3c"/>
+<path d="M137 256L220 80h300l-83 176z" fill="#6b7774"/>
+<path d="M142 245h300" stroke="#c9ced0" stroke-width="10"/>
+<path d="M153 222L220 80h300l-67 142z" fill="#3c4745"/>
+<path d="M175 175h300M197 128h300M262 175l-22 47M360 175l-22 47M300 128l-22 47M400 128l-22 47M262 80l-22 48M360 80l-22 48M460 80l-22 48" stroke="#262f2d" stroke-width="3" fill="none"/>
+<path d="M214 80h312" stroke="#12352c" stroke-width="18" stroke-linecap="round"/>
+<g stroke="#16231f" stroke-width="2"><path d="M505 80h60M475 150h90M430 243h135M395 310h170M362 386h203M330 412l60 28h175"/></g>
+<g><text x="575" y="87">Ridge cap</text><text x="575" y="157">Shingles</text><text x="575" y="250">Starter strip</text><text x="575" y="317">Underlayment</text><text x="575" y="393">Wood decking</text><text x="575" y="447">Drip edge</text></g>
+</svg>
