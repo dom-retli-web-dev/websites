@@ -77,8 +77,9 @@ p { margin-bottom: 1rem; color: var(--ink-soft); }
 .hero .btn--outline, .cta-band .btn--outline { color: var(--white); }
 .hero .btn--outline:hover, .cta-band .btn--outline:hover { background: var(--white); border-color: var(--white); color: var(--green); }
 .hero--home { position: relative; overflow: hidden; }
-.hero__art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 75% bottom; }
-.hero--home .wrap { position: relative; padding-top: 74px; padding-bottom: 90px; min-height: 540px; }
+.hero__art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.hero--home::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(18, 53, 44, .93) 0%, rgba(18, 53, 44, .8) 45%, rgba(18, 53, 44, .4) 100%); }
+.hero--home .wrap { position: relative; z-index: 2; padding-top: 74px; padding-bottom: 90px; min-height: 540px; }
 .hero__copy { max-width: 600px; }
 .hero__points { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 26px; font-size: .95rem; color: rgba(255, 255, 255, .9); }
 .hero__points li::before { content: "\2713\00a0"; color: var(--clay); font-weight: 800; }
@@ -185,7 +186,7 @@ td { color: var(--ink-soft); }
 @media (max-width: 900px) {
   .grid--3, .split, .layout, .footer-grid { grid-template-columns: minmax(0, 1fr); }
   .aside { position: static; }
-  .hero__art { opacity: .35; }
+  .hero--home::before { background: rgba(18, 53, 44, .84); }
 }
 @media (max-width: 700px) {
   .nav__call { display: none; }

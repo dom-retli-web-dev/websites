@@ -218,7 +218,7 @@ def hero(page, trail):
     lead = f'<p class="hero__lead">{page["lead"]}</p>' if "lead" in page else ""
     if kind == "home":
         return f"""<section class="hero hero--home">
-<img class="hero__art" src="{asset('assets/images/hero.svg')}" width="1600" height="900" alt="" fetchpriority="high">
+<img class="hero__art" src="{asset('assets/images/hero-shingle-roof-closeup.jpg')}" width="1600" height="912" alt="" fetchpriority="high">
 <div class="wrap"><div class="hero__copy"><h1>{esc(page['h1'])}</h1>{lead}{buttons}
 <ul class="hero__points"><li>Repair, replacement and storm damage</li><li>Free to request, no obligation</li><li>ZIPs 77429, 77433 and 77410</li></ul></div></div></section>"""
     cta = buttons if kind in ("service", "area", "guide") else ""
