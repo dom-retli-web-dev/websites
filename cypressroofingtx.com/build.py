@@ -44,13 +44,19 @@ SERVICES = [
     ("impact-resistant-shingles", "Impact-Resistant Shingles"),
     ("metal-roofing", "Metal Roofing"),
 ]
-SERVICE_AREAS = ["Cypress", "Tomball", "Jersey Village", "Hockley"]
+SERVICE_AREAS = ["Cypress", "Katy", "Spring", "Tomball", "Jersey Village", "Hockley", "Waller"]
+AREA_PAGES = [("roofing-katy-tx", "Katy"), ("roofing-spring-tx", "Spring"), ("roofing-tomball-tx", "Tomball"),
+              ("roofing-jersey-village-tx", "Jersey Village"), ("roofing-hockley-tx", "Hockley"), ("roofing-waller-tx", "Waller")]
 
 
 def asset(path):
     """Asset URL with a content hash, so long caching never serves a stale file."""
     digest = hashlib.sha1((PUBLIC / path).read_bytes()).hexdigest()[:8]
     return f"/{path}?v={digest}"
+
+
+def city(name):
+    return {"@type": "City", "name": name, "containedInPlace": {"@type": "State", "name": "Texas"}}
 
 
 def esc(text):
@@ -129,13 +135,14 @@ def header(slug):
 
 def footer():
     services = "".join(f'<li><a href="/{s}">{esc(n)}</a></li>' for s, n in SERVICES)
+    areas = "".join(f'<li><a href="/{s}">Roofing in {n}</a></li>' for s, n in AREA_PAGES)
     return f"""<footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div><p class="footer-brand">{BRAND}</p>
 <p>Roofing help for homes in Cypress and northwest Harris County. One request, then a local roofing contractor follows up.</p>
 <p>{call_link('footer-phone')}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>Services</h2><ul>{services}</ul></div>
-<div><h2>Areas</h2><ul><li><a href="/">Roofing in Cypress</a></li><li><a href="/roofing-tomball-tx">Roofing in Tomball</a></li><li><a href="/roofing-jersey-village-tx">Roofing in Jersey Village</a></li><li><a href="/roofing-hockley-tx">Roofing in Hockley</a></li><li><a href="/service-areas">All service areas</a></li></ul></div>
+<div><h2>Areas</h2><ul><li><a href="/">Roofing in Cypress</a></li>{areas}<li><a href="/service-areas">All service areas</a></li></ul></div>
 <div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/how-your-request-works">How your request works</a></li><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/accessibility">Accessibility</a></li></ul></div>
 </div>
 <p class="footer-note">{BRAND} is a referral service, not a roofing contractor. We do not inspect, repair or replace roofs, and we do not adjust insurance claims. Your request goes to an independent local contractor who gives you the estimate and does the work. We may be paid for that referral. We do not operate a staffed office in Cypress.</p>
@@ -172,7 +179,7 @@ def schema(page, trail):
         "logo": f"{SITE}/assets/images/logo.png",
         "email": EMAIL,
         "description": "Referral service that connects homeowners in Cypress, Texas with independent local roofing contractors.",
-        "areaServed": [{"@type": "Place", "name": f"{town}, TX"} for town in SERVICE_AREAS],
+        "areaServed": [city(town) for town in SERVICE_AREAS],
     }
     org["telephone"] = TEL
     website = {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": BRAND,
@@ -192,7 +199,7 @@ def schema(page, trail):
         graph.append({"@type": "Service", "@id": f"{url}#service", "name": page["h1"],
                       "serviceType": page.get("service_type", "Roofing"), "url": url,
                       "provider": {"@id": org["@id"]},
-                      "areaServed": {"@type": "Place", "name": f"{town}, TX"}})
+                      "areaServed": city(town)})
         webpage["about"] = {"@id": f"{url}#service"}
     if kind == "guide":
         graph.append({"@type": "Article", "@id": f"{url}#article", "headline": page["h1"],
@@ -247,6 +254,9 @@ def render(page, pages):
         if kind == "guide":
             when = datetime.date.fromisoformat(UPDATED)
             stamp = f'<p class="stamp">Updated {when:%B} {when.day}, {when.year}</p>'
+        if kind == "area":
+            nearby = "".join(f'<li><a href="/{s}">{n}, TX</a></li>' for s, n in AREA_PAGES if s != slug)
+            body += f'<h2>Nearby areas we take requests from</h2><ul class="checks">{nearby}<li><a href="/">Cypress, TX</a></li></ul>'
         body = f'<div class="wrap layout"><article class="prose">{stamp}{body}</article>{aside(page, pages)}</div>'
     elif kind == "page":
         body = f'<div class="wrap"><article class="prose prose--narrow">{body}</article></div>'
