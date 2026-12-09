@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="system-ui,Helvetica,Arial,sans-serif" text-anchor="middle" fill="#16231f">
+<rect width="800" height="260" fill="#fff"/>
+<g fill="#8b9a9c"><circle cx="100" cy="120" r="37.5"/><circle cx="300" cy="112.5" r="45"/><circle cx="500" cy="105" r="52.5"/></g>
+<circle cx="700" cy="97.5" r="60" fill="#f28a3c"/>
+<path d="M30 158h740" stroke="#3c4745" stroke-width="6"/>
+<g font-size="24" font-weight="800"><text x="100" y="200">Class 1</text><text x="300" y="200">Class 2</text><text x="500" y="200">Class 3</text><text x="700" y="200">Class 4</text></g>
+<g font-size="19" fill="#46554f"><text x="100" y="230">1.25 in. ball</text><text x="300" y="230">1.5 in. ball</text><text x="500" y="230">1.75 in. ball</text><text x="700" y="230">2 in. ball</text></g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="system-ui,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#16231f">
+<rect width="800" height="560" fill="#fff"/>
+<rect x="150" y="335" width="480" height="150" fill="#eee8da"/>
+<path d="M110 340l90-180h330l140 180z" fill="#4a5653"/>
+<path d="M200 340l105-125 105 125z" fill="#eee8da"/>
+<path d="M182 340l123-146 123 146h-26l-97-115-97 115z" fill="#5d6a66"/>
+<path d="M305 194l-5-34M305 194l123 146M305 194L182 340" stroke="#f28a3c" stroke-width="5" fill="none"/>
+<rect x="505" y="110" width="52" height="115" fill="#a4593e"/><rect x="498" y="100" width="66" height="14" fill="#6d3a28"/>
+<path d="M503 225h56" stroke="#c9ced0" stroke-width="10"/>
+<path d="M200 160h330" stroke="#222b29" stroke-width="12"/>
+<path d="M110 340h560" stroke="#f28a3c" stroke-width="8"/>
+<rect x="578" y="262" width="14" height="40" fill="#c9ced0"/><ellipse cx="585" cy="303" rx="24" ry="8" fill="#222b29"/>
+<g fill="#222b29"><rect x="440" y="352" width="22" height="9"/><rect x="480" y="352" width="22" height="9"/><rect x="520" y="352" width="22" height="9"/></g>
+<g fill="#eee8da" stroke="#16231f" stroke-width="3"><rect x="460" y="395" width="70" height="60"/><rect x="250" y="395" width="55" height="90" fill="#12352c"/></g>
+<g stroke="#16231f" stroke-width="2" fill="none">
+<path d="M250 160L180 85"/><path d="M352 250L330 75"/><path d="M532 220L650 75"/><path d="M585 270L700 215"/><path d="M630 340L690 400"/><path d="M491 360L600 515"/><path d="M190 331L90 420"/>
+</g>
+<g><text x="90" y="72">Ridge cap</text><text x="300" y="62">Valley</text><text x="600" y="62">Chimney flashing</text><text x="660" y="204">Pipe boot</text><text x="662" y="425">Drip edge</text><text x="555" y="540">Soffit vent</text><text x="30" y="448">Step flashing</text></g>
+</svg>
