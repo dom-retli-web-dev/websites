@@ -55,6 +55,10 @@ def asset(path):
     return f"/{path}?v={digest}"
 
 
+def city(name):
+    return {"@type": "City", "name": name, "containedInPlace": {"@type": "State", "name": "Texas"}}
+
+
 def esc(text):
     return html.escape(text, quote=True)
 
@@ -175,7 +179,7 @@ def schema(page, trail):
         "logo": f"{SITE}/assets/images/logo.png",
         "email": EMAIL,
         "description": "Referral service that connects homeowners in Cypress, Texas with independent local roofing contractors.",
-        "areaServed": [{"@type": "Place", "name": f"{town}, TX"} for town in SERVICE_AREAS],
+        "areaServed": [city(town) for town in SERVICE_AREAS],
     }
     org["telephone"] = TEL
     website = {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": BRAND,
@@ -195,7 +199,7 @@ def schema(page, trail):
         graph.append({"@type": "Service", "@id": f"{url}#service", "name": page["h1"],
                       "serviceType": page.get("service_type", "Roofing"), "url": url,
                       "provider": {"@id": org["@id"]},
-                      "areaServed": {"@type": "Place", "name": f"{town}, TX"}})
+                      "areaServed": city(town)})
         webpage["about"] = {"@id": f"{url}#service"}
     if kind == "guide":
         graph.append({"@type": "Article", "@id": f"{url}#article", "headline": page["h1"],
