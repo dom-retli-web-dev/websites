@@ -32,7 +32,7 @@ LeadSmart gives you the real one:
 | `/roof-inspection` | roof inspection Cypress |
 | `/impact-resistant-shingles` | class 4 / impact resistant shingles Cypress |
 | `/metal-roofing` | metal roofing Cypress |
-| `/roofing-{town}-tx` | roofing in Tomball, Jersey Village, Hockley |
+| `/roofing-{town}-tx` | roofing in Katy, Spring, Tomball, Jersey Village, Hockley, Waller |
 | guides | Texas roof claims, HOA roof approval, choosing a roofer |
 
 No town page for Cypress: the homepage is that page.
