@@ -200,3 +200,5 @@ td { color: var(--ink-soft); }
   .callbar .btn { padding: 11px 8px; font-size: .95rem; }
   body { padding-bottom: 74px; }
 }
+
+figure.photo img { aspect-ratio: 3 / 2; max-height: 460px; object-fit: cover; }
