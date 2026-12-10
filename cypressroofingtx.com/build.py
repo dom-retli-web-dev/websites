@@ -12,13 +12,13 @@ import hashlib
 import html
 import json
 import re
+import subprocess
 from pathlib import Path
 
 # ---------------------------------------------------------------- settings
 PHONE = "346-567-0106"  # call tracking number
 FORM_ENDPOINT = "https://formspree.io/f/moewjdvk"  # this site's own Formspree form
 TRACKING_SCRIPT = "" # WhatConverts script src, e.g. "//s.example.com/000000.js"
-UPDATED = "2026-12-08"  # date of the last content change (sitemap and article dates)
 
 # ---------------------------------------------------------------- fixed facts
 DOMAIN = "cypressroofingtx.com"
@@ -63,6 +63,22 @@ def esc(text):
     return html.escape(text, quote=True)
 
 
+def git(*args):
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+
+
+def last_changed(file):
+    """When this content file last changed: today if it has uncommitted edits, else its last commit date.
+    Feeds the sitemap lastmod, schema dateModified and the guides' "Updated" line."""
+    today = datetime.date.today().isoformat()
+    try:
+        if git("status", "--porcelain", "--", str(file)):
+            return today
+        return git("log", "-1", "--format=%cs", "--", str(file)) or today
+    except (OSError, subprocess.CalledProcessError):
+        return today
+
+
 def load_pages():
     pages = {}
     for file in sorted(CONTENT.glob("*.html")):
@@ -70,6 +86,7 @@ def load_pages():
         meta = dict(line.split(": ", 1) for line in head.strip().splitlines())
         meta["slug"] = file.stem
         meta["body"] = body.strip()
+        meta.setdefault("updated", last_changed(file))  # an "updated:" line in the file overrides git
         pages[file.stem] = meta
     return pages
 
@@ -146,7 +163,7 @@ def footer():
 <div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/how-your-request-works">How your request works</a></li><li><a href="/faq">Roofing FAQ</a></li><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/accessibility">Accessibility</a></li></ul></div>
 </div>
 <p class="footer-note">{BRAND} is a referral service, not a roofing contractor. We do not inspect, repair or replace roofs, and we do not adjust insurance claims. Your request goes to an independent local contractor who gives you the estimate and does the work. We may be paid for that referral. We do not operate a staffed office in Cypress.</p>
-<p class="footer-note">&copy; {UPDATED[:4]} {BRAND}</p>
+<p class="footer-note">&copy; {datetime.date.today().year} {BRAND}</p>
 </div></footer>
 <div class="callbar">{call_link('btn', 'Call ' + PHONE_SHOWN)}<a class="btn btn--light" href="/estimate">Free Estimate</a></div>"""
 
@@ -187,7 +204,7 @@ def schema(page, trail):
     webpage = {"@type": {"about": "AboutPage", "contact": "ContactPage"}.get(slug, "WebPage"),
                "@id": f"{url}#webpage", "url": url, "name": page["title"],
                "description": page["desc"], "isPartOf": {"@id": website["@id"]},
-               "dateModified": UPDATED, "inLanguage": "en-US"}
+               "dateModified": page["updated"], "inLanguage": "en-US"}
     graph = [org, website, webpage]
     if len(trail) > 1:
         webpage["breadcrumb"] = {"@id": f"{url}#breadcrumb"}
@@ -203,8 +220,8 @@ def schema(page, trail):
         webpage["about"] = {"@id": f"{url}#service"}
     if kind == "guide":
         graph.append({"@type": "Article", "@id": f"{url}#article", "headline": page["h1"],
-                      "description": page["desc"], "datePublished": page.get("published", UPDATED),
-                      "dateModified": UPDATED, "mainEntityOfPage": {"@id": webpage["@id"]},
+                      "description": page["desc"], "datePublished": page.get("published", page["updated"]),
+                      "dateModified": max(page.get("published", ""), page["updated"]), "mainEntityOfPage": {"@id": webpage["@id"]},
                       "author": {"@id": org["@id"]}, "publisher": {"@id": org["@id"]},
                       "image": f"{SITE}/assets/images/og.png"})
     data = json.dumps({"@context": "https://schema.org", "@graph": graph}, separators=(",", ":"))
@@ -252,7 +269,7 @@ def render(page, pages):
     if kind in ("service", "guide", "area"):
         stamp = ""
         if kind == "guide":
-            when = datetime.date.fromisoformat(UPDATED)
+            when = datetime.date.fromisoformat(page["updated"])
             stamp = f'<p class="stamp">Updated {when:%B} {when.day}, {when.year}</p>'
         if kind == "area":
             nearby = "".join(f'<li><a href="/{s}">{n}, TX</a></li>' for s, n in AREA_PAGES if s != slug)
@@ -307,7 +324,7 @@ def render(page, pages):
 
 def write_support_files(pages):
     urls = "".join(
-        f"  <url><loc>{SITE}{url_path(s)}</loc><lastmod>{UPDATED}</lastmod></url>\n"
+        f"  <url><loc>{SITE}{url_path(s)}</loc><lastmod>{p['updated']}</lastmod></url>\n"
         for s, p in pages.items() if "noindex" not in p)
     (PUBLIC / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'

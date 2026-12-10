@@ -7,7 +7,9 @@ python3 cypressroofingtx.com/build.py
 ```
 
 The CSS, script and images in `public/assets/` are edited directly (then rebuild, which refreshes
-their cache-busting hashes). Set `UPDATED` in `build.py` when content really changes.
+their cache-busting hashes). Each page's date (sitemap `lastmod`, schema `dateModified`, the "Updated" line on guides) comes
+from git: the last commit that changed its file in `content/`, or today if it has uncommitted edits.
+To force a date, add an `updated: YYYY-MM-DD` line to that file's front matter.
 
 ## Going live
 
