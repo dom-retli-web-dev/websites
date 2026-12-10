@@ -11,10 +11,9 @@ their cache-busting hashes). Set `UPDATED` in `build.py` when content really cha
 
 ## Going live
 
-The site is live with a **placeholder phone number** (281-555-0100, a fictional number). When
-LeadSmart gives you the real one:
+The site uses the call tracking number 346-567-0106 (set as `PHONE` in `build.py`).
 
-1. In `build.py` set `PHONE` and optionally `TRACKING_SCRIPT` (WhatConverts).
+1. To change it, edit `PHONE` in `build.py`, and optionally set `TRACKING_SCRIPT` (WhatConverts).
 2. Build, commit, push to `main`.
 3. Cloudflare → Email Routing: forward `contact@cypressroofingtx.com` to your inbox. The site
    publishes that address.

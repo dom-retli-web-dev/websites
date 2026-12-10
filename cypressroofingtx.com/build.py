@@ -4,8 +4,8 @@
     python3 cypressroofingtx.com/build.py
 
 Edit the settings below or a file in content/, run this, then commit the result.
-PHONE is a fictional placeholder until the call tracking number exists. Replace it (and set
-TRACKING_SCRIPT), run this script, commit.
+PHONE is the call tracking number. To change it (or set TRACKING_SCRIPT), edit it below,
+run this script, commit.
 """
 import datetime
 import hashlib
@@ -15,7 +15,7 @@ import re
 from pathlib import Path
 
 # ---------------------------------------------------------------- settings
-PHONE = "281-555-0100"  # PLACEHOLDER (555-01xx is a reserved fictional range). Replace with the call tracking number
+PHONE = "346-567-0106"  # call tracking number
 FORM_ENDPOINT = "https://formspree.io/f/moewjdvk"  # this site's own Formspree form
 TRACKING_SCRIPT = "" # WhatConverts script src, e.g. "//s.example.com/000000.js"
 UPDATED = "2026-12-08"  # date of the last content change (sitemap and article dates)
