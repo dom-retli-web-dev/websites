@@ -156,14 +156,15 @@ def footer():
     return f"""<footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div><p class="footer-brand">{BRAND}</p>
-<p>Roofing help for homes in Cypress and northwest Harris County. One request, then a local roofing contractor follows up.</p>
+<p>Help with roof repair, replacement and storm damage for homes in Cypress and nearby towns. One request, a free estimate, no obligation.</p>
+<p>This is a service-area business. We do not operate a staffed office in Cypress, TX.</p>
 <p>{call_link('footer-phone')}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>Services</h2><ul>{services}</ul></div>
 <div><h2>Areas</h2><ul><li><a href="/">Roofing in Cypress</a></li>{areas}<li><a href="/service-areas">All service areas</a></li></ul></div>
 <div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/how-your-request-works">How your request works</a></li><li><a href="/faq">Roofing FAQ</a></li><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/accessibility">Accessibility</a></li></ul></div>
 </div>
-<p class="footer-note">{BRAND} is a referral service, not a roofing contractor. We do not inspect, repair or replace roofs, and we do not adjust insurance claims. Your request goes to an independent local contractor who gives you the estimate and does the work. We may be paid for that referral. We do not operate a staffed office in Cypress.</p>
-<p class="footer-note">&copy; {datetime.date.today().year} {BRAND}</p>
+<p class="footer-note">{BRAND} is a referral service. Your request goes to an independent local contractor, who inspects the roof, gives you the estimate and does the work.</p>
+<p class="footer-note">&copy; {datetime.date.today().year} {BRAND}. All rights reserved.</p>
 </div></footer>
 <div class="callbar">{call_link('btn', 'Call ' + PHONE_SHOWN)}<a class="btn btn--light" href="/estimate">Free Estimate</a></div>"""
 
@@ -237,7 +238,7 @@ def hero(page, trail):
         return f"""<section class="hero hero--home">
 <img class="hero__art" src="{asset('assets/images/hero-shingle-roof-closeup.jpg')}" width="1600" height="900" alt="" fetchpriority="high">
 <div class="wrap"><div class="hero__copy"><p class="hero__eyebrow">Roofing help for Cypress homes</p><h1>{esc(page['h1'])}</h1>{lead}{buttons}
-<ul class="hero__points"><li>Repair, replacement and storm damage</li><li>Free to request, no obligation</li><li>ZIPs 77429, 77433 and 77410</li></ul></div></div></section>"""
+<ul class="hero__points"><li>Free estimates</li><li>No obligation</li><li>Serving Cypress and nearby towns</li></ul></div></div></section>"""
     cta = buttons if kind in ("service", "area", "guide") else ""
     return f"""<section class="hero hero--page"><div class="wrap">{crumbs_html(trail)}
 <h1>{esc(page['h1'])}</h1>{lead}{cta}</div></section>"""
@@ -257,7 +258,7 @@ def aside(page, pages):
 def cta_band(page):
     town = page.get("town", "Cypress")
     return f"""<section class="cta-band"><div class="wrap"><h2>Need a roofer in {esc(town)}?</h2>
-<p>Tell us what you are seeing. A local roofing contractor will follow up. Free to request, no obligation.</p>
+<p>Tell us what you are seeing, and a local roofing contractor will follow up. Free estimate, no obligation.</p>
 <div class="hero__cta">{call_link('btn btn--lg', 'Call ' + PHONE_SHOWN)}<a class="btn btn--lg btn--outline" href="/estimate">Get a Free Estimate</a></div></div></section>"""
 
 
