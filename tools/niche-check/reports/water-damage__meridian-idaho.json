@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Meridian, Idaho, USA",
+    "locationLabel": "Meridian, Idaho, USA",
+    "locationCode": 1016191
+  },
+  "fetchedAt": "2026-12-08T20:45:17",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-meridian-idaho",
+  "report": {
+    "slug": "water-damage-meridian-idaho",
+    "niche": "water damage",
+    "locationName": "Meridian,Idaho,United States",
+    "locationCode": 1016191,
+    "overall": 59,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-09T01:45:17.703Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 10 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Meridian and the incumbents are beatable. The weakest one sits at 49 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 10,
+      "avgCompIdx": 0,
+      "packCount": 3,
+      "weakestReviews": 49,
+      "packAvgReviews": 88,
+      "packMaxReviews": 119,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage meridian",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Elite Restoration Inc. - Meridian",
+          "rating": 4.9,
+          "reviews": 119,
+          "hasWebsite": true
+        },
+        {
+          "title": "Peak Performance Restoration",
+          "rating": 5,
+          "reviews": 97,
+          "hasWebsite": true
+        },
+        {
+          "title": "RestoPros of Boise & Treasure Valley",
+          "rating": 5,
+          "reviews": 49,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

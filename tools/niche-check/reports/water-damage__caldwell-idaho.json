@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Caldwell, Idaho, USA",
+    "locationLabel": "Caldwell, Idaho, USA",
+    "locationCode": 1016136
+  },
+  "fetchedAt": "2026-12-08T20:45:01",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-caldwell-idaho",
+  "report": {
+    "slug": "water-damage-caldwell-idaho",
+    "niche": "water damage",
+    "locationName": "Caldwell,Idaho,United States",
+    "locationCode": 1016136,
+    "overall": 53,
+    "grade": "D",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 62,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 55,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-09T01:45:01.160Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 10 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack here is dug in. The weakest business already has 142 reviews, so cracking it takes patience. Competition is middling. Some beatable results up top, a few that will take real work to pass. Honestly, the numbers say look elsewhere. There are thousands of niche and city combos out there, and plenty score way better than this one.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 10,
+      "avgCompIdx": 18,
+      "packCount": 3,
+      "weakestReviews": 142,
+      "packAvgReviews": 159,
+      "packMaxReviews": 188,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage caldwell",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "RESTOREX",
+          "rating": 5,
+          "reviews": 188,
+          "hasWebsite": true
+        },
+        {
+          "title": "CTR - Cleanup & Total Restoration",
+          "rating": 4.9,
+          "reviews": 142,
+          "hasWebsite": true
+        },
+        {
+          "title": "Idaho Fire & Flood Restoration",
+          "rating": 4.9,
+          "reviews": 147,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

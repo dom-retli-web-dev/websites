@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "College Station, Texas, USA",
+    "locationLabel": "College Station, Texas, USA",
+    "locationCode": 1026305
+  },
+  "fetchedAt": "2026-12-08T20:49:29",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-college-station-texas",
+  "report": {
+    "slug": "roofing-college-station-texas",
+    "niche": "roofing",
+    "locationName": "College Station,Texas,United States",
+    "locationCode": 1026305,
+    "overall": 69,
+    "grade": "C",
+    "factors": {
+      "demand": {
+        "grade": "D",
+        "label": "Local demand",
+        "score": 40
+      },
+      "ticket": {
+        "grade": "A",
+        "label": "Ticket price",
+        "score": 90
+      },
+      "mapPack": {
+        "grade": "B",
+        "label": "Map pack opportunity",
+        "score": 72
+      },
+      "competition": {
+        "grade": "B",
+        "label": "Competition",
+        "score": 72
+      }
+    },
+    "createdAt": "2026-11-30T23:16:53.361Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in College Station and the incumbents are beatable. The weakest one sits at 55 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "money": {
+        "basis": "industry",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265,
+        "matchedService": "roofing"
+      },
+      "adHeat": null,
+      "avgCpc": 0,
+      "topBid": 0,
+      "keywords": [
+        {
+          "cpc": null,
+          "volume": 0,
+          "keyword": "college station roofing"
+        },
+        {
+          "cpc": null,
+          "volume": 0,
+          "keyword": "roofing college station"
+        }
+      ],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 50,
+      "totalVolume": 0,
+      "directoryCount": 0,
+      "noWebsiteCount": 0,
+      "packAvgReviews": 117,
+      "packBusinesses": [
+        {
+          "title": "Schulte Roofing",
+          "rating": 4.6,
+          "reviews": 69,
+          "hasWebsite": true
+        },
+        {
+          "title": "Spire Roofing Solutions",
+          "rating": 5,
+          "reviews": 227,
+          "hasWebsite": true
+        },
+        {
+          "title": "State Roofing Company",
+          "rating": 4.8,
+          "reviews": 55,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 227,
+      "weakestReviews": 55,
+      "packFromDesktop": false,
+      "usedCityFallback": false
+    }
+  }
+}

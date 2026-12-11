@@ -1,0 +1,89 @@
+{
+  "query": {
+    "niche": "bathroom remodel",
+    "location": "Brandon, Florida, USA",
+    "locationLabel": "Brandon, Florida, USA",
+    "locationCode": 1014964
+  },
+  "fetchedAt": "2026-12-09T19:44:21",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/bathroom-remodel-brandon-florida",
+  "report": {
+    "slug": "bathroom-remodel-brandon-florida",
+    "niche": "bathroom remodel",
+    "locationName": "Brandon,Florida,United States",
+    "locationCode": 1014964,
+    "overall": 69,
+    "grade": "C",
+    "factors": {
+      "demand": {
+        "grade": "D",
+        "label": "Local demand",
+        "score": 40
+      },
+      "ticket": {
+        "grade": "A",
+        "label": "Ticket price",
+        "score": 90
+      },
+      "mapPack": {
+        "grade": "B",
+        "label": "Map pack opportunity",
+        "score": 72
+      },
+      "competition": {
+        "grade": "B",
+        "label": "Competition",
+        "score": 72
+      }
+    },
+    "createdAt": "2026-11-23T06:50:40.659Z",
+    "locked": false,
+    "verdict": "A typical bathroom remodel job runs about $8,000 to $25,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $165 to $415 each. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Brandon and the incumbents are beatable. The weakest one sits at 37 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "money": {
+        "basis": "industry",
+        "jobValueLow": 8000,
+        "jobValueHigh": 25000,
+        "leadValueLow": 165,
+        "leadValueHigh": 415,
+        "matchedService": "bathroom remodel"
+      },
+      "adHeat": null,
+      "avgCpc": 0,
+      "topBid": 0,
+      "keywords": [],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 50,
+      "totalVolume": 0,
+      "directoryCount": 0,
+      "noWebsiteCount": 0,
+      "packAvgReviews": 50,
+      "packBusinesses": [
+        {
+          "title": "Bay City Remodeling & Bathrooms LLC",
+          "rating": 5,
+          "reviews": 66,
+          "hasWebsite": true
+        },
+        {
+          "title": "Emerald Small Bathroom Remodel Works",
+          "rating": 4.8,
+          "reviews": 47,
+          "hasWebsite": true
+        },
+        {
+          "title": "MG Elite Remodeling LLC",
+          "rating": 4.9,
+          "reviews": 37,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 66,
+      "weakestReviews": 37,
+      "packFromDesktop": false,
+      "usedCityFallback": false
+    }
+  }
+}

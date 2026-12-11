@@ -1,0 +1,94 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Gilbert, Arizona, USA",
+    "locationLabel": "Gilbert, Arizona, USA",
+    "locationCode": 1013416
+  },
+  "fetchedAt": "2026-12-09T19:39:10",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-gilbert-arizona",
+  "report": {
+    "slug": "water-damage-gilbert-arizona",
+    "niche": "water damage",
+    "locationName": "Gilbert,Arizona,United States",
+    "locationCode": 1013416,
+    "overall": 68,
+    "grade": "C",
+    "factors": {
+      "demand": {
+        "grade": "D",
+        "label": "Local demand",
+        "score": 50
+      },
+      "ticket": {
+        "grade": "B",
+        "label": "Ticket price",
+        "score": 78
+      },
+      "mapPack": {
+        "grade": "B",
+        "label": "Map pack opportunity",
+        "score": 72
+      },
+      "competition": {
+        "grade": "B",
+        "label": "Competition",
+        "score": 72
+      }
+    },
+    "createdAt": "2026-11-17T19:23:21.262Z",
+    "locked": false,
+    "verdict": "Advertisers are paying around $17.72 per click here, with top bids near $58.14. When businesses pay that much for a single click, one customer is worth serious money. In a pay per lead setup, leads like these typically sell for $35 to $70 each. Search demand is on the lighter side at around 40 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Gilbert and the incumbents are beatable. The weakest one sits at 74 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "money": {
+        "basis": "cpc",
+        "jobValueLow": 1800,
+        "jobValueHigh": 4400,
+        "leadValueLow": 35,
+        "leadValueHigh": 70,
+        "matchedService": null
+      },
+      "adHeat": null,
+      "avgCpc": 17.72,
+      "topBid": 58.14,
+      "keywords": [
+        {
+          "cpc": 17.72,
+          "volume": 40,
+          "keyword": "water damage gilbert"
+        }
+      ],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 100,
+      "totalVolume": 40,
+      "directoryCount": 0,
+      "noWebsiteCount": 0,
+      "packAvgReviews": 171,
+      "packBusinesses": [
+        {
+          "title": "Restoration By Emergency Flood Team",
+          "rating": 5,
+          "reviews": 148,
+          "hasWebsite": true
+        },
+        {
+          "title": "Slate Restoration",
+          "rating": 4.9,
+          "reviews": 292,
+          "hasWebsite": true
+        },
+        {
+          "title": "Flow State Restoration Inc.",
+          "rating": 5,
+          "reviews": 74,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 292,
+      "weakestReviews": 74,
+      "usedCityFallback": false
+    }
+  }
+}

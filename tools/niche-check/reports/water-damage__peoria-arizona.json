@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Peoria, Arizona, USA",
+    "locationLabel": "Peoria, Arizona, USA",
+    "locationCode": 1013461
+  },
+  "fetchedAt": "2026-12-08T20:42:52",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-peoria-arizona",
+  "report": {
+    "slug": "water-damage-peoria-arizona",
+    "niche": "water damage",
+    "locationName": "Peoria,Arizona,United States",
+    "locationCode": 1013461,
+    "overall": 61,
+    "grade": "C",
+    "factors": {
+      "demand": {
+        "grade": "D",
+        "label": "Local demand",
+        "score": 40
+      },
+      "ticket": {
+        "grade": "C",
+        "label": "Ticket price",
+        "score": 55
+      },
+      "mapPack": {
+        "grade": "B",
+        "label": "Map pack opportunity",
+        "score": 80
+      },
+      "competition": {
+        "grade": "B",
+        "label": "Competition",
+        "score": 72
+      }
+    },
+    "createdAt": "2026-11-27T14:52:11.815Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Peoria is showing, and the weakest business in it only has 31 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "money": null,
+      "adHeat": null,
+      "avgCpc": 0,
+      "topBid": 0,
+      "keywords": [],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 50,
+      "totalVolume": 0,
+      "directoryCount": 0,
+      "noWebsiteCount": 1,
+      "packAvgReviews": 314,
+      "packBusinesses": [
+        {
+          "title": "Five Star Restoration",
+          "rating": 5,
+          "reviews": 774,
+          "hasWebsite": false
+        },
+        {
+          "title": "Water Fighters Restoration",
+          "rating": 4.9,
+          "reviews": 136,
+          "hasWebsite": true
+        },
+        {
+          "title": "SERVPRO of Peoria/W. Glendale",
+          "rating": 4.9,
+          "reviews": 31,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 774,
+      "weakestReviews": 31,
+      "packFromDesktop": false,
+      "usedCityFallback": false
+    }
+  }
+}

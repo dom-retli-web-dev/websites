@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Federal Way, Washington, USA",
+    "locationLabel": "Federal Way, Washington, USA",
+    "locationCode": 1027588
+  },
+  "fetchedAt": "2026-12-09T19:40:55",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-federal-way-washington",
+  "report": {
+    "slug": "water-damage-federal-way-washington",
+    "niche": "water damage",
+    "locationName": "Federal Way,Washington,United States",
+    "locationCode": 1027588,
+    "overall": 64,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 82,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 85,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-10T00:40:55.770Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 10 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Federal Way is showing, and the weakest business in it only has 22 reviews. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 10,
+      "avgCompIdx": 0,
+      "packCount": 3,
+      "weakestReviews": 22,
+      "packAvgReviews": 84,
+      "packMaxReviews": 195,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage federal way",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Bastion Water Damage",
+          "rating": 5,
+          "reviews": 36,
+          "hasWebsite": true
+        },
+        {
+          "title": "SERVPRO of Federal Way",
+          "rating": 4.5,
+          "reviews": 22,
+          "hasWebsite": true
+        },
+        {
+          "title": "The Flood Guys - Water, Fire, Mold & Storm",
+          "rating": 4.9,
+          "reviews": 195,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

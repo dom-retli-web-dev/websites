@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Auburn, Washington, USA",
+    "locationLabel": "Auburn, Washington, USA",
+    "locationCode": 1027505
+  },
+  "fetchedAt": "2026-12-09T19:40:22",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-auburn-washington",
+  "report": {
+    "slug": "water-damage-auburn-washington",
+    "niche": "water damage",
+    "locationName": "Auburn,Washington,United States",
+    "locationCode": 1027505,
+    "overall": 59,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-10T00:40:22.105Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 10 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Auburn and the incumbents are beatable. The weakest one sits at 85 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 10,
+      "avgCompIdx": 35,
+      "packCount": 3,
+      "weakestReviews": 85,
+      "packAvgReviews": 160,
+      "packMaxReviews": 221,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage auburn",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "SERVPRO of Auburn/Enumclaw",
+          "rating": 4.8,
+          "reviews": 85,
+          "hasWebsite": true
+        },
+        {
+          "title": "24/7 Flood & Fire",
+          "rating": 4.8,
+          "reviews": 221,
+          "hasWebsite": true
+        },
+        {
+          "title": "Restorx of Washington",
+          "rating": 4.7,
+          "reviews": 175,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

@@ -85,6 +85,10 @@ That runs four steps. The last three also run on their own (`shortlist`, `run`, 
    per-call and per-appointment offers), city size, states. They go into `queue.csv`, highest value
    per call first. Already-checked pairs keep their results, unless their offer's search phrase
    changed in `offers.csv`: then they go back in the queue to be checked with the new phrase.
+   A checked pair that drops out of the shortlist (say its payout fell below the minimum)
+   stays in, always at today's payout, with a note in `queue.csv` saying why.
+   It also prints an alert when LeadSmart changed the payout, or the number of zips it pays in,
+   for a town in `verify/verified.csv` since the last run.
 2. **run**: checks the next `checks_per_run` pending pairs with the niche checker. Reports go in
    `reports/` like any other search. A pair checked earlier this month reuses its report instead of
    using a check. At the tool's daily limit it stops, and the next run carries on.
@@ -95,6 +99,9 @@ That runs four steps. The last three also run on their own (`shortlist`, `run`, 
      review count of the weakest business in Google's map pack (fewer = easier to overtake).
    - `best_of_both` = yes when no other town is both easier and earns more. These are the towns
      to look at first; the terminal lists them after the top 10.
+   - `payout_change` flags towns whose LeadSmart payout or zip count changed since they were
+     checked, like "payout down: $166.25 -> $49.00 since 2026-12-07". Smaller payout moves than
+     `min_payout_change` in `settings.ini` (10%) aren't flagged.
    - `good_niche` (niche checker score 70+) is kept for reference only. That score is partly built
      from the niche checker's inflated search count and a fixed value per job, so it isn't used.
 
@@ -186,8 +193,9 @@ names. All of these are in `[verify]` in `settings.ini`. For each town:
    - Verdict: **looks good** = map pack open and 3+ soft spots. **tough** = neither. **mixed** =
      one of the two.
 2. **LeadSmart:** whether it still lists the offer in the town's zips, at what payout, from the
-   newest export. LeadSmart's data has no call rules, so ask them once per offer about minimum
-   call length, hours, and repair vs replacement. Note the answers in the `terms` column of
+   newest export. Every estimate in the report uses this payout, not the one when the town was
+   ranked. LeadSmart's data has no call rules, so ask them once per offer about minimum call
+   length, hours, and repair vs replacement. Note the answers in the `terms` column of
    `offers.csv`. Each report then shows them, and the script reminds you while they're blank.
 3. **Domain names:** which of the `domains` patterns in settings.ini aren't registered yet
    (katyroofingpros.com, ...). A registrar may still charge a premium price for some.

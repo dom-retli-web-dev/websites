@@ -41,14 +41,18 @@ QUEUE_FILE = HERE / "queue.csv"
 OPPORTUNITIES_FILE = HERE / "opportunities.csv"
 REPORTS_DIR = HERE / "reports"
 LOCATION_CACHE = HERE / ".cache" / "locations.json"
+VERIFIED_FILE = HERE / "verify" / "verified.csv"  # towns the nightly payout alert names
 
 STATE_NAMES = town_checks.STATE_NAMES
 
 PENDING, DONE, NO_LOCATION, FAILED = "pending", "done", "no location", "failed"
+# Notes on checked pairs that dropped out of the shortlist; cleared when they come back.
+SHORTLIST_NOTES = ("not in the latest shortlist",)
 
 QUEUE_FIELDS = [
     "status", "city", "state", "offer", "search_phrase", "pays_on",
     "payout_typical", "payout_max", "value_per_call", "zip_count", "zips",
+    "checked_payout", "checked_zips",  # LeadSmart's payout and zip count when it was checked
     "location", "report_file", "checked_at", "note", "key",
 ]
 
@@ -70,6 +74,7 @@ def load_settings(path: Path = SETTINGS_FILE) -> dict:
         "call_rate": cp["estimate"].getfloat("call_rate", 0.03),
         "booking_rate": cp["estimate"].getfloat("booking_rate", 0.33),
         "min_score": cp["rank"].getint("min_score", 70),
+        "min_payout_change": cp.getfloat("alerts", "min_payout_change", fallback=10) / 100,
         "checks_per_run": cp["run"].getint("checks_per_run", 25),
         "delay_seconds": cp["run"].getfloat("delay_seconds", 3),
     }
@@ -110,6 +115,61 @@ def write_queue(items: list[dict], path: Path = QUEUE_FILE) -> None:
     tmp.replace(path)  # never leave a half-written queue behind
 
 
+# ----------------------------------------------------------- payout changes
+def describe_change(was: tuple[float, int], now: tuple[float, int], min_change: float) -> str:
+    """What changed between two (payout, zip count) pairs in plain words, or "" if nothing much."""
+    (pay_was, zips_was), (pay_now, zips_now) = was, now
+    if pay_was == pay_now == 0:
+        return ""
+    if pay_now == 0:
+        return f"LeadSmart no longer lists this job here (paid ${pay_was:,.2f})"
+    if pay_was == 0:
+        return f"LeadSmart lists this job here again, at ${pay_now:,.2f}"
+    parts = []
+    if abs(pay_now - pay_was) >= pay_was * min_change:
+        parts.append(f"payout {'down' if pay_now < pay_was else 'up'}: ${pay_was:,.2f} -> ${pay_now:,.2f}")
+    if zips_was != zips_now:
+        parts.append(f"zips {'down' if zips_now < zips_was else 'up'}: {zips_was} -> {zips_now}")
+    return ", ".join(parts)
+
+
+def _payout(item: dict) -> tuple[float, int]:
+    return float(item["payout_typical"] or 0), int(item["zip_count"] or 0)
+
+
+def change_since_checked(item: dict, settings: dict) -> str:
+    """The flag in opportunities.csv: how LeadSmart's payout moved since the town was checked."""
+    if not item.get("checked_payout"):
+        return ""
+    was = (float(item["checked_payout"]), int(item["checked_zips"] or 0))
+    change = describe_change(was, _payout(item), settings["min_payout_change"])
+    return f"{change} since {item['checked_at'][:10]}" if change else ""
+
+
+def alert_changes(before: dict[str, tuple[float, int]], items: list[dict], settings: dict) -> None:
+    """Print what changed since the last run: the verified towns by name, the rest as a count."""
+    watched = set()
+    if VERIFIED_FILE.exists():
+        with VERIFIED_FILE.open(newline="") as fh:
+            watched = {r["key"] for r in csv.DictReader(fh)}
+    named, others = [], 0
+    for item in items:
+        if item["status"] != DONE or item["key"] not in before:
+            continue
+        change = describe_change(before[item["key"]], _payout(item), settings["min_payout_change"])
+        if change and item["key"] in watched:
+            named.append(f"{item['search_phrase']} in {item['city']}, {item['state']}: {change}")
+        elif change:
+            others += 1
+    if named:
+        print("  ! LeadSmart changed towns you've verified since the last run:")
+        for line in named:
+            print(f"      {line}")
+    if others:
+        print(f"  LeadSmart also changed {others} other checked job + town{'s' if others != 1 else ''} "
+              f"(payout_change in {OPPORTUNITIES_FILE.name} compares with when each was checked).")
+
+
 # ---------------------------------------------------------------- shortlist
 def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
     export = export or leadsmart.newest_export()
@@ -129,13 +189,16 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
             print(f"Note: LeadSmart now groups '{name}' as pays per {value}; offers.csv says {listed}. "
                   f"Using LeadSmart's.")
 
-    picked, per_offer = [], Counter()
+    picked, per_offer, listed_now = [], Counter(), {}
     for c in cities:
         o = offers.get(c["offer"])
         if not o or o.get("include", "yes").lower() == "no" or not o.get("search_phrase"):
             continue
         pays_on = (live.get(c["offer"]) or o.get("pays_on", "")).lower()
         minimum = settings["min_payout_call"] if pays_on == "call" else settings["min_payout_appointment"]
+        # Every pair LeadSmart lists today, filters or not, so checked pairs that fall out of the
+        # shortlist still get today's payout.
+        listed_now[item_key(c["city"] or "zip " + c["zips"], c["state"], c["offer"])] = (c, pays_on, minimum)
         if c["payout_typical"] < minimum:
             continue
         zip_only = not c["city"]
@@ -171,6 +234,7 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
     # Merge into the existing queue: checked items keep their results, payouts get refreshed,
     # pending items that no longer qualify drop out, new ones join as pending.
     old = {i["key"]: i for i in read_queue()}
+    before = {k: _payout(i) for k, i in old.items()}  # to say what changed since the last run
     fresh = {i["key"]: i for i in capped}
     merged = []
     for key, item in fresh.items():
@@ -181,12 +245,28 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
             for f in ("payout_typical", "payout_max", "value_per_call", "zip_count", "zips",
                       "search_phrase", "pays_on"):
                 kept[f] = item[f]
+            if kept.get("note", "").startswith(SHORTLIST_NOTES):
+                kept["note"] = ""  # back in the shortlist
             merged.append(kept)
         else:
             merged.append(item)
     for key, item in old.items():
         if key not in fresh and item["status"] != PENDING:
-            item["note"] = "not in the latest shortlist"  # kept, since it was already checked
+            # Kept, since it was already checked, but always at today's payout.
+            now = listed_now.get(key)
+            if now:
+                c, pays_on, minimum = now
+                item.update({
+                    "payout_typical": c["payout_typical"], "payout_max": c["payout_max"],
+                    "value_per_call": round(value_per_call(c["payout_typical"], pays_on, settings), 2),
+                    "zip_count": c["zip_count"], "zips": c["zips"], "pays_on": pays_on or "unknown",
+                })
+                item["note"] = (f"{SHORTLIST_NOTES[0]}: below the ${minimum:g} payout minimum now"
+                                if c["payout_typical"] < minimum
+                                else f"{SHORTLIST_NOTES[0]}: cut by the per-job cap, town size or states in settings.ini")
+            else:
+                item.update({"payout_typical": 0, "payout_max": 0, "value_per_call": 0})
+                item["note"] = f"{SHORTLIST_NOTES[0]}: LeadSmart no longer lists this job here"
             merged.append(item)
     write_queue(merged)
 
@@ -197,6 +277,7 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
     by_type = Counter(i["pays_on"] for i in capped)
     print("  by how they pay: " + ", ".join(f"{k} {v:,}" for k, v in by_type.most_common()))
     print(f"  queue: {pending:,} waiting to be checked, {len(merged) - pending:,} already checked.")
+    alert_changes(before, merged, settings)
     return merged
 
 
@@ -312,7 +393,8 @@ def run(settings: dict, checks: int | None = None) -> int:
                 print(f"  failed: {e}", file=sys.stderr)
             else:
                 item.update(status=DONE, location=loc["label"], report_file=result["file"],
-                            checked_at=result.get("fetchedAt", ""), note="")
+                            checked_at=result.get("fetchedAt", ""), note="",
+                            checked_payout=item["payout_typical"], checked_zips=item["zip_count"])
             write_queue(items)  # save after every item, so an interrupted run loses nothing
     finally:
         LOCATION_CACHE.write_text(json.dumps(cache, indent=1))
@@ -325,7 +407,7 @@ def run(settings: dict, checks: int | None = None) -> int:
 # --------------------------------------------------------------------- rank
 OPPORTUNITY_FIELDS = [
     "rank", "best_of_both", "city", "state", "offer", "pays_on", "est_earnings_mo",
-    "est_calls_mo", "ease", "competition_score", "map_pack_score", "map_pack_weakest_reviews",
+    "payout_change", "est_calls_mo", "ease", "competition_score", "map_pack_score", "map_pack_weakest_reviews",
     "town_searches_mo", "searches_mo", "tool_searches_mo", "name_share", "shares_name_with",
     "company_name_check", "payout_typical", "payout_max", "value_per_call", "good_niche",
     "niche_score", "niche_grade", "worth", "demand", "competition", "map_pack", "zip_count",
@@ -381,6 +463,7 @@ def rank(settings: dict) -> list[dict]:
             "payout_typical": item["payout_typical"],
             "payout_max": item["payout_max"],
             "value_per_call": vpc,
+            "payout_change": change_since_checked(item, settings),
             "town_searches_mo": town_searches,
             "searches_mo": searches,
             "tool_searches_mo": s.get("totalVolume"),
@@ -441,6 +524,8 @@ def rank(settings: dict) -> list[dict]:
         print(f"  {o['rank']:>3}. ${o['est_earnings_mo']:>6,}/mo est  {ease(o):22} "
               f"{o['offer'][:28]:28} {o['city']}, {o['state']}  (${o['value_per_call']:.0f}/call, {searches})"
               + ("  * best of both" if o["best_of_both"] else ""))
+        if o["payout_change"]:
+            print(f"         ! LeadSmart {o['payout_change'].removeprefix('LeadSmart ')}")
         if o["company_name_check"]:
             print(f"         ! {o['company_name_check']}. Check Google before building.")
     best = [o for o in rows if o["best_of_both"]]

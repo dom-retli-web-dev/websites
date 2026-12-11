@@ -1,0 +1,95 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Scottsdale, Arizona, USA",
+    "locationLabel": "Scottsdale, Arizona, USA",
+    "locationCode": 1013482
+  },
+  "fetchedAt": "2026-12-08T20:43:09",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-scottsdale-arizona",
+  "report": {
+    "slug": "water-damage-scottsdale-arizona",
+    "niche": "water damage",
+    "locationName": "Scottsdale,Arizona,United States",
+    "locationCode": 1013482,
+    "overall": 71,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 65,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 50,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 82,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 92,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-09T01:43:08.766Z",
+    "locked": false,
+    "verdict": "Clicks go for about $7.18 here. Not huge, but enough to tell me businesses make decent money per customer. In a pay per lead setup, leads like these typically sell for $15 to $30 each. Search demand is on the lighter side at around 90 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Scottsdale is showing, and the weakest business in it only has 4 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 7.18,
+      "topBid": 114.82,
+      "totalVolume": 90,
+      "avgCompIdx": 25,
+      "packCount": 3,
+      "weakestReviews": 4,
+      "packAvgReviews": 251,
+      "packMaxReviews": 723,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "cpc",
+        "matchedService": null,
+        "leadValueLow": 15,
+        "leadValueHigh": 30,
+        "jobValueLow": 700,
+        "jobValueHigh": 1800
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage scottsdale",
+          "volume": 90,
+          "cpc": 7.18
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Five Star Restoration",
+          "rating": 5,
+          "reviews": 723,
+          "hasWebsite": false
+        },
+        {
+          "title": "Priority Scottsdale",
+          "rating": 5,
+          "reviews": 4,
+          "hasWebsite": true
+        },
+        {
+          "title": "American Allied Restoration",
+          "rating": 5,
+          "reviews": 25,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

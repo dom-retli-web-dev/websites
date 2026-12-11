@@ -1,0 +1,95 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Woodinville, Washington, USA",
+    "locationLabel": "Woodinville, Washington, USA",
+    "locationCode": 1027809
+  },
+  "fetchedAt": "2026-12-09T19:43:11",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-woodinville-washington",
+  "report": {
+    "slug": "water-damage-woodinville-washington",
+    "niche": "water damage",
+    "locationName": "Woodinville,Washington,United States",
+    "locationCode": 1027809,
+    "overall": 79,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 95,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 50,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 82,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 85,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-10T00:43:11.913Z",
+    "locked": false,
+    "verdict": "Advertisers are paying around $342.07 per click here, with top bids near $159.99. When businesses pay that much for a single click, one customer is worth serious money. In a pay per lead setup, leads like these typically sell for $685 to $1370 each. Search demand is on the lighter side at around 70 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Woodinville is showing, and the weakest business in it only has 20 reviews. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 342.07,
+      "topBid": 159.99,
+      "totalVolume": 70,
+      "avgCompIdx": 1,
+      "packCount": 3,
+      "weakestReviews": 20,
+      "packAvgReviews": 67,
+      "packMaxReviews": 144,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "cpc",
+        "matchedService": null,
+        "leadValueLow": 685,
+        "leadValueHigh": 1370,
+        "jobValueLow": 34200,
+        "jobValueHigh": 85500
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage woodinville",
+          "volume": 70,
+          "cpc": 342.07
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "PuroClean of Redmond/Woodinville",
+          "rating": 4.7,
+          "reviews": 144,
+          "hasWebsite": true
+        },
+        {
+          "title": "Quality Restoration NW Of Woodinville",
+          "rating": 5,
+          "reviews": 20,
+          "hasWebsite": true
+        },
+        {
+          "title": "Aqua Damage Restoration",
+          "rating": 5,
+          "reviews": 37,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

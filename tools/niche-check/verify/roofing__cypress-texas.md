@@ -4,12 +4,12 @@ _Checked 2026-12-08. Niche check from 2026-12-07. Google search "roofing cypress
 
 | | |
 | --- | --- |
-| Estimate | $969/mo from the niche checker's 583 searches/mo, ease 86 |
-| Searches from inside the town | 680/mo from inside the town (14 of 14 phrases had data) -> est. $1,130/mo |
+| Estimate | $286/mo from the niche checker's 583 searches/mo at today's $49.00 per call, ease 86 |
+| Searches from inside the town | 680/mo from inside the town (14 of 14 phrases had data) -> est. $333/mo |
 | Map pack | open: weakest is Roofing Cypress TX, 9 reviews; same businesses as the niche check |
 | Top 10 | 8 results: 6 soft spots (6 directories, 0 young sites), 0 strong, 2 in between |
 | Ads | none |
-| LeadSmart | $166.25 per call in 3 of 3 zips (export 2026-12-07) |
+| LeadSmart | $49.00-$81.90, typical $49.00 per call in 3 of 3 zips (export 2026-12-09); was $166.25 when checked |
 | Offer terms | not noted yet: ask LeadSmart about minimum call length, hours and repair vs replacement, then note them in offers.csv (terms column) |
 | Free domains | none of the patterns are free |
 
@@ -42,7 +42,7 @@ See the page Google showed: https://www.google.com/search?q=roofing%20cypress%20
 
 Google Ads monthly searches by people in Cypress, Texas, United States, averaged over the last 12 months (via DataForSEO). Unlike the niche checker's count, this includes searches without the town's name, like "roofing near me". Google lumps similar phrases together and gives each the group's number; those are counted once.
 
-Estimate: 680 searches x 1% call rate x $166.25 per call = **$1,130/mo**.
+Estimate: 680 searches x 1% call rate x $49.00 per call (today's payout) = **$333/mo**.
 
 | Phrase | Searches/mo | Cost per click | Counted |
 | --- | ---: | ---: | --- |

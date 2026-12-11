@@ -1,0 +1,95 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Elizabeth, New Jersey, USA",
+    "locationLabel": "Elizabeth, New Jersey, USA",
+    "locationCode": 1022108
+  },
+  "fetchedAt": "2026-12-08T20:46:38",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-elizabeth-new-jersey",
+  "report": {
+    "slug": "roofing-elizabeth-new-jersey",
+    "niche": "roofing",
+    "locationName": "Elizabeth,New Jersey,United States",
+    "locationCode": 1022108,
+    "overall": 78,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 50,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 82,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 92,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-09T01:46:38.648Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Search demand is on the lighter side at around 30 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Elizabeth is showing, and the weakest business in it only has 9 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 30,
+      "avgCompIdx": 10,
+      "packCount": 3,
+      "weakestReviews": 9,
+      "packAvgReviews": 52,
+      "packMaxReviews": 131,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "industry",
+        "matchedService": "roofing",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "elizabeth roofing",
+          "volume": 30,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "True Roofing of Elizabeth",
+          "rating": 5,
+          "reviews": 9,
+          "hasWebsite": false
+        },
+        {
+          "title": "Alpha Home Roofing LLC",
+          "rating": 5,
+          "reviews": 131,
+          "hasWebsite": true
+        },
+        {
+          "title": "Elizabeth Reliable Roofing Company",
+          "rating": 5,
+          "reviews": 15,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

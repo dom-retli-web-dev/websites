@@ -1,0 +1,95 @@
+{
+  "query": {
+    "niche": "roofing",
+    "location": "Hackensack, New Jersey, USA",
+    "locationLabel": "Hackensack, New Jersey, USA",
+    "locationCode": 1022155
+  },
+  "fetchedAt": "2026-12-09T19:46:08",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/roofing-hackensack-new-jersey",
+  "report": {
+    "slug": "roofing-hackensack-new-jersey",
+    "niche": "roofing",
+    "locationName": "Hackensack,New Jersey,United States",
+    "locationCode": 1022155,
+    "overall": 76,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 70,
+        "grade": "B",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 68,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-10T00:46:08.177Z",
+    "locked": false,
+    "verdict": "A typical roofing job runs about $6,000 to $15,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $105 to $265 each. Demand is moderate at about 320 monthly searches. There is a pie here, just not a huge one. The map pack is live in Hackensack and the incumbents are beatable. The weakest one sits at 41 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 35.02,
+      "topBid": 42,
+      "totalVolume": 320,
+      "avgCompIdx": 46,
+      "packCount": 3,
+      "weakestReviews": 41,
+      "packAvgReviews": 623,
+      "packMaxReviews": 1400,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 0.3,
+      "money": {
+        "basis": "industry",
+        "matchedService": "roofing",
+        "jobValueLow": 6000,
+        "jobValueHigh": 15000,
+        "leadValueLow": 105,
+        "leadValueHigh": 265
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "hackensack roofing",
+          "volume": 320,
+          "cpc": 35.02
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Prestige Works Roofing & Siding",
+          "rating": 4.9,
+          "reviews": 427,
+          "hasWebsite": true
+        },
+        {
+          "title": "Ultra Power Roof Repairs & Replacement",
+          "rating": 5,
+          "reviews": 1400,
+          "hasWebsite": true
+        },
+        {
+          "title": "Garden State Roofing Hackensack",
+          "rating": 5,
+          "reviews": 41,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

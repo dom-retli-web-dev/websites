@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Nampa, Idaho, USA",
+    "locationLabel": "Nampa, Idaho, USA",
+    "locationCode": 1016202
+  },
+  "fetchedAt": "2026-12-08T20:45:39",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-nampa-idaho",
+  "report": {
+    "slug": "water-damage-nampa-idaho",
+    "niche": "water damage",
+    "locationName": "Nampa,Idaho,United States",
+    "locationCode": 1016202,
+    "overall": 62,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 74,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 85,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-09T01:45:39.791Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 10 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Nampa is showing, and the weakest business in it only has 17 reviews. That is the kind of gap a new player can actually close. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 10,
+      "avgCompIdx": 100,
+      "packCount": 3,
+      "weakestReviews": 17,
+      "packAvgReviews": 757,
+      "packMaxReviews": 1500,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage nampa",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Water Damage Restoration Nampa",
+          "rating": 5,
+          "reviews": 17,
+          "hasWebsite": true
+        },
+        {
+          "title": "Resto Clean",
+          "rating": 5,
+          "reviews": 753,
+          "hasWebsite": true
+        },
+        {
+          "title": "Quick Dry Restoration",
+          "rating": 4.9,
+          "reviews": 1500,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

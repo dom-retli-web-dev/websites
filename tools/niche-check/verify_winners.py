@@ -44,6 +44,7 @@ import http.client
 import json
 import os
 import re
+import statistics
 import sys
 import time
 from datetime import date, datetime
@@ -155,6 +156,7 @@ def load_settings(path: Path = opp.SETTINGS_FILE) -> dict:
         "extra_directories": set(listed("extra_directories", "")),
         **count_settings(cp),
         "call_rate": opp.load_settings(path)["call_rate"],
+        "booking_rate": opp.load_settings(path)["booking_rate"],
     }
 
 
@@ -549,12 +551,10 @@ def verdict(pack: list[dict] | None, soft: int, settings: dict) -> str:
 
 
 # ------------------------------------------------------------------ LeadSmart
-def town_zips(row: dict) -> list[str]:
+def queue_item(row: dict) -> dict:
+    """The town's row in queue.csv: its zips, and LeadSmart's payout and zip count when checked."""
     key = opp.item_key(row["city"], row["state"], row["offer"])
-    for item in opp.read_queue():
-        if item["key"] == key:
-            return item["zips"].split()
-    return []
+    return next((i for i in opp.read_queue() if i["key"] == key), {})
 
 
 def leadsmart_now(rows: list[dict]) -> tuple[str, dict]:
@@ -602,7 +602,22 @@ def check_town(row: dict, serp: Serp | None, rdap: Rdap, settings: dict, offers:
     t["pack_changes"] = compare_pack(t["pack_before"], pack) if pack is not None else []
     t["verdict"] = verdict(pack, t["soft"], settings)
 
-    # Searches from inside the town (only when asked: it costs more than the rest together)
+    # 2. LeadSmart, today: every estimate below uses this payout, not the one when ranked
+    zips = row["zips"]
+    now = [p for z in zips if (p := payouts.get((row["offer"], z))) is not None]
+    typical = round(statistics.median(now), 2) if now else (0.0 if zips else None)
+    t["leadsmart"] = {"export": export_date, "zips_now": len(now),
+                      "zips_before": max(len(zips), row["checked_zips"]),
+                      "payout_now": typical, "payout_min": min(now, default=None),
+                      "payout_max": max(now, default=None),
+                      "payout_before": row["checked_payout"],
+                      "terms": offers.get(row["offer"], {}).get("terms", "")}
+    # No zips on file for the town: today's payout is unknown, so keep the ranked one.
+    t["value_per_call"] = (opp.value_per_call(typical, row["pays_on"], settings) if typical is not None
+                           else float(row["value_per_call"] or 0))
+    t["est_now"] = float(row["town_searches_mo"] or 0) * settings["call_rate"] * t["value_per_call"]
+
+    # 3. Searches from inside the town (only when asked: it costs more than the rest together)
     t["town_counts"], t["counts_error"] = None, ""
     phrases = phrases_for(row, settings)
     if not want_counts:  # still show this month's numbers if they were looked up already (free)
@@ -610,14 +625,14 @@ def check_town(row: dict, serp: Serp | None, rdap: Rdap, settings: dict, offers:
         if found is not None:
             t["town_counts"] = count_once(found, phrases)
             t["town_counts"]["est"] = (t["town_counts"]["total"] * settings["call_rate"]
-                                       * float(row["value_per_call"] or 0))
+                                       * t["value_per_call"])
     if want_counts:
         try:
             found, _ = town_search_counts(serp, phrases, int(niche["locationCode"]), slug, fresh)
             if found is not None:
                 t["town_counts"] = count_once(found, phrases)
                 t["town_counts"]["est"] = (t["town_counts"]["total"] * settings["call_rate"]
-                                           * float(row["value_per_call"] or 0))
+                                           * t["value_per_call"])
             else:
                 t["counts_error"] = t["error"] or "no DataForSEO login"
         except SerpError as e:
@@ -625,15 +640,7 @@ def check_town(row: dict, serp: Serp | None, rdap: Rdap, settings: dict, offers:
             if e.stop:
                 raise
 
-    # 2. LeadSmart
-    zips = row["zips"]
-    now = [payouts[(row["offer"], z)] for z in zips if (row["offer"], z) in payouts]
-    t["leadsmart"] = {"export": export_date, "zips_now": len(now), "zips_before": len(zips),
-                      "payout_now": max((p for p in now if p is not None), default=None),
-                      "payout_before": float(row["payout_typical"] or 0),
-                      "terms": offers.get(row["offer"], {}).get("terms", "")}
-
-    # 3. Domain names
+    # 4. Domain names
     t["domains"] = [(d, rdap.lookup(d)[0]) for d in
                     candidate_domains(settings["domains"], row["city"], row["state"], row["search_phrase"])]
     return t
@@ -695,10 +702,12 @@ def summary_lines(t: dict, settings: dict) -> dict:
     if ls["zips_now"] == 0:
         lines["leadsmart"] = f"no longer lists this offer in the town's zips (export {ls['export']})"
     else:
-        lines["leadsmart"] = (f"{_money(ls['payout_now'])} per {unit} in {ls['zips_now']} of "
+        spread = (f"{_money(ls['payout_min'])}-{_money(ls['payout_max'])}, typical {_money(ls['payout_now'])}"
+                  if ls["payout_min"] != ls["payout_max"] else _money(ls["payout_now"]))
+        lines["leadsmart"] = (f"{spread} per {unit} in {ls['zips_now']} of "
                               f"{ls['zips_before']} zips (export {ls['export']})")
         if ls["payout_now"] is not None and abs(ls["payout_now"] - ls["payout_before"]) > 0.005:
-            lines["leadsmart"] += f"; was {_money(ls['payout_before'])} when ranked"
+            lines["leadsmart"] += f"; was {_money(ls['payout_before'])} when checked"
     lines["terms"] = ls["terms"] or ("not noted yet: ask LeadSmart about minimum call length, hours and "
                                      "repair vs replacement, then note them in offers.csv (terms column)")
     free = [d for d, s in t["domains"] if s == "free"]
@@ -716,8 +725,9 @@ def write_report(t: dict, settings: dict, today: date) -> Path:
            f"_Checked {today.isoformat()}. Niche check from {row['checked_at']}. Google search "
            f"\"{t['keyword']}\" from {t['location'] or 'the town'}, desktop._", "",
            "| | |", "| --- | --- |",
-           f"| Estimate | ${float(row['est_earnings_mo']):,.0f}/mo from the niche checker's "
-           f"{int(float(row['town_searches_mo'] or 0)):,} searches/mo, ease {row['ease']} |"]
+           f"| Estimate | ${t['est_now']:,.0f}/mo from the niche checker's "
+           f"{int(float(row['town_searches_mo'] or 0)):,} searches/mo at today's "
+           f"${t['value_per_call']:,.2f} per call, ease {row['ease']} |"]
     if lines.get("town_counts"):
         out.append(f"| Searches from inside the town | {lines['town_counts']} |")
     out += [
@@ -762,7 +772,7 @@ def write_report(t: dict, settings: dict, today: date) -> Path:
                 f"searches without the town's name, like \"{row['search_phrase']} near me\". Google lumps "
                 f"similar phrases together and gives each the group's number; those are counted once.", "",
                 f"Estimate: {tc['total']:,} searches x {settings['call_rate']:.0%} call rate x "
-                f"${float(row['value_per_call'] or 0):,.2f} per call = **${tc['est']:,.0f}/mo**.", "",
+                f"${t['value_per_call']:,.2f} per call (today's payout) = **${tc['est']:,.0f}/mo**.", "",
                 "| Phrase | Searches/mo | Cost per click | Counted |", "| --- | ---: | ---: | --- |"]
         for e in tc["rows"]:
             searches = f"{e['searches']:,}" if e["searches"] is not None else ""
@@ -796,7 +806,7 @@ def update_summary(checked: list[dict], settings: dict, today: date) -> None:
             "est_earnings_from_town_mo": (round(tc["est"]) if tc
                                           else before.get("est_earnings_from_town_mo", "")),
             "verdict": t["verdict"], "city": row["city"], "state": row["state"], "offer": row["offer"],
-            "est_earnings_mo": row["est_earnings_mo"], "ease": row["ease"],
+            "est_earnings_mo": round(t["est_now"]), "ease": row["ease"],
             "map_pack_weakest_now": weakest_now,
             "map_pack_weakest_before": row["map_pack_weakest_reviews"],
             "map_pack_changes": "; ".join(t["pack_changes"]),
@@ -841,7 +851,10 @@ def main(argv: list[str] | None = None) -> int:
         print("No towns to check. Loosen [verify] in settings.ini or name one with --town.")
         return 1
     for row in picked:
-        row["zips"] = town_zips(row)
+        item = queue_item(row)
+        row["zips"] = item.get("zips", "").split()
+        row["checked_payout"] = float(item.get("checked_payout") or row["payout_typical"] or 0)
+        row["checked_zips"] = int(item.get("checked_zips") or 0)
 
     login = load_login()
     serp = Serp(*login) if login else None
@@ -869,7 +882,7 @@ def main(argv: list[str] | None = None) -> int:
         checked.append(t)
         lines = summary_lines(t, settings)
         print(f"{row['city']}, {row['state']} | {row['search_phrase']} | "
-              f"${float(row['est_earnings_mo']):,.0f}/mo, ease {row['ease']} | {t['verdict'].upper()}")
+              f"${t['est_now']:,.0f}/mo, ease {row['ease']} | {t['verdict'].upper()}")
         print(f"  Map pack:   {lines['map']}")
         print(f"  Top 10:     {lines['top10']}")
         if t["results"]:

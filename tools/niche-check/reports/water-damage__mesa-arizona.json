@@ -1,0 +1,87 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Mesa, Arizona, USA",
+    "locationLabel": "Mesa, Arizona, USA",
+    "locationCode": 1013445
+  },
+  "fetchedAt": "2026-12-08T20:42:25",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-mesa-arizona",
+  "report": {
+    "slug": "water-damage-mesa-arizona",
+    "niche": "water damage",
+    "locationName": "Mesa,Arizona,United States",
+    "locationCode": 1013445,
+    "overall": 68,
+    "grade": "C",
+    "factors": {
+      "demand": {
+        "grade": "C",
+        "label": "Local demand",
+        "score": 60
+      },
+      "ticket": {
+        "grade": "C",
+        "label": "Ticket price",
+        "score": 55
+      },
+      "mapPack": {
+        "grade": "A",
+        "label": "Map pack opportunity",
+        "score": 92
+      },
+      "competition": {
+        "grade": "B",
+        "label": "Competition",
+        "score": 74
+      }
+    },
+    "createdAt": "2026-11-17T19:18:45.070Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Demand is moderate at about 140 monthly searches. There is a pie here, just not a huge one. The map pack in Mesa is showing, and the weakest business in it only has 7 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "money": null,
+      "adHeat": null,
+      "avgCpc": 0,
+      "topBid": 0,
+      "keywords": [
+        {
+          "cpc": null,
+          "volume": 140,
+          "keyword": "water damage mesa"
+        }
+      ],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 13,
+      "totalVolume": 140,
+      "directoryCount": 0,
+      "noWebsiteCount": 1,
+      "packAvgReviews": 712,
+      "packBusinesses": [
+        {
+          "title": "Rocky Mountain Restoration",
+          "rating": 4.9,
+          "reviews": 1700,
+          "hasWebsite": true
+        },
+        {
+          "title": "Mesa Water Damage Restoration",
+          "rating": 3.7,
+          "reviews": 7,
+          "hasWebsite": false
+        },
+        {
+          "title": "Drip Restoration",
+          "rating": 5,
+          "reviews": 429,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 1700,
+      "weakestReviews": 7,
+      "usedCityFallback": false
+    }
+  }
+}

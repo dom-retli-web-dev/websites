@@ -1,0 +1,95 @@
+{
+  "query": {
+    "niche": "bathroom remodel",
+    "location": "Bonita Springs, Florida, USA",
+    "locationLabel": "Bonita Springs, Florida, USA",
+    "locationCode": 1014961
+  },
+  "fetchedAt": "2026-12-09T19:43:42",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/bathroom-remodel-bonita-springs-florida",
+  "report": {
+    "slug": "bathroom-remodel-bonita-springs-florida",
+    "niche": "bathroom remodel",
+    "locationName": "Bonita Springs,Florida,United States",
+    "locationCode": 1014961,
+    "overall": 82,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 60,
+        "grade": "C",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 86,
+        "grade": "A",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 92,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-10T00:43:42.004Z",
+    "locked": false,
+    "verdict": "A typical bathroom remodel job runs about $8,000 to $25,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $165 to $415 each. Demand is moderate at about 110 monthly searches. There is a pie here, just not a huge one. The map pack in Bonita Springs is showing, and the weakest business in it only has 17 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 9.19,
+      "topBid": 34.49,
+      "totalVolume": 110,
+      "avgCompIdx": 59,
+      "packCount": 3,
+      "weakestReviews": 17,
+      "packAvgReviews": 75,
+      "packMaxReviews": 138,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 0.1,
+      "money": {
+        "basis": "industry",
+        "matchedService": "bathroom remodel",
+        "jobValueLow": 8000,
+        "jobValueHigh": 25000,
+        "leadValueLow": 165,
+        "leadValueHigh": 415
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "bathroom remodel bonita springs",
+          "volume": 110,
+          "cpc": 9.19
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Bath Concepts of Florida",
+          "rating": 4.8,
+          "reviews": 138,
+          "hasWebsite": true
+        },
+        {
+          "title": "Green Mountain Builders",
+          "rating": 4.9,
+          "reviews": 71,
+          "hasWebsite": true
+        },
+        {
+          "title": "Kitchen & Bath Solutions, Your Total Bath Experts",
+          "rating": 5,
+          "reviews": 17,
+          "hasWebsite": false
+        }
+      ]
+    }
+  }
+}

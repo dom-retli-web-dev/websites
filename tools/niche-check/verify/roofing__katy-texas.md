@@ -4,11 +4,11 @@ _Checked 2026-12-08. Niche check from 2026-12-07. Google search "roofing katy tx
 
 | | |
 | --- | --- |
-| Estimate | $1,097/mo, ease 86 |
+| Estimate | $417/mo from the niche checker's 660 searches/mo at today's $63.17 per call, ease 86 |
 | Map pack | closed: weakest is Apex Roofing Solutions, Inc., 216 reviews; changed since the niche check: Remedy Roofing joined (447 reviews); Katy Roofing & Remodeling dropped out |
 | Top 10 | 8 results: 8 soft spots (6 directories, 2 young sites), 0 strong, 0 in between |
 | Ads | none |
-| LeadSmart | $166.25 per call in 6 of 6 zips (export 2026-12-07) |
+| LeadSmart | $49.00-$88.20, typical $63.17 per call in 6 of 6 zips (export 2026-12-09); was $166.25 when checked |
 | Offer terms | not noted yet: ask LeadSmart about minimum call length, hours and repair vs replacement, then note them in offers.csv (terms column) |
 | Free domains | katyroofingpros.com, katyroofingservices.com |
 

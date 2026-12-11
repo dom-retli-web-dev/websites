@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Renton, Washington, USA",
+    "locationLabel": "Renton, Washington, USA",
+    "locationCode": 1027726
+  },
+  "fetchedAt": "2026-12-09T19:42:56",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-renton-washington",
+  "report": {
+    "slug": "water-damage-renton-washington",
+    "niche": "water damage",
+    "locationName": "Renton,Washington,United States",
+    "locationCode": 1027726,
+    "overall": 59,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-10T00:42:56.072Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 10 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Renton and the incumbents are beatable. The weakest one sits at 58 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 10,
+      "avgCompIdx": 10,
+      "packCount": 3,
+      "weakestReviews": 58,
+      "packAvgReviews": 122,
+      "packMaxReviews": 201,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage renton",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Total Restore",
+          "rating": 4.8,
+          "reviews": 201,
+          "hasWebsite": true
+        },
+        {
+          "title": "First Response Water Damage",
+          "rating": 4.9,
+          "reviews": 58,
+          "hasWebsite": true
+        },
+        {
+          "title": "FireWater Restoration Services",
+          "rating": 4.5,
+          "reviews": 106,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

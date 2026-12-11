@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "bathroom remodel",
+    "location": "Palm Harbor, Florida, USA",
+    "locationLabel": "Palm Harbor, Florida, USA",
+    "locationCode": 1015161
+  },
+  "fetchedAt": "2026-12-09T19:45:12",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/bathroom-remodel-palm-harbor-florida",
+  "report": {
+    "slug": "bathroom-remodel-palm-harbor-florida",
+    "niche": "bathroom remodel",
+    "locationName": "Palm Harbor,Florida,United States",
+    "locationCode": 1015161,
+    "overall": 76,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 82,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 92,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-10T00:45:12.290Z",
+    "locked": false,
+    "verdict": "A typical bathroom remodel job runs about $8,000 to $25,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $165 to $415 each. Search demand is on the lighter side at around 20 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Palm Harbor is showing, and the weakest business in it only has 13 reviews. And 2 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 100,
+      "totalVolume": 20,
+      "avgCompIdx": 87,
+      "packCount": 3,
+      "weakestReviews": 13,
+      "packAvgReviews": 173,
+      "packMaxReviews": 477,
+      "noWebsiteCount": 2,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "industry",
+        "matchedService": "bathroom remodel",
+        "jobValueLow": 8000,
+        "jobValueHigh": 25000,
+        "leadValueLow": 165,
+        "leadValueHigh": 415
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "bathroom remodel palm harbor",
+          "volume": 20,
+          "cpc": null
+        },
+        {
+          "keyword": "palm harbor bathroom remodel",
+          "volume": 0,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Luxury Bath of Tampa Bay",
+          "rating": 4.8,
+          "reviews": 477,
+          "hasWebsite": true
+        },
+        {
+          "title": "Five Star Bath Solutions of Palm Harbor",
+          "rating": 5,
+          "reviews": 13,
+          "hasWebsite": false
+        },
+        {
+          "title": "Total Kitchen and Bath",
+          "rating": 5,
+          "reviews": 30,
+          "hasWebsite": false
+        }
+      ]
+    }
+  }
+}

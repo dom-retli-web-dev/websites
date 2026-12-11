@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Wickenburg, Arizona, USA",
+    "locationLabel": "Wickenburg, Arizona, USA",
+    "locationCode": 1013514
+  },
+  "fetchedAt": "2026-12-09T19:39:46",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-wickenburg-arizona",
+  "report": {
+    "slug": "water-damage-wickenburg-arizona",
+    "niche": "water damage",
+    "locationName": "Wickenburg,Arizona,United States",
+    "locationCode": 1013514,
+    "overall": 59,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 64,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 80,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-10T00:39:46.581Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Wickenburg is showing, and the weakest business in it only has 37 reviews. And 2 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 37,
+      "packAvgReviews": 344,
+      "packMaxReviews": 813,
+      "noWebsiteCount": 2,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "Five Star Restoration",
+          "rating": 5,
+          "reviews": 813,
+          "hasWebsite": false
+        },
+        {
+          "title": "Restoration Brothers LLC",
+          "rating": 5,
+          "reviews": 37,
+          "hasWebsite": false
+        },
+        {
+          "title": "SERVPRO of Buckeye and SERVPRO of West Surprise / Wickenburg",
+          "rating": 4.7,
+          "reviews": 182,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}
