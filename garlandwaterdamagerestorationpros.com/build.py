@@ -330,13 +330,42 @@ def hero(page, trail):
         img = CFG.get("hero_image")
         art = (f'<img class="hero__art" src="{asset("assets/images/" + img["file"])}" width="{img["width"]}" '
                f'height="{img["height"]}" alt="" fetchpriority="high">\n') if img else ""
-        points = "".join(f"<li>{esc(words(p, 'site.json hero_points'))}</li>" for p in CFG["hero_points"])
         return f"""<section class="hero hero--home{'' if img else ' hero--plain'}">
 {art}<div class="wrap"><div class="hero__copy"><p class="hero__eyebrow">{esc(words(CFG['hero_eyebrow'], 'site.json hero_eyebrow'))}</p><h1>{esc(page['h1'])}</h1>{lead}{buttons}
-<ul class="hero__points">{points}</ul></div></div></section>"""
+</div></div></section>
+{trust_strip()}"""
     cta = buttons if kind in ("service", "area", "guide") else ""
     return f"""<section class="hero hero--page"><div class="wrap">{crumbs_html(trail)}
 <h1>{esc(page['h1'])}</h1>{lead}{cta}</div></section>"""
+
+
+# Line icons for the trust strip, drawn on a 24 grid (stroke only, so they take the accent color).
+TRUST_ICONS = {
+    "estimate": '<path d="M9 4h6v3H9z"/><path d="M15 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7'
+                'a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/>',
+    "check": '<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+    "pin": '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+    "clock": '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    "phone": '<path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/>',
+    "home": '<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
+    "drop": '<path d="M12 3s-6 6.6-6 11a6 6 0 0 0 12 0c0-4.4-6-11-6-11z"/>',
+}
+
+
+def trust_strip():
+    """The homepage badge row under the hero: four true claims, from site.json trust_badges."""
+    badges = CFG.get("trust_badges") or []
+    if len(badges) != 4 or any(len(b) != 3 for b in badges):
+        raise BuildError("site.json trust_badges: give exactly four [icon, title, detail] badges")
+    items = []
+    for icon, title, detail in badges:
+        if icon not in TRUST_ICONS:
+            raise BuildError(f"site.json trust_badges: unknown icon {icon!r} (use one of {', '.join(TRUST_ICONS)})")
+        items.append(f'<li><span class="trust__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+                     f'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+                     f'{TRUST_ICONS[icon]}</svg></span><span><strong>{esc(words(title, "site.json trust_badges"))}'
+                     f'</strong><small>{esc(words(detail, "site.json trust_badges"))}</small></span></li>')
+    return f'<div class="trust"><div class="wrap"><ul class="trust__list">{"".join(items)}</ul></div></div>'
 
 
 def aside(page, pages):

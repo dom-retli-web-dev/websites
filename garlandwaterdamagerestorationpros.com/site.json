@@ -32,11 +32,13 @@
     "roofer-shingles-allen-tx.jpg"
   ],
   "hero_eyebrow": "{{trade_title}} help for {{city}} homes",
-  "hero_points": [
-    "Free estimates",
-    "No obligation",
-    "Serving {{city}} and nearby towns"
+  "trust_badges": [
+    ["estimate", "Free estimates", "No cost to have it looked at"],
+    ["check", "No obligation", "You decide after the estimate"],
+    ["pin", "Local to {{city}}", "{{city}} and nearby towns"],
+    ["phone", "Call or send a request", "A local {{pro_short}} follows up"]
   ],
+  "calls_24_7": false,
   "form_message_label": "What happened, and where is the water?",
   "footer_blurb": "Help with water removal, drying, burst pipes, flooding, sewage backups and mold for homes in {{city}} and nearby towns. One request, a free estimate, no obligation.",
   "services": [
