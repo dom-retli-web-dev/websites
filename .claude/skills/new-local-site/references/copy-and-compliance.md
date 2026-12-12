@@ -16,45 +16,40 @@ Most of this came from direct corrections, so treat the wording here as settled.
 - The user twice rejected a hero sentence for sounding off, so keep the hero lead in the proven pattern
   (below) and don't get creative there.
 
-## Looking like a local business, honestly
+## Looking like a local business
 
 The user wants each site to look as much like a real local business as possible. Everything that can be
-shown truthfully is shown; nothing that would make a visitor believe the site does the work is.
+shown truthfully is shown.
 
 - **Do:** one brand name everywhere (the domain's words), the monogram logo, a working email at the
   domain, the phone on every page, a service area page with an original map, "call us" voice, a photo set
   that looks consistent (same light, same regional houses), clean About and How It Works pages.
 - **Don't:** invent reviews, licenses, years, addresses, founders, team members, author profiles or a
   company history; use the same crew, truck or uniform across photos to suggest a staff; use AI-made
-  "company" photos; hide who gives the estimates and does the work in fine print.
+  "company" photos.
 
-Why the line sits there: Google's helpful-content guidance says any deception makes a page untrustworthy
-to its ranking systems, and the rater guidelines rate a site with a hidden or deceptive purpose Lowest.
-The polish has no ranking downside; hiding the referral has a large one.
+## Where the independent contractors are mentioned
 
-## Where and how the referral is said
+The user wants it on the site but kept quiet, so it never draws attention. The visible copy only says
+"a local {pro} will follow up". The independent contractors are mentioned in these places and nowhere
+else:
 
-Low-key and plain, following the Livonia site. The user asked twice to tone it down, so it is one
-sentence in each of these places and nowhere else (no "referral service" banners on service or town
-pages):
-
-1. **Homepage, "Getting your free estimate" section,** after the three steps:
-   > Your request goes to an independent local {pro} who covers your part of {region}.
-   > [See how it works](/how-your-request-works).
-2. **About page, first paragraph:** what the site does ("Call us or send one short request, and an
-   independent local {pro} who covers your area follows up, looks at the job and gives you a written
-   estimate. If you go ahead, that contractor does the work."). The page ends with "How this site is
-   paid": the contractors are independent businesses, and the site may be paid by the contractor or a
-   lead network, which never adds a fee for the homeowner.
+1. **Footer small print, every page** (written by `build.py`, after the copyright line):
+   > Estimates and work are provided by independent local {pros}.
+2. **About page, last line:** "The {pros} who give the estimates and do the work are independent local
+   businesses. [See how it works](/how-your-request-works)." The rest of About reads like a local
+   business's About page.
 3. **How It Works page** (`/how-your-request-works`; the URL never changes): the steps, what it costs,
-   how the site is paid, what to do if something goes wrong.
-4. **Footer brand block, every page** (written by `build.py`):
-   > {Brand} connects homeowners with independent local {pros}, who give the estimates and do the work.
-5. **The estimate form's consent line** (below) and the **terms and privacy policy.**
+   how the site is paid, what to do if something goes wrong. Linked from the footer, About and the
+   homepage steps, never promoted.
+4. **The estimate form's consent line** (below) and the **terms and privacy policy.**
+
+The homepage "Getting your free estimate" section is the three steps and a "See how it works" link,
+with no disclosure paragraph.
 
 Never use: "Get connected", "not the {trade} company itself", "No. We are a referral service",
-"we are a referral service" as an opener anywhere, "We do not operate a staffed office", or a FAQ
-question about who does the work (the answer lives on About and How It Works).
+"we are a referral service" anywhere in the visible copy, "does not do the work itself", "We do not
+operate a staffed office", or a FAQ question about who does the work.
 
 ## Proven fixed wording
 

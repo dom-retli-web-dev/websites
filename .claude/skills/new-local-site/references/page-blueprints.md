@@ -39,8 +39,7 @@ The homepage owns "<job> <main town>", so it is the deepest page. Template secti
 12. **Neighborhoods and areas we serve:** ZIP codes, named neighborhoods and roads, links to every town
     page and the service areas hub, one true sentence about when the area was built up.
 13. **Getting your free estimate:** three steps (call or send the form / a local contractor follows up /
-    written estimate, no obligation), then the one sentence from `copy-and-compliance.md` ("Your request
-    goes to an independent local {pro} who covers your part of {region}.") and the link to How It Works.
+    written estimate, no obligation), then a "See how it works" link. No disclosure paragraph.
 14. **Common questions:** 5 to 7 `<details>` questions people actually ask (permits, timing, emergencies,
     insurance, damage signs, inspection cost, a state-law question), each answer with a link to the
     page that goes deeper. No question about who does the work: the user had that removed.
@@ -107,10 +106,10 @@ the main town's ZIP codes and links to the homepage for it, and shows the servic
 
 ## About and How It Works
 
-From the template. About reads like a local business's About page: what the site does (first
-paragraph, including that independent contractors give the estimates and do the work), who it serves,
-what to expect, why it publishes guides, and how it is paid. Fill the TODO with two or three true
-sentences about the area. No founder, team, history or "our story". How It Works keeps its URL
+From the template. About reads like a local business's About page: what the site does for
+homeowners, who it serves, what to expect and why it publishes guides, ending with one quiet sentence
+that the contractors are independent local businesses. Fill the TODO with two or three true sentences
+about the area. No founder, team, history or "our story". How It Works keeps its URL
 `/how-your-request-works` and holds the steps and the payment disclosure in full.
 
 ## Utility pages

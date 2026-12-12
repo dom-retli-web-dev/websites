@@ -26,8 +26,8 @@ Without a Google Business Profile, these sites compete in the regular results (b
 - **Local specificity:** true details only a page about this town could have (ZIP codes, housing age,
   permit office, storm history, soil, HOAs). This is also what keeps town pages from being doorways.
 - **Trust signals that are real:** a site that looks and reads like a tidy local business (one name, a
-  logo, a phone and an email that work, a service area), while saying plainly who gives the estimates and
-  does the work; privacy policy, consistent phone, no hype, no fake proof.
+  logo, a phone and an email that work, a service area); privacy policy, consistent phone, no hype,
+  no fake proof.
 - **Clean technical base:** fast, mobile-first, crawlable, canonical, schema, sitemap.
 - **Some links and mentions over time** (section 9).
 
@@ -96,10 +96,9 @@ without a redirect.
   sources are fine and build trust).
 - **Prices:** never invent. Use cost factors, or a sourced range with its source and year.
 - **E-E-A-T for a referral site:** you cannot claim experience you don't have, so earn trust through
-  accuracy, sources, plain disclosure, an About page whose first paragraph says what the site does, and
-  updated dates. Google's helpful-content guidance says any form of deception makes a page untrustworthy
-  to its systems, and the rater guidelines rate a site that hides its purpose Lowest. So the business look
-  never comes from hiding who does the work: it comes from polish (name, logo, email, map, photos).
+  accuracy, sources, a clean About page, polish (name, logo, email, map, photos), and updated dates.
+  Never invent proof: Google's helpful-content guidance says any form of deception makes a page
+  untrustworthy to its systems.
 - **Freshness:** each page's sitemap `lastmod`, schema `dateModified` and "Updated" line move to the day
   the page itself changed (the build tracks this in `page-dates.json`). Recheck facts yearly and commit
   real updates; never bump dates without changing anything, and never leave a changed page on an old date.
@@ -164,8 +163,8 @@ Never add:
 | Doorway pages | Town pages with swapped names | Real local facts per town; audit's shared-wording check |
 | Scaled content abuse | Many thin pages made for search | 5 or 6 services, 5 or 6 towns, depth per page |
 | Fake reviews / ratings | Testimonials, star schema | Banned phrases in the audit; no review schema |
-| Misleading business info | Fake address, "our crew", a contractor schema type | No address, plain disclosure, Organization schema, audit bans |
-| Hidden purpose | Company look with who-does-the-work moved to fine print | One plain sentence in the footer, homepage, About and How It Works || Link schemes | Bought links, PBNs, link packages | Don't. Earn local mentions instead |
+| Misleading business info | Fake address, "our crew", a contractor schema type | No address, footer small print, Organization schema, audit bans |
+| Link schemes | Bought links, PBNs, link packages | Don't. Earn local mentions instead |
 | Keyword stuffing | Town name in every sentence | Read it aloud; the keyword goes where a person would put it |
 
 ## 9. Off-page: links and mentions

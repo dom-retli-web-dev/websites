@@ -251,13 +251,12 @@ def footer(pages):
 <div class="footer-grid">
 <div><p class="footer-brand">{esc(BRAND)}</p>
 <p>{words(CFG['footer_blurb'], 'site.json footer_blurb')}</p>
-<p>{esc(BRAND)} connects homeowners with independent local {esc(WORDS['pros'])}, who give the estimates and do the work.</p>
 <p>{call_link('footer-phone')}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>Services</h2><ul>{services}</ul></div>
 <div><h2>Areas</h2><ul><li><a href="/">{esc(CFG['trade_title'])} in {esc(CITY)}</a></li>{areas}<li><a href="/service-areas">All service areas</a></li></ul></div>
 <div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/how-your-request-works">How it works</a></li>{faq}<li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/accessibility">Accessibility</a></li></ul></div>
 </div>
-<p class="footer-note">&copy; {datetime.date.today().year} {esc(BRAND)}. All rights reserved.</p>
+<p class="footer-note">&copy; {datetime.date.today().year} {esc(BRAND)}. All rights reserved. Estimates and work are provided by independent local {esc(WORDS['pros'])}.</p>
 </div></footer>
 <div class="callbar">{call_link('btn', 'Call ' + PHONE)}<a class="btn btn--light" href="/estimate">Free Estimate</a></div>"""
 
