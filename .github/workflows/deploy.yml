@@ -4,11 +4,12 @@
 # On a push to main, only the sites whose folders changed are deployed.
 # Run it by hand from the Actions tab to redeploy one site, or "all".
 # A shared Worker (tools/www-redirect) sends www.<domain> to <domain> for every site,
-# and every site's zone gets "Always Use HTTPS" turned on (http:// -> https://).
+# and every site's zone gets Always Use HTTPS (http:// -> https://), Crawler Hints, and
+# SPF and DMARC records that stop anyone faking email from the domain (zone_settings.py).
 #
 # Needs a GitHub environment named "production" holding two secrets:
 #   CLOUDFLARE_API_TOKEN   (Cloudflare "Edit Cloudflare Workers" token, plus the Zone
-#                           permissions "Zone: Read" and "Zone Settings: Edit")
+#                           permissions "Zone: Read", "Zone Settings: Edit" and "DNS: Edit")
 #   CLOUDFLARE_ACCOUNT_ID
 # See README.md for setup.
 
@@ -75,7 +76,7 @@ jobs:
           echo "Sites to deploy: $json"
           echo "sites=$json" >> "$GITHUB_OUTPUT"
 
-          # The www redirects and Always Use HTTPS follow the sites' domains: redo them when
+          # The www redirects and zone settings follow the sites' domains: redo them when
           # a site's wrangler config or tools/www-redirect changes, and on every manual or full run.
           domains=true
           if [ -n "${files+set}" ] && ! grep -qE \
@@ -83,7 +84,7 @@ jobs:
               <<< "$files"; then
             domains=false
           fi
-          echo "Redo www redirects and Always Use HTTPS: $domains"
+          echo "Redo www redirects and zone settings: $domains"
           echo "domains=$domains" >> "$GITHUB_OUTPUT"
 
   deploy:
@@ -189,8 +190,8 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: npx --yes wrangler@4 deploy --config wrangler.generated.json
 
-  always-https:
-    name: Turn on Always Use HTTPS
+  zone-settings:
+    name: Zone settings (HTTPS, Crawler Hints, email records)
     needs: detect
     if: needs.detect.outputs.domains == 'true'
     runs-on: ubuntu-latest
@@ -201,9 +202,10 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      # Same domains as the www redirects. Only zones where the setting is off are changed.
-      - name: Turn on Always Use HTTPS in each site's zone
+      # Same domains as the www redirects. Only settings that are off and records that are
+      # missing are changed; existing DNS records are never edited.
+      - name: Turn on Always Use HTTPS and Crawler Hints, add SPF and DMARC
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: python3 always_https.py
+        run: python3 zone_settings.py

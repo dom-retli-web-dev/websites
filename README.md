@@ -30,8 +30,9 @@ push deploys twice.
 ## One-time setup
 
 1. **Cloudflare API token:** dashboard → profile icon → **My Profile** → **API Tokens** →
-   **Create Token** → template **Edit Cloudflare Workers**. Add two permissions to it:
-   **Zone → Zone → Read** and **Zone → Zone Settings → Edit** (for Always Use HTTPS, see below).
+   **Create Token** → template **Edit Cloudflare Workers**. Add three permissions to it:
+   **Zone → Zone → Read**, **Zone → Zone Settings → Edit** and **Zone → DNS → Edit** (for the
+   zone settings and email records, see below).
    Account resources: your account. Zone resources: **All zones** (so new domains work without
    editing the token).
 2. **Cloudflare account ID:** dashboard → **Workers & Pages** → shown in the right sidebar
@@ -56,7 +57,8 @@ The steps below are what happens underneath.
 3. Static site: put the files in `example.com/public/`, copy
    `basementwaterproofingakronohio.com/wrangler.jsonc`, and change `name` and the `routes` pattern.
 4. Push to `main`. The workflow creates the Worker and attaches the domain, attaches
-   `www.` + the domain to the shared redirect Worker, and turns on Always Use HTTPS (see below).
+   `www.` + the domain to the shared redirect Worker, turns on Always Use HTTPS and Crawler Hints,
+   and adds SPF and DMARC records (see **Zone settings** below).
    Don't add a `www` DNS record or redirect rule in the dashboard: an existing `www` record blocks
    the attach.
 
@@ -67,9 +69,12 @@ Once the site is live, once per domain:
       `https://example.com/sitemap.xml`.
 - [ ] **Ignore "Page with redirect"** in Search Console for the `http://` and `www.` URLs. Those
       redirect to the real pages on purpose and are never indexed themselves.
-- [ ] **Optional, Cloudflare → Email → DMARC Management:** mark the domain as not sending email.
-      It adds SPF and DMARC records so mail servers reject anyone faking mail from the domain.
-      Not for `roccoboni.com`: its contact form sends email from the domain.
+- [ ] **Cloudflare → the domain → Email → Email Routing → Get started** (kit sites): forward
+      `contact@` + the domain to your inbox. Every kit page shows that address, so it has to work.
+      Send a test message from a phone. The SPF record the deploy added is the one Email Routing
+      expects, so the setup finds it already in place.
+- [ ] **If the deploy warned about Crawler Hints:** turn it on by hand, the domain → **Caching** →
+      **Configuration** → **Crawler Hints**.
 
 ## www redirects
 
@@ -84,13 +89,28 @@ instead.
 
 To see which names it would attach: `python3 tools/www-redirect/make_config.py`.
 
-## Always Use HTTPS
+## Zone settings
 
-The same domains get Cloudflare's **Always Use HTTPS** zone setting, which 301-redirects `http://`
-to `https://`. The workflow's **Turn on Always Use HTTPS** job runs
-`tools/www-redirect/always_https.py` whenever the www redirects are redeployed. It only changes
-zones where the setting is off. If the job fails with HTTP 403, the API token is missing the two
-Zone permissions in **One-time setup**.
+The workflow's **Zone settings** job runs `tools/www-redirect/zone_settings.py` for the same
+domains whenever the www redirects are redeployed. It only turns on what is off and adds what is
+missing; it never edits an existing DNS record.
+
+- **Always Use HTTPS:** 301-redirects `http://` to `https://`.
+- **Crawler Hints:** Cloudflare tells Bing and the other IndexNow search engines when a page
+  changes, so they recrawl it sooner (Google doesn't use IndexNow). Cloudflare documents only the
+  dashboard toggle, so the job uses the flag behind it. If Cloudflare refuses, the job shows a
+  warning (not a failure) and the toggle has to be turned on by hand.
+- **SPF and DMARC records,** for domains that never send email: `v=spf1
+  include:_spf.mx.cloudflare.net ~all` (Cloudflare Email Routing's own record, so forwarding
+  `contact@` still works) and `_dmarc` `v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s`. Mail
+  servers then reject anyone faking mail from the domain. Skipped for domains listed in
+  `SENDS_EMAIL` in the script (`roccoboni.com`, whose contact form sends from its domain), for
+  domains whose mail goes somewhere other than Email Routing, and for domains whose SPF record
+  allows other senders. A site that starts sending email from its domain must be added to
+  `SENDS_EMAIL` first.
+
+If the job fails with HTTP 403, the API token is missing a Zone permission from **One-time setup**;
+the error names which one.
 
 ## Deploying from your own computer
 
