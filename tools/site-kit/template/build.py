@@ -7,7 +7,7 @@ Edit site.json or a file in content/, run this, then commit the result, public/ 
 Made from tools/site-kit/template. EDIT_WITH_AI.md in this folder has the editing rules.
 
 Content files are front matter, a line with ---, then HTML. Tokens usable in both:
-  {{brand}} {{domain}} {{city}} {{state}} {{st}} {{region}} {{trade}} {{trade_title}} {{pro}} {{pro_short}}
+  {{brand}} {{domain}} {{city}} {{state}} {{st}} {{region}} {{trade}} {{trade_title}} {{pro}} {{pros}} {{pro_short}}
   {{phone}} {{email}} {{form}} {{img:file.jpg}} {{updated}}
   {{service_list}} {{area_list}} {{guide_list}}
 An unknown token stops the build, so a typo never reaches the live site.
@@ -40,10 +40,17 @@ SERVICES = [tuple(s) for s in CFG["services"]]
 AREAS = [tuple(a) for a in CFG["areas"]]
 COLORS = CFG["colors"]
 
+def plural(noun):
+    """roofing contractor -> roofing contractors, water damage company -> water damage companies."""
+    if re.search(r"[^aeiou]y$", noun):
+        return noun[:-1] + "ies"
+    return noun + ("es" if re.search(r"(s|x|z|ch|sh)$", noun) else "s")
+
+
 WORDS = {
     "brand": BRAND, "domain": DOMAIN, "city": CITY, "state": STATE, "st": ST,
     "region": CFG["region"], "trade": CFG["trade"], "trade_title": CFG["trade_title"],
-    "pro": CFG["pro"], "pro_short": CFG["pro_short"],
+    "pro": CFG["pro"], "pros": CFG.get("pros") or plural(CFG["pro"]), "pro_short": CFG["pro_short"],
 }
 REQUIRED = ("title", "desc", "h1", "crumb")
 ORDER = {"home": 0, "service": 1, "area": 2, "guide": 3, "page": 4}
@@ -224,7 +231,7 @@ def header(slug, pages):
     guides = f"<li>{link('/guides', 'Homeowner Guides')}</li>" if "guides" in pages else ""
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><nav class="nav" aria-label="Main">
-<a class="brand" href="/"><img src="{asset('assets/images/logo-mark.svg')}" width="42" height="42" alt=""><span><strong>{esc(CFG['brand_short'])}</strong><small>{esc(CFG['brand_tagline'])}</small></span></a>
+<a class="brand" href="/"><img src="{asset('assets/images/logo-mark.svg')}" width="42" height="42" alt=""><span><strong>{esc(BRAND)}</strong><small>{esc(CFG['brand_tagline'])}</small></span></a>
 <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
 <ul class="nav__links" id="menu">
 <li class="has-drop">{link('/services', esc(CFG['trade_title']) + ' Services')}<ul class="drop">{drop}</ul></li>
@@ -244,13 +251,12 @@ def footer(pages):
 <div class="footer-grid">
 <div><p class="footer-brand">{esc(BRAND)}</p>
 <p>{words(CFG['footer_blurb'], 'site.json footer_blurb')}</p>
-<p>This is a service-area business. We do not operate a staffed office in {esc(CITY)}, {ST}.</p>
+<p>{esc(BRAND)} connects homeowners with independent local {esc(WORDS['pros'])}, who give the estimates and do the work.</p>
 <p>{call_link('footer-phone')}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>Services</h2><ul>{services}</ul></div>
 <div><h2>Areas</h2><ul><li><a href="/">{esc(CFG['trade_title'])} in {esc(CITY)}</a></li>{areas}<li><a href="/service-areas">All service areas</a></li></ul></div>
-<div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/how-your-request-works">How your request works</a></li>{faq}<li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/accessibility">Accessibility</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="/about">About</a></li><li><a href="/contact">Contact</a></li><li><a href="/how-your-request-works">How it works</a></li>{faq}<li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li><li><a href="/accessibility">Accessibility</a></li></ul></div>
 </div>
-<p class="footer-note">{esc(BRAND)} is a referral service. Your request goes to an independent local contractor, who looks at the job, gives you the estimate and does the work.</p>
 <p class="footer-note">&copy; {datetime.date.today().year} {esc(BRAND)}. All rights reserved.</p>
 </div></footer>
 <div class="callbar">{call_link('btn', 'Call ' + PHONE)}<a class="btn btn--light" href="/estimate">Free Estimate</a></div>"""
@@ -274,7 +280,7 @@ def schema(page, trail):
     slug, kind = page["slug"], page["kind"]
     url = SITE + url_path(slug)
     org = {
-        "@type": CFG["schema_type"],
+        "@type": "Organization",  # not a contractor type: the site arranges the work, see SKILL.md
         "@id": f"{SITE}/#organization",
         "name": BRAND,
         "url": f"{SITE}/",
@@ -288,7 +294,7 @@ def schema(page, trail):
     if CFG.get("same_as"):
         org["sameAs"] = CFG["same_as"]
     website = {"@type": "WebSite", "@id": f"{SITE}/#website", "url": f"{SITE}/", "name": BRAND,
-               "publisher": {"@id": org["@id"]}, "inLanguage": "en-US"}
+               "alternateName": [DOMAIN], "publisher": {"@id": org["@id"]}, "inLanguage": "en-US"}
     webpage = {"@type": {"about": "AboutPage", "contact": "ContactPage"}.get(slug, "WebPage"),
                "@id": f"{url}#webpage", "url": url, "name": page["title"],
                "description": page["desc"], "isPartOf": {"@id": website["@id"]},
@@ -302,7 +308,7 @@ def schema(page, trail):
     if kind in ("service", "area", "home"):
         graph.append({"@type": "Service", "@id": f"{url}#service", "name": page["h1"],
                       "serviceType": page.get("service_type", CFG["trade_title"]), "url": url,
-                      "provider": {"@id": org["@id"]}, "areaServed": place(page.get("town", CITY))})
+                      "broker": {"@id": org["@id"]}, "areaServed": place(page.get("town", CITY))})
         webpage["about"] = {"@id": f"{url}#service"}
     if kind == "guide":
         published = page.get("published", page["updated"])
@@ -340,8 +346,9 @@ def aside(page, pages):
         links = "".join(f'<li><a href="{url_path(s)}">{esc(pages[s]["crumb"])}</a></li>'
                         for s in page["related"].split(", "))
         related = f'<div class="card"><h2>Related</h2><ul class="related">{links}</ul></div>'
+    town = page.get("town", CITY)
     return f"""<aside class="aside"><div class="card card--cta"><h2>Talk to a local {esc(CFG['pro_short'])}</h2>
-<p>Describe the problem once. A contractor who covers your ZIP follows up.</p>
+<p>Free estimates in {esc(town)} and nearby towns. Call or send a request and a local {esc(CFG['pro_short'])} will follow up.</p>
 {call_link('btn btn--block')}<a class="btn btn--outline btn--block" href="/estimate">Send a request</a></div>{related}</aside>"""
 
 

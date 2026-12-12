@@ -25,12 +25,16 @@ Without a Google Business Profile, these sites compete in the regular results (b
   process, what the estimate should include, local rules) better than the pages already ranking.
 - **Local specificity:** true details only a page about this town could have (ZIP codes, housing age,
   permit office, storm history, soil, HOAs). This is also what keeps town pages from being doorways.
-- **Trust signals that are real:** clear who-we-are, how requests work, disclosure, privacy policy,
-  consistent phone, no hype, no fake proof.
+- **Trust signals that are real:** a site that looks and reads like a tidy local business (one name, a
+  logo, a phone and an email that work, a service area), while saying plainly who gives the estimates and
+  does the work; privacy policy, consistent phone, no hype, no fake proof.
 - **Clean technical base:** fast, mobile-first, crawlable, canonical, schema, sitemap.
 - **Some links and mentions over time** (section 9).
 
 An exact-match domain helps a little with click-through, not much with ranking. The content does the work.
+Keep choosing keyword domains anyway: without a Google Business Profile, reviews or links, a made-up brand
+name has nothing behind it, while a keyword name puts the search words in every mention and link. The
+brand name is the domain's words (rules in SKILL.md, Phase 2).
 
 ## 2. Keyword map: one page per intent
 
@@ -92,7 +96,10 @@ without a redirect.
   sources are fine and build trust).
 - **Prices:** never invent. Use cost factors, or a sourced range with its source and year.
 - **E-E-A-T for a referral site:** you cannot claim experience you don't have, so earn trust through
-  accuracy, sources, clear disclosure, an About page that says plainly what the site is, and updated dates.
+  accuracy, sources, plain disclosure, an About page whose first paragraph says what the site does, and
+  updated dates. Google's helpful-content guidance says any form of deception makes a page untrustworthy
+  to its systems, and the rater guidelines rate a site that hides its purpose Lowest. So the business look
+  never comes from hiding who does the work: it comes from polish (name, logo, email, map, photos).
 - **Freshness:** each page's sitemap `lastmod`, schema `dateModified` and "Updated" line move to the day
   the page itself changed (the build tracks this in `page-dates.json`). Recheck facts yearly and commit
   real updates; never bump dates without changing anything, and never leave a changed page on an old date.
@@ -110,11 +117,21 @@ without a redirect.
 ## 6. Schema
 
 The kit writes one JSON-LD `@graph` per page:
-- The business node (`#organization`) with the specific `schema_type`, `name`, `url`, `logo`, `image`,
-  `telephone`, `areaServed` (main city plus every town as `City` nodes), `description`, optional `sameAs`.
-- `WebSite`, `WebPage` (with `dateModified`), `BreadcrumbList`.
-- `Service` on home, service and town pages (`serviceType`, `provider`, `areaServed`).
+- The site node (`#organization`), typed `Organization`, with `name`, `url`, `logo`, `image`, `telephone`,
+  `email`, `areaServed` (main city plus every town as `City` nodes), `description`, optional `sameAs`.
+  Not `RoofingContractor`, `Plumber` or any `LocalBusiness` type: the site arranges the work and does not
+  do it, and Google's structured data policy forbids misrepresenting ownership, affiliation or primary
+  purpose. Nothing is lost: LocalBusiness rich results need an address, which these sites don't publish,
+  while Organization markup is what Google reads for the logo and contact details.
+- `WebSite` (with `alternateName` set to the domain), `WebPage` (with `dateModified`), `BreadcrumbList`.
+- `Service` on home, service and town pages (`serviceType`, `broker` pointing to the organization,
+  `areaServed`). schema.org defines `broker` as the party that arranges an exchange between a buyer and a
+  seller, which is what the site does; `provider` would say the site does the work.
 - `Article` on guides (`datePublished`, `dateModified`, `author` and `publisher` as the organization).
+
+**One name everywhere.** Google picks the site name it shows above each result from the WebSite schema,
+the Organization name, `og:site_name`, the title and the header, and asks for one name used consistently.
+The build uses `brand` for all of them, and the audit fails if any differ (including the header wordmark).
 
 Never add:
 - **FAQPage:** since August 2023 Google shows FAQ rich results only for well-known government and health
@@ -147,7 +164,9 @@ Never add:
 | Doorway pages | Town pages with swapped names | Real local facts per town; audit's shared-wording check |
 | Scaled content abuse | Many thin pages made for search | 5 or 6 services, 5 or 6 towns, depth per page |
 | Fake reviews / ratings | Testimonials, star schema | Banned phrases in the audit; no review schema |
-| Misleading business info | Fake address, "our crew" | No address, referral wording, audit bans |
+| Misleading business info | Fake address, "our crew", a contractor schema type | No address, plain disclosure, Organization schema, audit bans |
+| Hidden purpose | Company look with who-does-the-work moved to fine print | One plain sentence in the footer, homepage, About and How It Works |
+| Doorway network | Several domains for nearby towns in the same trade, all feeding one offer | One site per trade per service radius; nearby towns become town pages on the existing site |
 | Link schemes | Bought links, PBNs, link packages | Don't. Earn local mentions instead |
 | Keyword stuffing | Town name in every sentence | Read it aloud; the keyword goes where a person would put it |
 

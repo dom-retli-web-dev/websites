@@ -1,8 +1,8 @@
 {
   "domain": "example.com",
-  "brand": "TODO Brand Name, e.g. Cypress Roofing TX",
-  "brand_short": "TODO header name, e.g. Cypress Roofing",
+  "brand": "TODO the domain's words in title case, e.g. Cypress Roofing TX (see SKILL.md before dropping any)",
   "brand_tagline": "TODO header small line, e.g. Cypress, Texas",
+  "monogram": "",
   "worker_name": "example-com",
   "compatibility_date": "2026-01-01",
 
@@ -15,8 +15,7 @@
   "trade_title": "TODO Title Case job, e.g. Roofing",
   "pro": "TODO lowercase person, e.g. roofing contractor",
   "pro_short": "TODO short person, e.g. roofer",
-  "schema_type": "HomeAndConstructionBusiness",
-  "org_description": "Helps homeowners in {{city}}, {{state}} reach independent local {{pro}}s.",
+  "org_description": "Helps homeowners in {{city}}, {{state}} reach independent local {{pros}}.",
 
   "phone": "281-555-0100",
   "form_endpoint": "",

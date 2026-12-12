@@ -5,7 +5,7 @@ open the matching one before writing each page type and match its quality, not i
 are for the main content (what the audit measures), not nav and footer.
 
 Site shape: homepage, 5 or 6 service pages, 5 or 6 town pages, 2 to 4 guides, FAQ, hubs (services,
-service areas, guides), About, How your request works, contact, estimate, thank-you, privacy, terms,
+service areas, guides), About, How It Works (`/how-your-request-works`), contact, estimate, thank-you, privacy, terms,
 accessibility, 404. Around 25 to 30 pages. The shared pages come from the template ready to go; check
 their wording fits the trade.
 
@@ -38,9 +38,9 @@ The homepage owns "<job> <main town>", so it is the deepest page. Template secti
     HOA) linking to the guides.
 12. **Neighborhoods and areas we serve:** ZIP codes, named neighborhoods and roads, links to every town
     page and the service areas hub, one true sentence about when the area was built up.
-13. **How your request works:** three steps (call or send the form / a local contractor follows up /
-    written estimate, no obligation), then the referral paragraph in the exact wording from
-    `copy-and-compliance.md`, then the link to How Your Request Works.
+13. **Getting your free estimate:** three steps (call or send the form / a local contractor follows up /
+    written estimate, no obligation), then the one sentence from `copy-and-compliance.md` ("Your request
+    goes to an independent local {pro} who covers your part of {region}.") and the link to How It Works.
 14. **Common questions:** 5 to 7 `<details>` questions people actually ask (permits, timing, emergencies,
     insurance, damage signs, inspection cost, a state-law question), each answer with a link to the
     page that goes deeper. No question about who does the work: the user had that removed.
@@ -94,20 +94,24 @@ Front matter: title (plain question or how-to with state or town), desc, h1, cru
 
 ## FAQ page (600 to 900 words)
 
-Grouped questions (about requests, about the service, local rules), each answer two to four sentences
-with a link to the page with the detail. The first group explains requests softly:
-"Who gives the estimate and does the work?" answered in the low-key voice. No FAQPage schema.
+Grouped questions (the job itself, local rules, estimates and requests), each answer two to four
+sentences with a link to the page with the detail. No question about who does the work: About and How It
+Works answer that. No FAQPage schema.
 
 ## Hubs: services, service areas, guides
 
 Short intro (what the list is and how to choose), the generated list (`{{service_list}}`,
 `{{area_list}}`, `{{guide_list}}` use each page's `summary`), a few notes. The service areas hub names
-the main town's ZIP codes and links to the homepage for it.
+the main town's ZIP codes and links to the homepage for it, and shows the service area map
+(`images.md`, "Service area map").
 
-## About and How your request works
+## About and How It Works
 
-From the template. Fill the TODO with two or three true sentences about the area. These two pages
-(with the terms) are where the referral and payment disclosure live in full.
+From the template. About reads like a local business's About page: what the site does (first
+paragraph, including that independent contractors give the estimates and do the work), who it serves,
+what to expect, why it publishes guides, and how it is paid. Fill the TODO with two or three true
+sentences about the area. No founder, team, history or "our story". How It Works keeps its URL
+`/how-your-request-works` and holds the steps and the payment disclosure in full.
 
 ## Utility pages
 

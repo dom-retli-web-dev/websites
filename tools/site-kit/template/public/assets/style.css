@@ -180,6 +180,11 @@ td { color: var(--ink-soft); }
   .drop { display: block; position: static; border: 0; box-shadow: none; padding: 0 0 6px 14px; min-width: 0; }
   .drop a { padding: 7px 0; }
 }
+@media (max-width: 560px) {
+  /* long brand names (the full domain wording) wrap beside the logo instead of pushing Menu down */
+  .brand { flex: 1 1 0; min-width: 0; }
+  .brand strong { white-space: normal; font-size: 1.02rem; }
+}
 @media (max-width: 900px) {
   .grid--3, .split, .layout, .footer-grid { grid-template-columns: minmax(0, 1fr); }
   .aside { position: static; }

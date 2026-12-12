@@ -28,9 +28,13 @@
 4. **Bing Webmaster Tools:** sign in → Import from Google Search Console. Covers Bing, DuckDuckGo, Yahoo.
 5. **Cloudflare → the domain → Caching → Configuration → Crawler Hints: on.** Sends IndexNow pings when
    pages change.
-6. **Cloudflare → Email → DMARC Management (optional):** mark the domain as not sending email, so nobody
-   can fake mail from it.
-7. **Do not** buy indexing services, link packages or directory blasts (see `seo-playbook.md` section 9).
+6. **Cloudflare → the domain → Email → Email Routing → Get started:** add `contact@<domain>` (or the
+   `email` set in `site.json`) forwarding to the user's inbox, and confirm the destination address once.
+   Every page shows that address and the schema lists it, so it has to work: a real business answers its
+   email, and a bounce tells a visitor the opposite. Send a test message from a phone to check.
+7. **Cloudflare → Email → DMARC Management (optional):** mark the domain as not sending email, so nobody
+   can fake mail from it. (Email Routing only receives, so this still holds.)
+8. **Do not** buy indexing services, link packages or directory blasts (see `seo-playbook.md` section 9).
 
 ## When LeadSmart and WhatConverts are set up
 
@@ -57,7 +61,8 @@
 - Google Business Profile: only the renter can have one, at their own verified address. The site can
   then be their GBP website link.
 - If the renter wants their business named on the site, that changes the referral wording; ask the user
-  before rewriting.
+  before rewriting. Once a renter is named, states such as Florida, Washington and California require
+  their license or registration number in the advertising, so add it in the same change.
 - Never add the renter's reviews to the site as schema; real reviews can be quoted only with permission
   and accurate attribution.
 

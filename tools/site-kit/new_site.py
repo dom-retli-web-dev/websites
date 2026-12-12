@@ -56,10 +56,13 @@ No town page for the main city: the homepage is that page.
 
 ## Rules for any copy
 
-- This is a referral service, said quietly: in the "How your request works" paragraph on the homepage, on
-  About, on How Your Request Works and in the footer line. Never write that it does the work ("our crew",
-  "our technicians"), and never lead with "we are a referral service" anywhere else.
-- Never invent reviews, ratings, licenses, awards, years in business, job counts, prices or an address.
+- The site reads like a local business ("Call us", "Request your free estimate"), and says quietly, in plain
+  words, that independent local contractors give the estimates and do the work: one sentence after the
+  homepage steps, the first paragraph of About, the How It Works page and the footer line. Never write that
+  it does the work ("our crew", "our technicians", "we repair"), and never lead with "we are a referral
+  service" anywhere else.
+- Never invent reviews, ratings, licenses, awards, years in business, job counts, prices, an address, a
+  founder or team member, or a company history.
 - Plain, short sentences. No em dashes, no exclamation marks, no filler adjectives.
 - A town page needs true facts about that town. No find-and-replace pages.
 - Every fact with a date, a law or a number is in RESEARCH.md with its source. Recheck them once a year.

@@ -188,7 +188,8 @@ def main():
     pages = {}
     for f in sorted(public.glob("*.html")):
         p = Page()
-        p.feed(f.read_text(encoding="utf-8"))
+        p.raw = f.read_text(encoding="utf-8")
+        p.feed(p.raw)
         pages[f.stem] = p
     for req in REQUIRED_PAGES:
         if req not in pages:
@@ -208,6 +209,8 @@ def main():
 
     indexable = {s: p for s, p in pages.items() if "noindex" not in p.meta.get("robots", "")}
     titles, descs = defaultdict(list), defaultdict(list)
+    site_names = defaultdict(set)   # where the name is said -> the names used
+    org_types, provider_pages = set(), []
     phone_numbers = set()
     photo_files = set()
     rows = []
@@ -265,10 +268,15 @@ def main():
             for node in data.get("@graph", [data]):
                 if str(node.get("@id", "")).endswith("#organization"):
                     org_phone = node.get("telephone")
-                    if node.get("@type") in ("LocalBusiness", "Organization"):
-                        warn(slug, "use a specific business type (RoofingContractor, Plumber, HomeAndConstructionBusiness ...)")
+                    site_names["Organization schema name"].add(node.get("name"))
+                    if node.get("@type") != "Organization":
+                        org_types.add(str(node.get("@type")))
                     if "address" in node:
                         warn(slug, "schema has an address; a service-area referral site should not publish one")
+                elif str(node.get("@id", "")).endswith("#website"):
+                    site_names["WebSite schema name"].add(node.get("name"))
+                elif node.get("@type") == "Service" and "provider" in node:
+                    provider_pages.append(slug)
         if is_idx and not p.jsonld:
             err(slug, "no JSON-LD schema")
 
@@ -347,17 +355,25 @@ def main():
         if prices:
             warn(slug, f"{len(prices)} dollar figure(s); each must be sourced (law, example math), never an invented price. First: ...{prices[0]}...")
         if slug not in REFERRAL_OK and re.search(r"\breferral service\b", main_text, re.I):
-            warn(slug, "says 'referral service' in the page body; keep it low-key (footer, About, How your request works)")
-        if "referral" not in p.words("footer").lower() and slug != "404":
-            err(slug, "footer has no referral disclosure line")
+            warn(slug, "says 'referral service' in the page body; keep it low-key (footer, About, How it works)")
+        footer = p.words("footer").lower()
+        if "referral" not in footer and "independent" not in footer and slug != "404":
+            err(slug, "footer never says that independent contractors give the estimates and do the work")
+        if p.meta.get("og:site_name"):
+            site_names["og:site_name"].add(p.meta["og:site_name"])
+        mark = re.search(r'class="brand"[^>]*>.*?<strong>(.*?)</strong>', p.raw, re.S)
+        if mark:
+            site_names["header name"].add(" ".join(re.sub(r"<[^>]+>", "", mark[1]).split()))
 
         # depth and keyword placement
         town = fm.get(slug, {}).get("town") or cfg.get("city", "")
         if kind in WORD_TARGETS and wc < WORD_TARGETS[kind]:
             warn(slug, f"{wc} words of main content; aim for at least {WORD_TARGETS[kind]} for a {kind} page")
         if kind in ("service", "area", "home") and town:
-            if town.lower() not in title.lower():
-                warn(slug, f"title does not name {town}")
+            # The place must be in the part Google matches first, not only in a brand after " | ".
+            place = f"{town}, {cfg['state_abbr']}" if cfg.get("state_abbr") else town
+            if place.lower() not in title.split(" | ")[0].lower():
+                err(slug, f'title must say "{place}" before any " | ": {title}')
             if town.lower() not in h1.lower():
                 warn(slug, f"H1 does not name {town}")
         if kind in ("service", "area"):
@@ -373,6 +389,16 @@ def main():
     for d, slugs in descs.items():
         if len(slugs) > 1:
             err(", ".join(slugs), f"duplicate meta description: {d[:60]}...")
+    if org_types:
+        warn("site", f"schema calls the site a {', '.join(sorted(org_types))}; it arranges the work, so use Organization "
+                     "(Google: never misrepresent your ownership, affiliation or primary purpose)")
+    if provider_pages:
+        warn("site", f"Service schema names the site as provider on {len(provider_pages)} pages; use broker (it arranges the work)")
+    # Google picks the site name shown in results from these; they must agree word for word.
+    names = {n for found in site_names.values() for n in found if n}
+    if len(names) > 1:
+        detail = "; ".join(f"{where}: {' / '.join(sorted(n for n in found if n))}" for where, found in sorted(site_names.items()))
+        err("site", f"the site's name differs between places ({detail}); use one name everywhere")
     if len(phone_numbers) > 1:
         err("site", f"more than one phone number in tel links: {sorted(phone_numbers)}")
     if any(re.search(r"555-?01\d\d$", re.sub(r"\D", "-", n)) or n.endswith("5550100") for n in phone_numbers):

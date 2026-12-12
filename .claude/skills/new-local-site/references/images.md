@@ -7,6 +7,7 @@
 | Hero photo | 1600 px wide, about 3:2, under ~350 KB | Homepage hero (`hero_image` in `site.json`) |
 | 4 or 5 more photos | 1200 x 800 | Homepage sections and service pages, one per page at most |
 | 1 or 2 diagrams | SVG | Homepage explainer, a service or guide page |
+| Service area map | SVG, under ~30 KB | Service areas page (see "Service area map") |
 | Brand images | generated | `make_brand_images.py` |
 
 The audit warns under 5 photos and over 400 KB per image.
@@ -26,6 +27,11 @@ The audit warns under 5 photos and over 400 KB per image.
 
 Never caption or describe a photo as "our work", "a recent job" or "our crew". Captions say what is in
 the picture.
+
+**A set that looks like one company's site:** pick photos with the same feel (daylight, similar color
+temperature, the region's houses and materials) so the site looks put together. But never the same
+workers, truck or uniform across several photos, and no AI-made "company" photos: that implies a staff the
+site doesn't have, and the rater guidelines treat fake business photos as deceptive.
 
 ## Resizing (ffmpeg; the sandbox has no PIL and `sips` can't write)
 
@@ -65,6 +71,20 @@ and `impact-classes.svg`:
   no external fonts or images. Keep labels short; check it at mobile width.
 - Name it `*-diagram.svg` and use it with `{{img:…}}` like a photo.
 
+## Service area map
+
+One original SVG map on the service areas page (and optionally About): the main town and each town
+page's town, placed by their real positions, with major highways or the county line for orientation.
+- Take town positions (and, if you draw them, boundaries) from the Census Bureau's TIGER/Line or
+  Gazetteer files, which are public domain. Note the source in `RESEARCH.md`.
+- Label every town, and link nothing inside the SVG (the town links are in the page text).
+- No pin, star or radius circle: each implies an office at a spot.
+- No Google Maps or OpenStreetMap tiles or screenshots (licenses and attribution), and no embedded map
+  iframe (slow, and Google's map would show other businesses).
+- Under ~30 KB, `loading="lazy"`, width and height set, alt text naming the towns shown
+  ("Map of Cypress and the nearby towns of Katy, Spring, Tomball, Jersey Village, Hockley and Waller").
+- Name it `<trade>-service-area-map.svg` (`roofing-service-area-map.svg`).
+
 ## Brand palette
 
 Pick one that no other site in the repo uses (all pass WCAG AA for every pairing the CSS uses; the audit
@@ -84,8 +104,14 @@ re-checks whatever goes into `site.json`):
 python3 tools/site-kit/make_brand_images.py <domain>
 ```
 
-Writes the house logo mark (SVG, used in the header and as the SVG favicon), `logo.png` 512 (schema
-logo), `apple-touch-icon.png` 180, `favicon.ico` 32 and `og.png` 1200x630 with "{TRADE} IN" over
-"{CITY}, {ST}" in the palette. Rerun it after changing colors. Long trade names shrink to fit; use
-`--line1` and `--line2` to change the share text (letters, digits and , . ' - & only). Look at `og.png`
-with the Read tool before committing.
+Writes the logo mark: a badge with a roofline over the brand's initials, taken from `brand` without the
+state ("Cypress Roofing TX" gives CR, "Coppell Water Damage" gives CWD; set `"monogram"` in `site.json`
+to pick one to three letters yourself). It is used as an SVG in the header, next to the brand name as text
+(exactly `brand`, the same name as the schema), and as the SVG favicon. Also `logo.png` 512 (schema logo), `apple-touch-icon.png` 180, `favicon.ico` 32 and
+`og.png` 1200x630 with the badge over "{TRADE} IN" and "{CITY}, {ST}" in the palette. The initials must
+come from the brand name on the site, so rerun it whenever the brand or colors change. Long trade names
+shrink to fit; use `--line1` and `--line2` to change the share text (letters, digits and , . ' - & only).
+Look at `logo.png` and `og.png` with the Read tool before committing.
+
+The logo is the site's own mark. Never draw anything resembling a real company's logo, a trade
+association badge (no RCAT, BBB, GAF or Owens Corning look-alikes) or a certification seal.

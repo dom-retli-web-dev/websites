@@ -10,32 +10,51 @@ Most of this came from direct corrections, so treat the wording here as settled.
 - No em dashes or en dashes (use a comma, colon, parentheses or a new sentence). No exclamation marks.
 - No filler adjectives or stock phrases: premier, top-notch, seamless, unparalleled, world-class,
   cutting-edge, state-of-the-art, hassle-free, one-stop, trusted experts, look no further, second to none.
-- "We" means the referral service and only what it does: "We accept roofing requests from all over
-  Cypress", "we pass your request to…". Never "we repair", "our crew", "our technicians", "our work".
+- The site reads like a local business. "Call us", "Request your free estimate", "We serve Cypress and
+  nearby towns", "Contact us" are all fine, because the site really takes the call and the request.
+  "We" never does the work: never "we repair", "our crew", "our technicians", "our work", "we install".
 - The user twice rejected a hero sentence for sounding off, so keep the hero lead in the proven pattern
   (below) and don't get creative there.
 
-## Where and how the referral is mentioned
+## Looking like a local business, honestly
 
-Low-key, following the Livonia site. The user asked twice to tone it down. It appears in these places
-and nowhere else:
+The user wants each site to look as much like a real local business as possible. Everything that can be
+shown truthfully is shown; nothing that would make a visitor believe the site does the work is.
 
-1. **Homepage, "How your request works" section** (after the three steps), exactly this shape:
-   > {Brand} does not do the {trade} work itself. When you call or send the form, we pass your request
-   > to an independent local {pro} who covers your part of {region}. That contractor contacts you,
-   > gives you the estimate and does the work.
-2. **About page:** "We are a referral service. We are not a {trade} company, we do not have crews…
-   The contractor who contacts you is an independent business… We may be paid for the referral."
-3. **How Your Request Works page:** the full process and the payment disclosure.
-4. **Footer, every page** (written by `build.py`):
-   > {Brand} is a referral service. Your request goes to an independent local contractor, who…
-   > This is a service-area business. We do not operate a staffed office in {City}, {ST}.
-5. **Terms and privacy policy.**
+- **Do:** one brand name everywhere (the domain's words), the monogram logo, a working email at the
+  domain, the phone on every page, a service area page with an original map, "call us" voice, a photo set
+  that looks consistent (same light, same regional houses), clean About and How It Works pages.
+- **Don't:** invent reviews, licenses, years, addresses, founders, team members, author profiles or a
+  company history; use the same crew, truck or uniform across photos to suggest a staff; use AI-made
+  "company" photos; hide who gives the estimates and does the work in fine print.
+
+Why the line sits there: Google's helpful-content guidance says any deception makes a page untrustworthy
+to its ranking systems, and the rater guidelines rate a site with a hidden or deceptive purpose Lowest.
+The polish has no ranking downside; hiding the referral has a large one.
+
+## Where and how the referral is said
+
+Low-key and plain, following the Livonia site. The user asked twice to tone it down, so it is one
+sentence in each of these places and nowhere else (no "referral service" banners on service or town
+pages):
+
+1. **Homepage, "Getting your free estimate" section,** after the three steps:
+   > Your request goes to an independent local {pro} who covers your part of {region}.
+   > [See how it works](/how-your-request-works).
+2. **About page, first paragraph:** what the site does ("Call us or send one short request, and an
+   independent local {pro} who covers your area follows up, looks at the job and gives you a written
+   estimate. If you go ahead, that contractor does the work."). The page ends with "How this site is
+   paid": the contractors are independent businesses, and the site may be paid by the contractor or a
+   lead network, which never adds a fee for the homeowner.
+3. **How It Works page** (`/how-your-request-works`; the URL never changes): the steps, what it costs,
+   how the site is paid, what to do if something goes wrong.
+4. **Footer brand block, every page** (written by `build.py`):
+   > {Brand} connects homeowners with independent local {pros}, who give the estimates and do the work.
+5. **The estimate form's consent line** (below) and the **terms and privacy policy.**
 
 Never use: "Get connected", "not the {trade} company itself", "No. We are a referral service",
-"we are a referral service" as an opener on a service or town page, or a homepage FAQ about who does
-the work (the user had it removed). On the FAQ page the question is "Who gives the estimate and does the
-work?" with a soft two-sentence answer.
+"we are a referral service" as an opener anywhere, "We do not operate a staffed office", or a FAQ
+question about who does the work (the answer lives on About and How It Works).
 
 ## Proven fixed wording
 
@@ -44,8 +63,8 @@ work?" with a soft two-sentence answer.
 - **Hero points:** Free estimates / No obligation / Serving {City} and nearby towns.
 - **Hero eyebrow:** "{Trade} help for {City} homes".
 - **CTA band:** "Free estimate, no obligation."
-- **Sidebar card:** "Talk to a local {pro_short}. Describe the problem once. A contractor who covers
-  your ZIP follows up."
+- **Sidebar card:** "Talk to a local {pro_short}. Free estimates in {Town} and nearby towns. Call or send
+  a request and a local {pro_short} will follow up."
 - **Call lines:** "Call {phone} or send a request and a local {pro} will follow up."
 
 "Free estimate" is a promise on the renter's behalf. LeadSmart contractors normally give them; if a
@@ -59,6 +78,8 @@ renter doesn't, change `hero_points` and the CTA band.
 - Years in business, jobs completed, "family-owned", "satisfaction guaranteed", "#1", "best in {city}".
 - Prices, unless sourced (name the source and year in RESEARCH.md). Prefer cost factors.
 - An address, a fake office, or photos captioned as "our work" or "a recent job".
+- A founder, owner, team member or author profile, a "reviewed by" line, or a company history
+  ("started in 2009", "our story"). Google's helpful-content guidance names invented creator profiles.
 - Anything that offers to handle, negotiate or "maximize" an insurance claim.
 - Placeholder text: TODO, lorem, 555-01xx numbers at launch.
 
@@ -84,6 +105,16 @@ anything about advertising or lead referral for that trade. Then write only what
   specific notice.
 - No state license for roofing contractors (plumbing, electrical and HVAC are state-licensed; mold
   remediation over a size threshold needs a TDLR license, relevant to water damage).
+
+**States where the business look is off (check every new state):** some states make it a crime for
+anyone not licensed or registered to advertise as available to do contractor work. Florida (s. 489.127(1)(f))
+and Washington (RCW 18.27.100) are two; check California, New Jersey and the actual state before building.
+In those states use the fuller referral wording instead: the footer line becomes "{Brand} is a referral
+service. Your request goes to an independent local contractor, who gives you the estimate and does the
+work."; the homepage sentence becomes "{Brand} does not do the {trade} work itself. Your request goes to an
+independent local {pro} who covers your part of {region}."; and the copy never says "call us" about the
+work itself ("call {phone} to reach a local {pro}" instead). A takedown or an attorney general letter ends
+the site's rankings, so this wins over looks. Record the statute in `RESEARCH.md`.
 
 **Starting points elsewhere (verify before using):** Florida licenses roofing at the state level and
 restricts contractor incentives around roof insurance claims (s. 489.147). New Jersey requires home
