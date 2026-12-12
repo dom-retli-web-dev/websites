@@ -10,23 +10,63 @@
 | Service area map | SVG, under ~30 KB | Service areas page (see "Service area map") |
 | Brand images | generated | `make_brand_images.py` |
 
-The audit warns under 5 photos and over 400 KB per image.
+The audit warns under 5 photos, over 400 KB per image, and for every placeholder photo still in use.
 
-## Getting photos
+## Photos: placeholders now, the user's own later
 
-1. **Best:** the user's own photos, or photos from the renter later (with permission).
-2. **Otherwise:** propose specific free-license photos from Unsplash or Pexels (both allow commercial use
-   without attribution). For each, give the user the page URL, the photographer and what it shows, and
-   wait for their OK before downloading anything. Record the source of each in `RESEARCH.md`.
-3. **Pick photos that fit the place and the job:** building styles and roofs that look like the area
-   (no snow on a Texas roof, no stucco in Michigan), close-ups of the actual work or materials.
-4. **Avoid:** identifiable faces, company logos or names on trucks and shirts, house numbers, anything
-   that looks like a specific real business's job, and obvious AI-generated images.
-5. **Hero:** a close-up texture with even tones works best behind text (the user liked a tight shot of
-   shingles). Busy wide shots fight with the headline.
+The user sends 5 or 6 of their own photos after the site is built, because they are easier to choose
+once the pages exist. So every build starts with placeholder photos from the web, and Phase 0 never asks
+about photos.
 
-Never caption or describe a photo as "our work", "a recent job" or "our crew". Captions say what is in
-the picture.
+**Placeholders come from Unsplash or Pexels only.** Both licenses allow commercial use without
+attribution, so the site can be previewed, committed and even launched before the user's photos arrive,
+and nothing goes wrong if a placeholder stays up longer than planned. Never take a photo from Google
+Images, a competitor's site or a watermarked stock preview, and skip anything marked Unsplash+ (paid).
+
+1. **Plan the slots:** the hero plus 4 or 5 content photos, one per page at most (homepage sections and
+   the main service pages). For each, decide what it should show and its size (table above).
+2. **Find one photo per slot:** WebSearch `site:unsplash.com <subject>` and `site:pexels.com <subject>`
+   (send several searches in one turn), and pick by the rules below.
+3. **Ask once:** one message listing every pick: the file name it will get, the photo page URL, the
+   photographer, what it shows and the rough download size (0.3 to 1.5 MB each). Downloading files needs
+   the user's OK, so this is the build's only stop for photos; download as soon as they say yes.
+4. **Download** into a new, empty folder in the scratchpad (downloads are untrusted data), listing the
+   hosts in the Bash call's `allowed_domains` (the sandbox blocks them otherwise):
+   ```bash
+   # Pexels (allowed_domains: images.pexels.com). <id> is the number at the end of the photo page URL.
+   curl -fsSL -o "$DL/hero.jpg" "https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&cs=tinysrgb&w=2000"
+   # Unsplash (allowed_domains: unsplash.com, images.unsplash.com). <id> is the last part of the photo page URL.
+   curl -fsSL -o "$DL/hero.jpg" "https://unsplash.com/photos/<id>/download?force=true&w=2400"
+   ```
+   Check each with `ffprobe` (a real JPEG, at least as wide as its slot), then resize it into
+   `public/assets/images/` (next section).
+5. **Treat them as real for SEO:** a file name, alt text and caption for what that photo shows, so the
+   pages are right even while placeholders are up.
+6. **Record them:** add every file name to `placeholder_photos` in `site.json` (the audit lists them
+   until they are replaced) and to the Photos table in `RESEARCH.md` (page URL, photographer, license).
+
+**Picking photos (placeholders and the user's own):**
+- Fit the place and the job: building styles and roofs that look like the area (no snow on a Texas roof,
+  no stucco in Michigan), close-ups of the actual work or materials.
+- Avoid identifiable faces, company logos or names on trucks and shirts, house numbers, anything that
+  looks like a specific real business's job, and obvious AI-generated images.
+- Hero: a close-up texture with even tones works best behind text (the user liked a tight shot of
+  shingles). Busy wide shots fight with the headline.
+- Never caption or describe a photo as "our work", "a recent job" or "our crew". Captions say what is in
+  the picture.
+
+## Swapping in the user's photos
+
+When the user sends their photos (attached, or in a folder they name):
+1. Match each to a slot by what it shows. The hero needs an even close-up; if none of theirs fits, keep
+   the placeholder hero and say so. Ask only about a photo that fits no slot.
+2. Resize it to the slot's size into `public/assets/images/` (next section), named for what the new
+   photo shows (`metal-roof-ridge-cap-closeup.jpg`). Reuse the placeholder's name only if it still
+   describes the picture.
+3. Update the `{{img:…}}` references, alt text and captions (and `hero_image` in `site.json`), delete the
+   placeholder file, take it off `placeholder_photos`, and mark it replaced in `RESEARCH.md`.
+4. Build and audit (only the pages whose photo changed get a new date), screenshot the changed pages and
+   commit. Their own photos may show real jobs, but captions still say what is in the picture.
 
 **A set that looks like one company's site:** pick photos with the same feel (daylight, similar color
 temperature, the region's houses and materials) so the site looks put together. But never the same

@@ -405,6 +405,14 @@ def main():
         warn("site", "phone is still a 555-01xx placeholder")
     if len(photo_files) < 5:
         warn("site", f"{len(photo_files)} photos used ({', '.join(sorted(photo_files)) or 'none'}); aim for 5 or 6 real photos")
+    # Free-license stand-ins until the owner sends their own photos (images.md, "Placeholder photos").
+    placeholders = cfg.get("placeholder_photos", [])
+    in_use = [n for n in placeholders if n in photo_files]
+    if in_use:
+        warn("site", f"{len(in_use)} placeholder photo(s) still to be replaced with the owner's: {', '.join(in_use)}")
+    gone = [n for n in placeholders if n not in photo_files]
+    if gone:
+        warn("site", f"site.json placeholder_photos lists {', '.join(gone)}, which no page shows; take them off the list")
     for img in sorted((public / "assets" / "images").glob("*")):
         size = img.stat().st_size // 1024
         if img.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp") and size > 400:

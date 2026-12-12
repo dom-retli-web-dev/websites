@@ -4,7 +4,8 @@
 
 - [ ] `python3 tools/site-kit/audit.py <domain>` says PASS, and you have read every warning.
 - [ ] Screenshots checked at desktop and mobile (homepage, one service page, one town page).
-- [ ] Photo licenses confirmed with the user and listed in `RESEARCH.md`.
+- [ ] Every photo is either the user's own or an Unsplash or Pexels placeholder listed in `RESEARCH.md`
+      and in `placeholder_photos`. Launching on placeholders is fine; the user swaps them in later.
 - [ ] `form_endpoint` is set in `site.json`. Without it the build writes no `wrangler.jsonc` and the
       deploy workflow skips the folder. (The user creates a new form at formspree.io for each site and
       sends the `https://formspree.io/f/…` address.)

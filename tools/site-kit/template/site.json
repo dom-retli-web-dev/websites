@@ -23,6 +23,7 @@
   "same_as": [],
 
   "hero_image": null,
+  "placeholder_photos": [],
   "hero_eyebrow": "{{trade_title}} help for {{city}} homes",
   "hero_points": ["Free estimates", "No obligation", "Serving {{city}} and nearby towns"],
   "form_message_label": "TODO What is going on? (e.g. What is going on with the roof?)",

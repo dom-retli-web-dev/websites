@@ -45,6 +45,15 @@ page's fingerprint and date in `page-dates.json`: commit it with the site, and n
 3. Call tracking: `tracking_script` in `site.json` (WhatConverts script src).
 4. Build, audit, commit on `main`, push. Then the once-per-domain checklist in the repo README.
 
+## Photos
+
+Files listed under `placeholder_photos` in `site.json` are free-license stand-ins (Unsplash or Pexels;
+sources in `RESEARCH.md`) until the owner's own photos replace them. To swap them, give Claude the new
+photos: each one is matched to a slot, resized to that slot (hero 1600 px wide, the others 1200 x 800),
+renamed for what it shows, given new alt text and a caption, and the placeholder file is deleted and taken
+off `placeholder_photos`. Captions say what is in the photo, never "our work". The audit lists the
+placeholders still in use.
+
 ## Keyword map (one page per search intent; do not add pages that compete)
 
 | Page | Owns |
@@ -84,6 +93,12 @@ here with its source, so it can be rechecked. Recheck everything once a year. La
 | Fact | Where used | Source | Checked |
 | --- | --- | --- | --- |
 | TODO | TODO | TODO URL | TODO |
+
+## Photos
+
+| File | Page and slot | Source page | Photographer | License | Status |
+| --- | --- | --- | --- | --- | --- |
+| TODO | TODO | TODO URL | TODO | Unsplash / Pexels license | placeholder |
 """
 
 
@@ -109,7 +124,7 @@ def create(domain, dest):
     print(f"  1. Fill in {domain}/site.json (services, areas, guides, words, colors).")
     print(f"  2. python3 tools/site-kit/new_site.py {domain} --stubs")
     print(f"  3. python3 tools/site-kit/make_brand_images.py {domain}")
-    print("  4. Write the content, add photos, then build and audit.")
+    print("  4. Write the content, add placeholder photos, then build and audit.")
     print("  Preview: add this to .claude/launch.json configurations (pick a free port):")
     print(json.dumps({"name": domain.split(".")[0], "runtimeExecutable": "python3",
                       "runtimeArgs": [".claude/serve-static.py", f"{domain}/public", "8794"], "port": 8794}))

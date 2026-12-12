@@ -1,6 +1,6 @@
 ---
 name: new-local-site
-description: Build a complete, SEO-first rank-and-rent local lead-gen website (roofing, plumbing, water damage, basement waterproofing, gutters, bathroom remodel, sewer line, any home-service trade) in the websites repo, from domain to a deploy-ready commit on main, using tools/site-kit. Use this whenever the user wants a new site or domain set up, says "next site", "build a site for roofing in Katy", "set up coppellwaterdamage.com", "rank and rent", "microsite", "lead gen site", "job + town site", or wants another site like Cypress, Livonia or Akron, even if they never say "skill" or "site kit". Also use it to rebuild an older hand-made site onto the kit.
+description: Build a complete, SEO-first rank-and-rent local lead-gen website (roofing, plumbing, water damage, basement waterproofing, gutters, bathroom remodel, sewer line, any home-service trade) in the websites repo, from domain to a deploy-ready commit on main, using tools/site-kit. Use this whenever the user wants a new site or domain set up, says "next site", "build a site for roofing in Katy", "set up coppellwaterdamage.com", "rank and rent", "microsite", "lead gen site", "job + town site", or wants another site like Cypress, Livonia or Akron, even if they never say "skill" or "site kit". Also use it to rebuild an older hand-made site onto the kit, and when the user sends photos to replace a site's placeholder photos.
 ---
 
 # New local site
@@ -55,7 +55,8 @@ References (read each when its phase starts; they hold the detail and the reason
   what Google penalizes, off-page and measurement.
 - `references/page-blueprints.md`: section-by-section plan and word targets for every page type.
 - `references/copy-and-compliance.md`: voice, the exact referral wording, banned phrases, legal checks.
-- `references/images.md`: finding photos, licensing, resizing with ffmpeg, alt text, diagrams, brand images.
+- `references/images.md`: placeholder photos and swapping in the user's, resizing with ffmpeg, alt text,
+  diagrams, the service area map, brand images.
 - `references/launch-and-handover.md`: pre-push checklist, going live, Search Console, renting it out.
 
 ## Phase 0: Inputs
@@ -70,9 +71,10 @@ still missing:
    `<local area code>-555-01xx` placeholder and keep going; the build and audit flag it.
 4. **Formspree form ID.** Each site gets its own form. Without it the build writes no `wrangler.jsonc`,
    so the site cannot deploy. It can come later; build everything else first.
-5. **Photos.** Whether they have 5 or 6 photos, or want you to propose free-license ones.
 
-Do not ask about brand name, colors, services, towns, page list or wording. Those are yours.
+Do not ask about brand name, colors, services, towns, page list, wording or photos. Those are yours.
+The user sends their own 5 or 6 photos after the site is built; until then it uses free-license
+placeholders (Phase 4).
 
 ## Phase 1: Research (before writing anything)
 
@@ -151,11 +153,15 @@ What matters most:
 
 ## Phase 4: Images
 
-Read `references/images.md`. Five or six real photos, named for what they show, resized with ffmpeg to
-1600px (hero) or 1200px wide, with alt text describing the picture and captions that never imply the
-site did the work, chosen so the set looks like one company's (same feel, regional houses, no repeated
-crew or truck). Add one or two original diagrams drawn as SVG (unique images help rankings and
-explain things better than stock), and the service area map for the service areas page. Confirm the license of every photo with the user before committing.
+Read `references/images.md`. Five or six placeholder photos from Unsplash or Pexels (free for
+commercial use, so the site can launch on them), one per slot, chosen so the set looks like one
+company's (same feel, regional houses, no repeated crew or truck). Send the user one message listing
+every pick and download after their OK: that is the build's only stop for photos. Resize with ffmpeg to
+1600px (hero) or 1200x800, name each for what it shows, write alt text and captions that never imply the
+site did the work, and list every file in `placeholder_photos` in `site.json` and in `RESEARCH.md`. The
+user replaces them later ("Swapping in the user's photos" in `images.md`). Add one or two original
+diagrams drawn as SVG (unique images help rankings and explain things better than stock), and the
+service area map for the service areas page.
 
 ## Phase 5: Build, audit, preview
 
@@ -190,9 +196,11 @@ End the commit message with the attribution lines your instructions give. Then t
 plain words:
 1. What you built: page count, the services and towns, brand and colors, audit result.
 2. Choices you made that they might want to change (brand name, towns, palette).
-3. What is still needed before it can go live (phone, Formspree, photo licenses), each with how to do it.
-4. The push command.
-5. After it is live: the checklist in `references/launch-and-handover.md` (Search Console Domain
+3. What is still needed before it can go live (phone, Formspree), each with how to do it.
+4. The photo slots to replace: for each placeholder, the page, what it shows now and the size it needs,
+   so the user knows which 5 or 6 photos to send. The site can go live before they arrive.
+5. The push command.
+6. After it is live: the checklist in `references/launch-and-handover.md` (Search Console Domain
    property and sitemap, Bing import, Crawler Hints, DMARC, WhatConverts, no indexers).
 
 ## Rules that never bend, and why
@@ -230,7 +238,8 @@ plain words:
 ## Editing an existing kit site later
 
 Read that site's `EDIT_WITH_AI.md`. Edit `content/` or `site.json`, never `public/*.html`, then build
-and audit. Keep the phone format the site already uses. Every build updates the sitemap date of each page
+and audit. When the user sends photos for a site, follow "Swapping in the user's photos" in
+`references/images.md`. Keep the phone format the site already uses. Every build updates the sitemap date of each page
 whose built output changed (see the sitemap rule above), so build before committing and commit
 `public/` and `page-dates.json` together with the edit.
 
