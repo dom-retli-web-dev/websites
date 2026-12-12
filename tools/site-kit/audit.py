@@ -34,6 +34,9 @@ FILLER = [r"\bpremier\b", r"\btop[- ]notch\b", r"\bseamless(ly)?\b", r"\bunparal
 # First-person credentials the referral site cannot back up ("we are licensed", "our certified installers").
 CLAIMS = [r"\b(we|we're|we are|our)\b[^.]{0,40}\b(licensed|insured|bonded|certified|guarantee[ds]?)\b",
           r"\blicensed,? (bonded,? )?(and|&) insured\b", r"\bfully (licensed|insured|bonded)\b"]
+# Call-hours promises. True only when the pay-per-call network answers 24/7 (site.json calls_24_7).
+HOURS_CLAIM = (r"24/7|24 hours a day, 7 days|\b(call|calls|answer\w*|available|open|reach)\b[^.]{0,30}"
+               r"\b(24 hours|around the clock|day or night|nights and weekends)")
 UTILITY = {"privacy-policy", "terms", "accessibility", "contact", "404", "thank-you", "estimate"}
 REFERRAL_OK = {"about", "how-your-request-works", "terms", "privacy-policy", "faq"}
 
@@ -354,6 +357,12 @@ def main():
         prices = [main_text[max(0, m.start() - 30):m.end() + 20] for m in re.finditer(r"\$\s?\d", main_text)]
         if prices:
             warn(slug, f"{len(prices)} dollar figure(s); each must be sourced (law, example math), never an invented price. First: ...{prices[0]}...")
+        if not cfg.get("calls_24_7"):
+            m = re.search(HOURS_CLAIM, visible, re.I)
+            if m:
+                err(slug, f"claims round-the-clock calls: ...{visible[max(0, m.start() - 40):m.end() + 30]}... "
+                          "Only when the network's call hours are 24/7 (then set calls_24_7 in site.json); "
+                          "for drying equipment say 'around the clock'")
         if slug not in REFERRAL_OK and re.search(r"\breferral service\b", main_text, re.I):
             warn(slug, "says 'referral service' in the page body; keep it low-key (footer, About, How it works)")
         footer = p.words("footer").lower()

@@ -55,7 +55,8 @@ operate a staffed office", or a FAQ question about who does the work.
 
 - **Hero lead:** "{Two or three symptoms or jobs}? Tell us what is going on, and a local {pro} will
   follow up with a free estimate."
-- **Hero points:** Free estimates / No obligation / Serving {City} and nearby towns.
+- **Trust strip** (`trust_badges`, the four badges under the homepage hero): Free estimates / No
+  obligation / Local to {City} / Call or send a request. See "Trust strip" below.
 - **Hero eyebrow:** "{Trade} help for {City} homes".
 - **CTA band:** "Free estimate, no obligation."
 - **Sidebar card:** "Talk to a local {pro_short}. Free estimates in {Town} and nearby towns. Call or send
@@ -63,11 +64,33 @@ operate a staffed office", or a FAQ question about who does the work.
 - **Call lines:** "Call {phone} or send a request and a local {pro} will follow up."
 
 "Free estimate" is a promise on the renter's behalf. LeadSmart contractors normally give them; if a
-renter doesn't, change `hero_points` and the CTA band.
+renter doesn't, change `trust_badges` and the CTA band.
+
+## Trust strip
+
+The homepage shows four icon badges over the bottom edge of the hero. They do the job the fake "BBB /
+Google / Angi" badges do on competitors' sites (they make a caller feel safe), using only claims that
+are true for every call. Each badge in `site.json` `trust_badges` is `[icon, title, detail]`; icons are
+`estimate`, `check`, `pin`, `clock`, `phone`, `home` and `drop`. Keep exactly four, titles under about
+24 characters and details under about 40, so they fit two lines on a phone.
+
+- The first three stay as the template has them: Free estimates, No obligation, Local to {City}.
+- The fourth defaults to "Call or send a request / A local {pro_short} follows up". Swap it for
+  `["clock", "Calls answered 24/7", "Nights and weekends too"]` only when the pay-per-call network's
+  offer terms say calls are answered 24/7; then set `"calls_24_7": true`. The audit fails any page that
+  promises 24/7 or day-or-night calls without that setting, because a homeowner with a flooded floor at
+  2 a.m. who reaches nobody has been misled.
+- For urgent trades without 24/7 calls, a sourced urgency fact works as the fourth badge, e.g. water
+  damage: `["clock", "Call early", "Mold can start in 24 to 48 hours"]` (EPA; note it in RESEARCH.md).
+- Never a third-party name or logo (BBB, Google, Angi, HomeAdvisor, Yelp, a trade body), a rating, a
+  review count, "licensed", "insured", "certified" or "guaranteed". The site holds none of those, and
+  the FTC treats fake badges and reviews as deceptive, per violation.
 
 ## Never write (the audit enforces most of this)
 
-- Reviews, testimonials, star ratings, "5-star", "A+ rated", review counts.
+- Reviews, testimonials, star ratings, "5-star", "A+ rated", review counts, or badges and logos of
+  review sites and trade bodies (BBB, Google, Angi, HomeAdvisor, Yelp).
+- "24/7", "day or night" or "nights and weekends" for calls, unless `calls_24_7` is true (see Trust strip).
 - Licenses, insurance, bonding, certifications or awards claimed for the site or "our" contractors.
   Advice is fine: "Ask for proof of liability insurance."
 - Years in business, jobs completed, "family-owned", "satisfaction guaranteed", "#1", "best in {city}".

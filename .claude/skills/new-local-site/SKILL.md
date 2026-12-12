@@ -121,6 +121,10 @@ Fill in `<domain>/site.json`:
 - **Colors:** pick a palette from `references/images.md` that differs from the other sites
   (the audit checks contrast).
 - **`hero_image`:** `{"file": "...", "width": 1600, "height": 1067}` once the hero photo exists.
+- **`trust_badges`:** the four icon badges under the homepage hero, true claims only (rules in
+  `references/copy-and-compliance.md`, "Trust strip"). Keep the template's four unless the user has told
+  you the pay-per-call network answers calls 24/7; only then use the 24/7 badge and set
+  `"calls_24_7": true`. Don't ask about it; offer it in the hand-off.
 
 Then:
 
@@ -195,7 +199,8 @@ git add <domain> README.md && git commit -m "Add the <job> <town> site"
 End the commit message with the attribution lines your instructions give. Then tell the user, in
 plain words:
 1. What you built: page count, the services and towns, brand and colors, audit result.
-2. Choices you made that they might want to change (brand name, towns, palette).
+2. Choices you made that they might want to change (brand name, towns, palette). If the fourth trust
+   badge is not the 24/7 one, say it can be once they confirm the network answers calls 24/7.
 3. What is still needed before it can go live (phone, Formspree), each with how to do it.
 4. The photo slots to replace: for each placeholder, the page, what it shows now and the size it needs,
    so the user knows which 5 or 6 photos to send. The site can go live before they arrive.
@@ -206,7 +211,9 @@ plain words:
 ## Rules that never bend, and why
 
 - **No invented facts or social proof.** The FTC's rule on fake reviews and testimonials (16 CFR 465)
-  carries civil penalties, Google's spam policies demote it, and a renter inherits the risk.
+  carries civil penalties, Google's spam policies demote it, and a renter inherits the risk. That
+  includes BBB, Google, Angi or HomeAdvisor badges, even when competing sites show them: the trust strip
+  gets the same effect from true claims.
 - **The site never claims to do the work.** It looks like a local business but is a referral service.
   "Our crew", "our technicians", "we install" misrepresent it, and in some states imply unlicensed
   contracting. The independent contractors stay mentioned in the footer small print, at the end of About

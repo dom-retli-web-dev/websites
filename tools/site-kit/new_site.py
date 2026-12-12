@@ -71,7 +71,10 @@ No town page for the main city: the homepage is that page.
   it does the work ("our crew", "our technicians", "we repair"), and never lead with "we are a referral
   service" anywhere else.
 - Never invent reviews, ratings, licenses, awards, years in business, job counts, prices, an address, a
-  founder or team member, or a company history.
+  founder or team member, or a company history. No BBB, Google, Angi or HomeAdvisor badges.
+- The homepage trust strip (`trust_badges` in site.json) holds four true claims. "Calls answered 24/7"
+  (or "day or night") goes there or anywhere else only if the call network really answers 24/7; then set
+  `"calls_24_7": true`, or the audit fails.
 - Plain, short sentences. No em dashes, no exclamation marks, no filler adjectives.
 - A town page needs true facts about that town. No find-and-replace pages.
 - Every fact with a date, a law or a number is in RESEARCH.md with its source. Recheck them once a year.

@@ -19,7 +19,9 @@ The homepage owns "<job> <main town>", so it is the deepest page. Template secti
    - Lead in the Livonia pattern: "{Two or three symptoms}? Tell us what is going on, and a local {pro}
      will follow up with a free estimate." Example: "Leaks, storm damage or an aging roof? Tell us
      what is going on, and a local roofing contractor will follow up with a free estimate."
-   - Call button, estimate button, points: Free estimates / No obligation / Serving {City} and nearby towns.
+   - Call button and estimate button. Under the hero, overlapping its bottom edge, the trust strip: four
+     icon badges from `site.json` `trust_badges` (Free estimates / No obligation / Local to {City} /
+     Call or send a request), 2 by 2 on phones.
    - Real close-up photo behind a gradient (set `hero_image`). The user rejected a hero whose overlay
      stopped short; the CSS gives even 96px padding, so don't add a fixed height.
 2. **Services grid:** one card per service with one concrete sentence and an anchor like "Roof repair in Cypress".
