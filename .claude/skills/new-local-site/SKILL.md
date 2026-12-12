@@ -197,10 +197,22 @@ plain words:
   the copy read as generated.
 - **State-law limits on what the site may offer** (for example in Texas: no help with insurance claims
   beyond documentation, and a deductible may only be mentioned as illegal to waive).
+- **Sitemap dates always follow real changes.** Whenever a page changes, its `<lastmod>` in
+  `sitemap.xml` (and its schema `dateModified`) must move to that day, and pages that did not change keep
+  their dates. Google uses `lastmod` to decide what to recrawl, but only trusts it on sites where it is
+  consistently accurate, so stale dates and blanket bumps both cost you. On kit sites the build handles
+  it: rebuild after every change, whatever file it was in (content, `site.json`, `build.py`), and commit
+  `page-dates.json` with the site; never edit `sitemap.xml` by hand. On hand-built sites (Livonia,
+  Akron, Rocco), set the `<lastmod>` of every page you changed to today in the same commit, and leave the
+  rest. The audit fails on a stale date either way.
 - **Every page answers one search intent and passes the audit.**
 
 ## Editing an existing kit site later
 
 Read that site's `EDIT_WITH_AI.md`. Edit `content/` or `site.json`, never `public/*.html`, then build
-and audit. Keep the phone format the site already uses. Dates in the sitemap come from git, so commit
-content edits separately from unrelated changes.
+and audit. Keep the phone format the site already uses. Every build updates the sitemap date of each page
+whose built output changed (see the sitemap rule above), so build before committing and commit
+`public/` and `page-dates.json` together with the edit.
+
+Editing a hand-built site (no `build.py`): change the page files in `public/`, then update those pages'
+`<lastmod>` in `public/sitemap.xml` to today, and run the audit on the folder to confirm no date is stale.

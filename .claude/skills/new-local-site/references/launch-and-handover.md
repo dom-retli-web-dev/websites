@@ -64,4 +64,4 @@
 ## Yearly
 
 Recheck every fact in `RESEARCH.md` (laws, permit rules, statistics), update pages where something
-changed, commit real updates (the sitemap dates follow git), and rerun the audit.
+changed, rebuild (the sitemap dates of the changed pages move to that day), commit, and rerun the audit.

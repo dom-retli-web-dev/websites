@@ -69,7 +69,7 @@ def git(*args):
 
 def last_changed(file):
     """When this content file last changed: today if it has uncommitted edits, else its last commit date.
-    Feeds the sitemap lastmod, schema dateModified and the guides' "Updated" line."""
+    Only used to start page-dates.json on the first build that keeps dates (see dated())."""
     today = datetime.date.today().isoformat()
     try:
         if git("status", "--porcelain", "--", str(file)):
@@ -86,9 +86,16 @@ def load_pages():
         meta = dict(line.split(": ", 1) for line in head.strip().splitlines())
         meta["slug"] = file.stem
         meta["body"] = body.strip()
-        meta.setdefault("updated", last_changed(file))  # an "updated:" line in the file overrides git
+        if "updated" in meta:
+            meta["pinned"] = meta["updated"]  # an "updated:" line overrides the automatic date
+        meta["updated"] = PLACEHOLDER  # the real date is set after rendering, see dated()
         pages[file.stem] = meta
     return pages
+
+
+def human_date(iso):
+    d = datetime.date.fromisoformat(iso)
+    return f"{d:%B} {d.day}, {d.year}"
 
 
 def url_path(slug):
@@ -222,7 +229,7 @@ def schema(page, trail):
     if kind == "guide":
         graph.append({"@type": "Article", "@id": f"{url}#article", "headline": page["h1"],
                       "description": page["desc"], "datePublished": page.get("published", page["updated"]),
-                      "dateModified": max(page.get("published", ""), page["updated"]), "mainEntityOfPage": {"@id": webpage["@id"]},
+                      "dateModified": page["updated"], "mainEntityOfPage": {"@id": webpage["@id"]},
                       "author": {"@id": org["@id"]}, "publisher": {"@id": org["@id"]},
                       "image": f"{SITE}/assets/images/og.png"})
     data = json.dumps({"@context": "https://schema.org", "@graph": graph}, separators=(",", ":"))
@@ -356,13 +363,58 @@ def write_support_files(pages):
 """)
 
 
+# ---------------------------------------------------------------- page dates
+DATES_FILE = ROOT / "page-dates.json"
+PLACEHOLDER = "1901-01-01"  # pages are rendered with this date, then given their real one
+NOT_CONTENT = [
+    re.compile(r"\?v=[0-9a-f]+"),                          # asset cache-busting hashes
+    re.compile(r"<!-- HEAD_SCRIPTS -->.*?</head>", re.S),  # tracking scripts
+    re.compile(r"&copy; \d{4}"),                           # the copyright year
+]
+
+
+def dated(pages, rendered):
+    """Sets each page's date (sitemap lastmod, schema dateModified, "Updated" lines) to the day what the
+    built page says last changed: its words, links, schema, phone number, menus. Asset hashes, tracking
+    scripts and the copyright year don't count. Each page's fingerprint and date are kept in
+    page-dates.json, which is committed with the site. An "updated: YYYY-MM-DD" front matter line wins."""
+    try:
+        known = json.loads(DATES_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        known = {}
+    today = datetime.date.today().isoformat()
+    record, out = {}, {}
+    for slug, text in rendered.items():
+        page = pages[slug]
+        plain = text
+        for pattern in NOT_CONTENT:
+            plain = pattern.sub("", plain)
+        mark = hashlib.sha256(plain.encode("utf-8")).hexdigest()[:16]
+        old = known.get(slug)
+        if page.get("pinned"):
+            date = page["pinned"]
+        elif old and old["fingerprint"] == mark:
+            date = old["date"]
+        elif not known:
+            date = last_changed(CONTENT / f"{slug}.html")  # first build that keeps dates: start from git
+        else:
+            date = today
+        date = max(date, page.get("published", date))
+        page["updated"] = date
+        record[slug] = {"date": date, "fingerprint": mark}
+        out[slug] = text.replace(PLACEHOLDER, date).replace(human_date(PLACEHOLDER), human_date(date))
+    DATES_FILE.write_text(json.dumps(record, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    return out
+
+
 def main():
     pages = load_pages()
     # Home first in the sitemap, then services, areas, guides, the rest.
     order = {"home": 0, "service": 1, "area": 2, "guide": 3, "page": 4}
     pages = dict(sorted(pages.items(), key=lambda kv: (order[kv[1].get("kind", "page")], kv[0])))
-    for slug, page in pages.items():
-        (PUBLIC / f"{slug}.html").write_text(render(page, pages), encoding="utf-8")
+    out = dated(pages, {slug: render(page, pages) for slug, page in pages.items()})
+    for slug, text in out.items():
+        (PUBLIC / f"{slug}.html").write_text(text, encoding="utf-8")
     write_support_files(pages)
     print(f"Built {len(pages)} pages into {PUBLIC}")
     if not LIVE:

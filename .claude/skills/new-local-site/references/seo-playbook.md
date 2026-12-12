@@ -93,8 +93,9 @@ without a redirect.
 - **Prices:** never invent. Use cost factors, or a sourced range with its source and year.
 - **E-E-A-T for a referral site:** you cannot claim experience you don't have, so earn trust through
   accuracy, sources, clear disclosure, an About page that says plainly what the site is, and updated dates.
-- **Freshness:** dates come from git per page. Recheck facts yearly and commit real updates; never bump
-  dates without changing anything.
+- **Freshness:** each page's sitemap `lastmod`, schema `dateModified` and "Updated" line move to the day
+  the page itself changed (the build tracks this in `page-dates.json`). Recheck facts yearly and commit
+  real updates; never bump dates without changing anything, and never leave a changed page on an old date.
 
 ## 5. Internal linking
 
@@ -127,7 +128,9 @@ Never add:
 
 - Canonical on every page, absolute HTTPS, no trailing-slash duplicates (`auto-trailing-slash`).
 - `www.` and `http://` redirect to the bare HTTPS domain (repo-level redirect Worker and Always Use HTTPS).
-- `sitemap.xml` with every indexable page and per-page `lastmod` from git; `robots.txt` points to it.
+- `sitemap.xml` with every indexable page and a per-page `lastmod` that moves only when that page's
+  words, links, schema, phone or menus change (not for stylesheet versions, tracking scripts or the
+  copyright year); `robots.txt` points to it. The audit fails if a date falls behind a change.
 - `noindex, follow` on thank-you and 404; 404 served with a real 404 status.
 - Open Graph and Twitter tags with a 1200x630 share image.
 - No web fonts (system font stack), one small CSS file, one tiny script, hashed asset URLs cached for a

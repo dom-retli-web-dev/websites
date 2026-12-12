@@ -85,7 +85,7 @@ def git(*args):
 
 def last_changed(file):
     """Today if the file has uncommitted edits, else the date of the last commit that changed it.
-    Feeds the sitemap lastmod, schema dateModified, guide "Updated" lines and {{updated}}."""
+    Only used to start page-dates.json on the first build that keeps dates (see dated())."""
     today = datetime.date.today().isoformat()
     try:
         if git("status", "--porcelain", "--", str(file)):
@@ -124,7 +124,9 @@ def load_pages():
             raise BuildError(f"content/{file.name}: kind must be one of {', '.join(ORDER)}")
         meta["slug"] = file.stem
         meta["body"] = body.strip()
-        meta.setdefault("updated", last_changed(file))  # an "updated:" line overrides git
+        if "updated" in meta:
+            meta["pinned"] = meta["updated"]  # an "updated:" line overrides the automatic date
+        meta["updated"] = PLACEHOLDER  # the real date is set after rendering, see dated()
         pages[file.stem] = meta
     return pages
 
@@ -306,7 +308,7 @@ def schema(page, trail):
         published = page.get("published", page["updated"])
         graph.append({"@type": "Article", "@id": f"{url}#article", "headline": page["h1"],
                       "description": page["desc"], "datePublished": published,
-                      "dateModified": max(published, page["updated"]),
+                      "dateModified": page["updated"],
                       "mainEntityOfPage": {"@id": webpage["@id"]},
                       "author": {"@id": org["@id"]}, "publisher": {"@id": org["@id"]},
                       "image": f"{SITE}/assets/images/og.png"})
@@ -457,6 +459,50 @@ def write_support_files(pages):
 """)
 
 
+# ---------------------------------------------------------------- page dates
+DATES_FILE = ROOT / "page-dates.json"
+PLACEHOLDER = "1901-01-01"  # pages are rendered with this date, then given their real one
+NOT_CONTENT = [
+    re.compile(r"\?v=[0-9a-f]+"),                          # asset cache-busting hashes
+    re.compile(r"<!-- HEAD_SCRIPTS -->.*?</head>", re.S),  # tracking scripts
+    re.compile(r"&copy; \d{4}"),                           # the copyright year
+]
+
+
+def dated(pages, rendered):
+    """Sets each page's date (sitemap lastmod, schema dateModified, "Updated" lines) to the day what the
+    built page says last changed: its words, links, schema, phone number, menus. Asset hashes, tracking
+    scripts and the copyright year don't count. Each page's fingerprint and date are kept in
+    page-dates.json, which is committed with the site. An "updated: YYYY-MM-DD" front matter line wins."""
+    try:
+        known = json.loads(DATES_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        known = {}
+    today = datetime.date.today().isoformat()
+    record, out = {}, {}
+    for slug, text in rendered.items():
+        page = pages[slug]
+        plain = text
+        for pattern in NOT_CONTENT:
+            plain = pattern.sub("", plain)
+        mark = hashlib.sha256(plain.encode("utf-8")).hexdigest()[:16]
+        old = known.get(slug)
+        if page.get("pinned"):
+            date = page["pinned"]
+        elif old and old["fingerprint"] == mark:
+            date = old["date"]
+        elif not known:
+            date = last_changed(CONTENT / f"{slug}.html")  # first build that keeps dates: start from git
+        else:
+            date = today
+        date = max(date, page.get("published", date))
+        page["updated"] = date
+        record[slug] = {"date": date, "fingerprint": mark}
+        out[slug] = text.replace(PLACEHOLDER, date).replace(nice_date(PLACEHOLDER), nice_date(date))
+    DATES_FILE.write_text(json.dumps(record, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    return out
+
+
 def main():
     try:
         pages = load_pages()
@@ -466,6 +512,7 @@ def main():
         out = {slug: render(page, pages) for slug, page in pages.items()}
     except BuildError as err:
         sys.exit(f"Build stopped: {err}")
+    out = dated(pages, out)
     for old in PUBLIC.glob("*.html"):
         if old.stem not in out:
             old.unlink()  # a page removed from content/ disappears from the site too

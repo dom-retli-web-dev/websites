@@ -7,8 +7,10 @@ Reads <site>/public (and <site>/content and <site>/site.json when they exist). P
 launch), WARNINGS (fix unless there is a good reason) and a page table. Exit code 1 if there are errors.
 """
 import argparse
+import datetime
 import json
 import re
+import subprocess
 import sys
 from collections import defaultdict
 from html.parser import HTMLParser
@@ -131,6 +133,22 @@ def contrast(a, b):
 def shingles(text, n=5):
     w = re.findall(r"[a-z0-9']+", text.lower())
     return {" ".join(w[i:i + n]) for i in range(max(0, len(w) - n + 1))}
+
+
+def last_changed(path):
+    """Date a file last changed: today if it has uncommitted edits, else its last commit date.
+    None when git can't say (not a repo, never committed and not on disk)."""
+    def git(*args):
+        r = subprocess.run(["git", "-C", str(path.parent), *args], capture_output=True, text=True)
+        return r.stdout.strip() if r.returncode == 0 else None
+    if not path.exists():
+        return None
+    status = git("status", "--porcelain", "--", path.name)
+    if status is None:
+        return None
+    if status:
+        return datetime.date.today().isoformat()
+    return git("log", "-1", "--format=%cs", "--", path.name) or None
 
 
 def front_matter(content_dir):
@@ -393,8 +411,33 @@ def main():
             err("sitemap.xml", f"indexable page missing: {u}")
         for u in sorted(set(locs) - want):
             err("sitemap.xml", f"lists a page that is missing or noindex: {u}")
-        if len(set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm))) == 1 and len(locs) > 10:
-            warn("sitemap.xml", "every lastmod is the same date; fine on launch day, should vary after edits")
+        # Every lastmod must match the day that page last changed: never stale, never bumped without a change.
+        kit_site = (site / "content").is_dir()
+        try:
+            recorded = json.loads((site / "page-dates.json").read_text())
+        except (OSError, ValueError):
+            recorded = None
+        for loc, lastmod in re.findall(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", sm):
+            slug, lastmod = loc[len(base):].strip("/") or "index", lastmod[:10]
+            if kit_site:
+                # build.py dates pages by what the built page says (page-dates.json). A content edit
+                # after that date means the site wasn't rebuilt.
+                if recorded is not None and recorded.get(slug, {}).get("date") != lastmod:
+                    err("sitemap.xml", f"{loc} lastmod {lastmod} does not match page-dates.json; rebuild")
+                edited = last_changed(site / "content" / f"{slug}.html")
+                if edited and edited > lastmod and not fm.get(slug, {}).get("updated"):
+                    (warn if recorded is not None else err)(
+                        "sitemap.xml", f"content/{slug}.html changed on {edited}, after its date {lastmod}; rebuild")
+                continue
+            changed = last_changed(public / f"{slug}.html")
+            if not changed:
+                continue
+            if lastmod < changed:
+                err("sitemap.xml", f"{loc} lastmod {lastmod} is older than the page's last change {changed}; "
+                                   "set it to the date the page changed")
+            elif lastmod > changed:
+                warn("sitemap.xml", f"{loc} lastmod {lastmod} is newer than the page's last change {changed}; "
+                                    "only change it when the page changes")
     robots = public / "robots.txt"
     if not robots.exists() or "Sitemap:" not in robots.read_text():
         err("robots.txt", "missing, or does not point to the sitemap")

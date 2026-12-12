@@ -131,6 +131,7 @@ figcaption { font-size: .88rem; color: var(--ink-soft); margin-top: 8px; }
 }
 .table-wrap { overflow-x: auto; margin-bottom: 1.3rem; }
 table { width: 100%; min-width: 480px; border-collapse: collapse; background: var(--white); font-size: .95rem; }
+.table-wrap--fit table { min-width: 0; }
 th, td { border: 1px solid var(--line); padding: 11px 14px; text-align: left; vertical-align: top; }
 thead th { background: var(--brand); color: var(--white); border-color: var(--brand); }
 td { color: var(--ink-soft); }

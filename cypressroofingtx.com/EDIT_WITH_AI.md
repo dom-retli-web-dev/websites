@@ -7,9 +7,11 @@ python3 cypressroofingtx.com/build.py
 ```
 
 The CSS, script and images in `public/assets/` are edited directly (then rebuild, which refreshes
-their cache-busting hashes). Each page's date (sitemap `lastmod`, schema `dateModified`, the "Updated" line on guides) comes
-from git: the last commit that changed its file in `content/`, or today if it has uncommitted edits.
-To force a date, add an `updated: YYYY-MM-DD` line to that file's front matter.
+their cache-busting hashes). Each page's date (sitemap `lastmod`, schema `dateModified`, guide "Updated" lines) is the day what the
+built page says last changed: its words, links, schema, phone number or menus, whatever file the change
+came from. Stylesheet versions, tracking scripts and the copyright year don't count. The build keeps each
+page's fingerprint and date in `page-dates.json`: commit it with the site, and never edit `sitemap.xml` or
+`page-dates.json` by hand. To force a date, add an `updated: YYYY-MM-DD` line to that file's front matter.
 
 ## Going live
 
