@@ -45,6 +45,10 @@ workflow runs on `main` can read it.
 
 ## Adding a new site
 
+For a local lead-gen site like `cypressroofingtx.com`, use the site kit: ask Claude Code to build a new
+site for a job + town (the `new-local-site` skill in `.claude/skills/`), or see `tools/site-kit/README.md`.
+The steps below are what happens underneath.
+
 1. Add the domain to your Cloudflare account (**Add a domain**) and point its nameservers at
    Cloudflare at the registrar. Domains bought through Cloudflare Registrar skip this.
 2. Create a sibling folder named after the domain, e.g. `example.com/`.

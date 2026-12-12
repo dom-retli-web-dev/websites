@@ -1,0 +1,440 @@
+#!/usr/bin/env python3
+"""SEO, copy and compliance audit for a built local service site. Python 3 standard library only.
+
+    python3 tools/site-kit/audit.py cypressroofingtx.com
+
+Reads <site>/public (and <site>/content and <site>/site.json when they exist). Prints ERRORS (fix before
+launch), WARNINGS (fix unless there is a good reason) and a page table. Exit code 1 if there are errors.
+"""
+import argparse
+import json
+import re
+import sys
+from collections import defaultdict
+from html.parser import HTMLParser
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent.parent
+
+WORD_TARGETS = {"home": 1500, "service": 700, "area": 450, "guide": 550}
+REQUIRED_PAGES = ["index", "about", "contact", "estimate", "thank-you", "404", "privacy-policy", "terms",
+                  "how-your-request-works", "services", "service-areas"]
+# Never on the site: implies the referral service does the work, or claims nobody can back up.
+BANNED = [r"\bour (crews?|technicians?|roofers?|plumbers?|installers?|team|workmanship)\b",
+          r"\bwe (install|repair|replace|fix|inspect) (your|the|roofs?|homes?)\b",
+          r"\bget connected\b", r"\baward[- ]winning\b", r"\b(5|five)[- ]star\b", r"\bA\+ rat",
+          r"\bsatisfaction guaranteed\b", r"#1\b", r"\bnumber one\b", r"\bfamily[- ]owned\b",
+          r"\byears of experience\b", r"\btestimonials?\b", r"\blorem\b"]
+FILLER = [r"\bpremier\b", r"\btop[- ]notch\b", r"\bseamless(ly)?\b", r"\bunparalleled\b", r"\bworld[- ]class\b",
+          r"\bbest[- ]in[- ]class\b", r"\bcutting[- ]edge\b", r"\bstate[- ]of[- ]the[- ]art\b",
+          r"\bsecond to none\b", r"\blook no further\b", r"\bhassle[- ]free\b", r"\bone[- ]stop\b",
+          r"\btrusted (local )?experts?\b", r"\bunmatched\b"]
+# First-person credentials the referral site cannot back up ("we are licensed", "our certified installers").
+CLAIMS = [r"\b(we|we're|we are|our)\b[^.]{0,40}\b(licensed|insured|bonded|certified|guarantee[ds]?)\b",
+          r"\blicensed,? (bonded,? )?(and|&) insured\b", r"\bfully (licensed|insured|bonded)\b"]
+UTILITY = {"privacy-policy", "terms", "accessibility", "contact", "404", "thank-you", "estimate"}
+REFERRAL_OK = {"about", "how-your-request-works", "terms", "privacy-policy", "faq"}
+
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.title = ""
+        self.meta = {}
+        self.links = []          # (href, rel)
+        self.canonical = None
+        self.h1 = []
+        self.imgs = []           # attrs dicts
+        self.jsonld = []
+        self.tels = []           # (href, class, text)
+        self.text = {"main": [], "footer": [], "article": []}
+        self.hrefs_article = []
+        self.forms = []
+        self._stack = []
+        self._in = defaultdict(int)
+        self._cur_tel = None
+        self._capture = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag in ("main", "footer", "article", "script", "style", "title", "h1", "noscript"):
+            self._in[tag] += 1
+        if tag == "script" and a.get("type") == "application/ld+json":
+            self._capture = []
+        if tag == "meta":
+            key = a.get("name") or a.get("property")
+            if key:
+                self.meta[key] = a.get("content", "")
+        if tag == "link" and a.get("rel") == "canonical":
+            self.canonical = a.get("href")
+        if tag == "a" and "href" in a:
+            self.links.append(a["href"])
+            if self._in["article"]:
+                self.hrefs_article.append(a["href"])
+            if a["href"].startswith("tel:"):
+                self._cur_tel = [a["href"], a.get("class", ""), ""]
+        if tag == "img":
+            a["_in_main"] = bool(self._in["main"])
+            self.imgs.append(a)
+        if tag == "form":
+            self.forms.append(a)
+        if tag == "h1":
+            self.h1.append("")
+
+    def handle_endtag(self, tag):
+        if tag in self._in and self._in[tag]:
+            self._in[tag] -= 1
+        if tag == "script" and self._capture is not None:
+            self.jsonld.append("".join(self._capture))
+            self._capture = None
+        if tag == "a" and self._cur_tel:
+            self.tels.append(tuple(self._cur_tel))
+            self._cur_tel = None
+
+    def handle_data(self, data):
+        if self._capture is not None:
+            self._capture.append(data)
+            return
+        if self._in["title"]:
+            self.title += data
+        if self._in["script"] or self._in["style"]:
+            return
+        if self._in["h1"] and self.h1:
+            self.h1[-1] += data
+        if self._cur_tel:
+            self._cur_tel[2] += data
+        for zone in ("main", "footer", "article"):
+            if self._in[zone]:
+                self.text[zone].append(data)
+
+    def words(self, zone):
+        return " ".join(" ".join(self.text[zone]).split())
+
+
+def luminance(hex_color):
+    hex_color = hex_color.lstrip("#")
+    if len(hex_color) == 3:
+        hex_color = "".join(c * 2 for c in hex_color)
+    channels = []
+    for i in (0, 2, 4):
+        c = int(hex_color[i:i + 2], 16) / 255
+        channels.append(c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4)
+    r, g, b = channels
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+
+def contrast(a, b):
+    la, lb = sorted((luminance(a), luminance(b)), reverse=True)
+    return (la + 0.05) / (lb + 0.05)
+
+
+def shingles(text, n=5):
+    w = re.findall(r"[a-z0-9']+", text.lower())
+    return {" ".join(w[i:i + n]) for i in range(max(0, len(w) - n + 1))}
+
+
+def front_matter(content_dir):
+    out = {}
+    if not content_dir.is_dir():
+        return out
+    for f in content_dir.glob("*.html"):
+        raw = f.read_text(encoding="utf-8")
+        if "\n---\n" not in raw:
+            continue
+        head = raw.split("\n---\n", 1)[0]
+        meta = dict(line.split(": ", 1) for line in head.strip().splitlines() if ": " in line)
+        meta.setdefault("kind", "page")
+        out[f.stem] = meta
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("site", help="site folder, e.g. cypressroofingtx.com")
+    args = ap.parse_args()
+    site = Path(args.site)
+    if not site.is_absolute() and not site.exists():
+        site = REPO / args.site
+    public = site / "public"
+    if not public.is_dir():
+        sys.exit(f"No public/ folder in {site}. Build first.")
+    cfg = json.loads((site / "site.json").read_text()) if (site / "site.json").exists() else {}
+    fm = front_matter(site / "content")
+    domain = cfg.get("domain") or site.name
+    base = f"https://{domain}"
+
+    errors, warnings = [], []
+    def err(page, msg): errors.append((page, msg))
+    def warn(page, msg): warnings.append((page, msg))
+
+    pages = {}
+    for f in sorted(public.glob("*.html")):
+        p = Page()
+        p.feed(f.read_text(encoding="utf-8"))
+        pages[f.stem] = p
+    for req in REQUIRED_PAGES:
+        if req not in pages:
+            err(req, "required page is missing")
+
+    def kind_of(slug, p):
+        if slug in fm:
+            return fm[slug].get("kind", "page")
+        if slug == "index":
+            return "home"
+        blob = " ".join(p.jsonld)
+        if '"Article"' in blob:
+            return "guide"
+        if '"Service"' in blob:
+            return "service"
+        return "page"
+
+    indexable = {s: p for s, p in pages.items() if "noindex" not in p.meta.get("robots", "")}
+    titles, descs = defaultdict(list), defaultdict(list)
+    phone_numbers = set()
+    photo_files = set()
+    rows = []
+
+    for slug, p in pages.items():
+        kind = kind_of(slug, p)
+        is_idx = slug in indexable
+        title = " ".join(p.title.split())
+        desc = p.meta.get("description", "")
+        main_text = p.words("main")
+        article = p.words("article") or main_text
+        wc = len(article.split()) if kind != "home" else len(main_text.split())
+
+        # head
+        if not title:
+            err(slug, "no <title>")
+        elif is_idx:
+            titles[title].append(slug)
+            if len(title) > 65:
+                err(slug, f"title is {len(title)} characters; Google cuts it near 60: {title}")
+            elif len(title) > 60 or len(title) < 30:
+                warn(slug, f"title is {len(title)} characters (aim for 30 to 60): {title}")
+        if is_idx:
+            if not desc:
+                err(slug, "no meta description")
+            else:
+                descs[desc].append(slug)
+                if (len(desc) < 70 or len(desc) > 175) and slug not in UTILITY:
+                    err(slug, f"meta description is {len(desc)} characters (aim for 120 to 160)")
+                elif len(desc) < 115 or len(desc) > 160:
+                    warn(slug, f"meta description is {len(desc)} characters (aim for 120 to 160)")
+            want = base + ("/" if slug == "index" else f"/{slug}")
+            if p.canonical != want:
+                err(slug, f"canonical is {p.canonical!r}, expected {want}")
+            for og in ("og:title", "og:description", "og:url", "og:image"):
+                if og not in p.meta:
+                    warn(slug, f"missing {og}")
+        if len(p.h1) != 1:
+            err(slug, f"{len(p.h1)} H1 tags (need exactly one)")
+        h1 = " ".join(p.h1[0].split()) if p.h1 else ""
+
+        # schema
+        org_phone = None
+        for block in p.jsonld:
+            try:
+                data = json.loads(block)
+            except json.JSONDecodeError as e:
+                err(slug, f"JSON-LD does not parse: {e}")
+                continue
+            blob = json.dumps(data)
+            if "aggregateRating" in blob or '"Review"' in blob:
+                err(slug, "schema has ratings or reviews; never mark up reviews the site cannot show as real")
+            if '"FAQPage"' in blob:
+                warn(slug, "FAQPage schema: Google only shows FAQ rich results for government and health sites")
+            for node in data.get("@graph", [data]):
+                if str(node.get("@id", "")).endswith("#organization"):
+                    org_phone = node.get("telephone")
+                    if node.get("@type") in ("LocalBusiness", "Organization"):
+                        warn(slug, "use a specific business type (RoofingContractor, Plumber, HomeAndConstructionBusiness ...)")
+                    if "address" in node:
+                        warn(slug, "schema has an address; a service-area referral site should not publish one")
+        if is_idx and not p.jsonld:
+            err(slug, "no JSON-LD schema")
+
+        # phone links
+        for href, cls, text in p.tels:
+            phone_numbers.add(href)
+            if "wc-phone" not in cls.split():
+                warn(slug, f"tel link without class wc-phone (call tracking hook): {href}")
+            digits = re.sub(r"\D", "", href)[-10:]
+            if digits not in re.sub(r"\D", "", text) and "Call" not in text and text.strip():
+                warn(slug, f"tel link text {text.strip()!r} does not show its number {href}")
+        if org_phone and p.tels and org_phone not in {h[4:] for h, _, _ in p.tels}:
+            err(slug, f"schema telephone {org_phone} differs from the page's tel links")
+
+        # links and images
+        for href in p.links:
+            if href.startswith(("http://", "https://")) and domain in href:
+                if href.startswith("http://"):
+                    err(slug, f"insecure internal link {href}")
+                href = re.sub(rf"^https?://{re.escape(domain)}", "", href) or "/"
+            elif href.startswith("http://"):
+                warn(slug, f"insecure external link {href}")
+            if not href.startswith("/") or href.startswith("//"):
+                continue
+            path = href.split("#")[0].split("?")[0]
+            if path.endswith(".html"):
+                err(slug, f"internal link with .html: {href}")
+            target = path.strip("/") or "index"
+            if not ((public / target).exists() or (public / f"{target}.html").exists()):
+                err(slug, f"broken internal link {href}")
+        for img in p.imgs:
+            src = img.get("src", "").split("?")[0]
+            if src.startswith("/") and not (public / src.lstrip("/")).exists():
+                err(slug, f"image file missing: {src}")
+            if "alt" not in img:
+                err(slug, f"image without alt attribute: {src}")
+            decorative = "hero__art" in img.get("class", "") or "logo" in src or not img["_in_main"]
+            if img.get("alt", "") == "" and not decorative:
+                warn(slug, f"content image with empty alt: {src}")
+            if not img.get("width") or not img.get("height"):
+                err(slug, f"image without width and height (causes layout shift): {src}")
+            if img["_in_main"] and img.get("fetchpriority") != "high" and img.get("loading") != "lazy":
+                warn(slug, f"below-the-fold image without loading=lazy: {src}")
+            name = src.rsplit("/", 1)[-1]
+            if re.search(r"\.(jpe?g|webp|png|avif)$", name) and not re.search(r"^(og|logo|apple-touch|favicon)", name) \
+                    and "diagram" not in name and img["_in_main"] or "hero__art" in img.get("class", ""):
+                photo_files.add(name)
+            if re.search(r"\b(img|image|photo|dsc|screenshot)[-_]?\d+", name, re.I):
+                warn(slug, f"image file name says nothing about the picture: {name}")
+
+        # copy rules
+        visible = main_text + " " + p.words("footer")
+        if "—" in visible or "–" in visible:
+            err(slug, "em or en dash in the copy (use a comma, colon or new sentence)")
+        if "!" in visible:
+            err(slug, "exclamation mark in the copy")
+        raw = (public / f"{slug}.html").read_text(encoding="utf-8")
+        todos = len(re.findall(r"\bTODO\b", raw))
+        if todos:
+            err(slug, f"{todos} TODO marker(s) left (title, description, alt text or body)")
+        for pat in BANNED:
+            hits = list(re.finditer(pat, visible, re.I))
+            if hits:
+                m = hits[0]
+                err(slug, f"banned phrase x{len(hits)}: ...{visible[max(0, m.start() - 40):m.end() + 40]}...")
+        service_words = " ".join(n for _, n in cfg.get("services", [])).lower()
+        for pat in FILLER:
+            hits = [m.group(0) for m in re.finditer(pat, visible, re.I) if m.group(0).lower() not in service_words]
+            if hits:
+                warn(slug, f"filler word x{len(hits)}: {hits[0]!r}")
+        for pat in CLAIMS:
+            for m in re.finditer(pat, main_text, re.I):
+                if not re.search(r"\b(not|never|no)\b", m.group(0), re.I):
+                    warn(slug, f"credential claim the site cannot back up: ...{main_text[max(0, m.start() - 30):m.end() + 30]}...")
+        prices = [main_text[max(0, m.start() - 30):m.end() + 20] for m in re.finditer(r"\$\s?\d", main_text)]
+        if prices:
+            warn(slug, f"{len(prices)} dollar figure(s); each must be sourced (law, example math), never an invented price. First: ...{prices[0]}...")
+        if slug not in REFERRAL_OK and re.search(r"\breferral service\b", main_text, re.I):
+            warn(slug, "says 'referral service' in the page body; keep it low-key (footer, About, How your request works)")
+        if "referral" not in p.words("footer").lower() and slug != "404":
+            err(slug, "footer has no referral disclosure line")
+
+        # depth and keyword placement
+        town = fm.get(slug, {}).get("town") or cfg.get("city", "")
+        if kind in WORD_TARGETS and wc < WORD_TARGETS[kind]:
+            warn(slug, f"{wc} words of main content; aim for at least {WORD_TARGETS[kind]} for a {kind} page")
+        if kind in ("service", "area", "home") and town:
+            if town.lower() not in title.lower():
+                warn(slug, f"title does not name {town}")
+            if town.lower() not in h1.lower():
+                warn(slug, f"H1 does not name {town}")
+        if kind in ("service", "area"):
+            internal = {h for h in p.hrefs_article if h.startswith("/") and not h.startswith("/assets")}
+            if len(internal) < 3:
+                warn(slug, f"article body links to {len(internal)} other pages; aim for 3 or more contextual links")
+        rows.append((slug, kind, wc, len(title), len(desc), "noindex" if not is_idx else ""))
+
+    # site-wide
+    for t, slugs in titles.items():
+        if len(slugs) > 1:
+            err(", ".join(slugs), f"duplicate title: {t}")
+    for d, slugs in descs.items():
+        if len(slugs) > 1:
+            err(", ".join(slugs), f"duplicate meta description: {d[:60]}...")
+    if len(phone_numbers) > 1:
+        err("site", f"more than one phone number in tel links: {sorted(phone_numbers)}")
+    if any(re.search(r"555-?01\d\d$", re.sub(r"\D", "-", n)) or n.endswith("5550100") for n in phone_numbers):
+        warn("site", "phone is still a 555-01xx placeholder")
+    if len(photo_files) < 5:
+        warn("site", f"{len(photo_files)} photos used ({', '.join(sorted(photo_files)) or 'none'}); aim for 5 or 6 real photos")
+    for img in sorted((public / "assets" / "images").glob("*")):
+        size = img.stat().st_size // 1024
+        if img.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp") and size > 400:
+            warn("site", f"{img.name} is {size} KB; resize to 1200 to 1600 px wide and compress")
+
+    areas = [s for s, p in pages.items() if kind_of(s, p) == "area"]
+    services = [s for s, p in pages.items() if kind_of(s, p) == "service"]
+    if not 5 <= len(services) <= 7:
+        warn("site", f"{len(services)} service pages; the plan is 5 or 6")
+    if not 4 <= len(areas) <= 7:
+        warn("site", f"{len(areas)} town pages; the plan is 5 or 6")
+    sh = {s: shingles(pages[s].words("article")) for s in areas}
+    for i, a in enumerate(areas):
+        for b in areas[i + 1:]:
+            if sh[a] and sh[b]:
+                overlap = len(sh[a] & sh[b]) / len(sh[a] | sh[b])
+                if overlap > 0.35:
+                    err(f"{a}, {b}", f"town pages share {overlap:.0%} of their wording; rewrite one with its own local facts")
+                elif overlap > 0.18:
+                    warn(f"{a}, {b}", f"town pages share {overlap:.0%} of their wording")
+
+    sitemap = public / "sitemap.xml"
+    if not sitemap.exists():
+        err("sitemap.xml", "missing")
+    else:
+        sm = sitemap.read_text()
+        locs = re.findall(r"<loc>([^<]+)</loc>", sm)
+        want = {base + ("/" if s == "index" else f"/{s}") for s in indexable if s != "404"}
+        for u in sorted(want - set(locs)):
+            err("sitemap.xml", f"indexable page missing: {u}")
+        for u in sorted(set(locs) - want):
+            err("sitemap.xml", f"lists a page that is missing or noindex: {u}")
+        if len(set(re.findall(r"<lastmod>([^<]+)</lastmod>", sm))) == 1 and len(locs) > 10:
+            warn("sitemap.xml", "every lastmod is the same date; fine on launch day, should vary after edits")
+    robots = public / "robots.txt"
+    if not robots.exists() or "Sitemap:" not in robots.read_text():
+        err("robots.txt", "missing, or does not point to the sitemap")
+    elif re.search(r"^Disallow:\s*/\s*$", robots.read_text(), re.M):
+        err("robots.txt", "blocks the whole site")
+    if "404" in pages and "noindex" not in pages["404"].meta.get("robots", ""):
+        err("404", "404 page should be noindex")
+    est = pages.get("estimate")
+    if est and not any("formspree.io" in f.get("action", "") for f in est.forms):
+        warn("estimate", "form is not live (no Formspree action yet)")
+    if not (site / "wrangler.jsonc").exists():
+        warn("site", "no wrangler.jsonc, so this folder will not deploy (set form_endpoint in site.json)")
+
+    colors = cfg.get("colors")
+    if colors:
+        pairs = [("white text on brand", "#ffffff", colors["brand"]),
+                 ("button text on accent", colors["on_accent"], colors["accent"]),
+                 ("accent_ink on white", colors["accent_ink"], "#ffffff"),
+                 ("link on white", colors["link"], "#ffffff"),
+                 ("ink_soft on white", colors["ink_soft"], "#ffffff"),
+                 ("ink_soft on cream", colors["ink_soft"], colors["cream"]),
+                 ("link on cream", colors["link"], colors["cream"]),
+                 ("hero eyebrow (accent on brand)", colors["accent"], colors["brand"])]
+        for name, fg, bg in pairs:
+            ratio = contrast(fg, bg)
+            if ratio < 4.5:
+                err("colors", f"{name} contrast is {ratio:.1f}:1; WCAG AA needs 4.5:1")
+
+    # report
+    print(f"Audit of {site.name}: {len(pages)} pages\n")
+    print(f"{'page':38} {'kind':8} {'words':>6} {'title':>6} {'desc':>5}")
+    for slug, kind, wc, tl, dl, note in sorted(rows, key=lambda r: ("home service area guide page".split().index(r[1]) if r[1] in "home service area guide page" else 9, r[0])):
+        print(f"{slug:38} {kind:8} {wc:6} {tl:6} {dl:5} {note}")
+    for label, items in (("ERRORS", errors), ("WARNINGS", warnings)):
+        print(f"\n{label} ({len(items)})")
+        for page, msg in items:
+            print(f"  [{page}] {msg}")
+    print("\nResult:", "FAIL, fix the errors above" if errors else "PASS" + (" with warnings" if warnings else ""))
+    sys.exit(1 if errors else 0)
+
+
+if __name__ == "__main__":
+    main()

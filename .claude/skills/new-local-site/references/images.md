@@ -1,0 +1,91 @@
+# Images, diagrams and brand
+
+## What a site needs
+
+| Image | Size | Where |
+| --- | --- | --- |
+| Hero photo | 1600 px wide, about 3:2, under ~350 KB | Homepage hero (`hero_image` in `site.json`) |
+| 4 or 5 more photos | 1200 x 800 | Homepage sections and service pages, one per page at most |
+| 1 or 2 diagrams | SVG | Homepage explainer, a service or guide page |
+| Brand images | generated | `make_brand_images.py` |
+
+The audit warns under 5 photos and over 400 KB per image.
+
+## Getting photos
+
+1. **Best:** the user's own photos, or photos from the renter later (with permission).
+2. **Otherwise:** propose specific free-license photos from Unsplash or Pexels (both allow commercial use
+   without attribution). For each, give the user the page URL, the photographer and what it shows, and
+   wait for their OK before downloading anything. Record the source of each in `RESEARCH.md`.
+3. **Pick photos that fit the place and the job:** building styles and roofs that look like the area
+   (no snow on a Texas roof, no stucco in Michigan), close-ups of the actual work or materials.
+4. **Avoid:** identifiable faces, company logos or names on trucks and shirts, house numbers, anything
+   that looks like a specific real business's job, and obvious AI-generated images.
+5. **Hero:** a close-up texture with even tones works best behind text (the user liked a tight shot of
+   shingles). Busy wide shots fight with the headline.
+
+Never caption or describe a photo as "our work", "a recent job" or "our crew". Captions say what is in
+the picture.
+
+## Resizing (ffmpeg; the sandbox has no PIL and `sips` can't write)
+
+Put downloads in their own folder, then write the resized copies into `public/assets/images/`:
+
+```bash
+# hero: 1600 wide, keep aspect ratio, strip metadata
+ffmpeg -y -i in.jpg -vf "scale=1600:-2" -q:v 4 -map_metadata -1 public/assets/images/hero-shingle-roof-closeup.jpg
+# content photo: fill and crop to exactly 1200x800
+ffmpeg -y -i in.jpg -vf "scale=1200:800:force_original_aspect_ratio=increase,crop=1200:800" -q:v 4 -map_metadata -1 public/assets/images/roofer-sealing-roof-vent.jpg
+# check size
+ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0 public/assets/images/hero-shingle-roof-closeup.jpg
+```
+
+If a JPEG is still over ~350 KB, raise `-q:v` (5 or 6). This ffmpeg has no WebP encoder, so stay with JPEG.
+
+## Names, alt text and markup
+
+- **File names** say what is in the picture, with hyphens: `roofers-measuring-shingle-roof.jpg`,
+  never `img-1.jpg` (the audit warns).
+- **Alt text** describes the picture for someone who can't see it, in one plain sentence. Include the
+  job where it is natural ("Two roofers measuring a shingle roof before a replacement"). No keyword lists.
+  Diagrams: name what it shows and every label.
+- **Markup** in content files (the build adds the hashed URL):
+  `<figure class="photo"><img src="{{img:file.jpg}}" width="1200" height="800" loading="lazy" decoding="async" alt="…"><figcaption>…</figcaption></figure>`
+  The hero gets no `loading="lazy"`; the build gives it `fetchpriority="high"` and empty alt (it is decorative behind the H1).
+- One photo per page at most on service pages; don't repeat the same photo on several pages.
+
+## Diagrams (original images that help rankings)
+
+Unique visuals help with image search and make a page more useful than a stock-photo competitor.
+Draw them yourself as SVG with the Write tool, like `cypressroofingtx.com/public/assets/images/roof-layers.svg`
+and `impact-classes.svg`:
+- A labeled cutaway (the layers of a roof, a sewer lateral, a foundation drain), a comparison chart
+  (impact classes, pipe materials), or a simple process.
+- `viewBox` with explicit `width` and `height`, the site's colors, system-ui text at a readable size,
+  no external fonts or images. Keep labels short; check it at mobile width.
+- Name it `*-diagram.svg` and use it with `{{img:…}}` like a photo.
+
+## Brand palette
+
+Pick one that no other site in the repo uses (all pass WCAG AA for every pairing the CSS uses; the audit
+re-checks whatever goes into `site.json`):
+
+| Palette | Suits | brand | brand_2 | brand_deep | link | accent | accent_dark | accent_ink | on_accent | ink | ink_soft | line | cream |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Forest + orange (Cypress) | roofing, exterior | #12352c | #1c4a3d | #0c241e | #1b6a50 | #f28a3c | #e2762a | #9a4d14 | #1d1206 | #16231f | #46554f | #e3e0d6 | #f7f4ec |
+| Navy + amber | plumbing, sewer, HVAC | #13294b | #1d3a66 | #0b1a33 | #1f5fa8 | #f2a93b | #e0952a | #8a5508 | #1d1206 | #141c28 | #4a5566 | #dfe3ea | #f4f6f9 |
+| Harbor + coral | water damage, waterproofing | #0f3b57 | #165073 | #0a2638 | #136f9e | #ff7a59 | #f0623f | #a43b1c | #23100a | #13212b | #475866 | #dde5ea | #f3f7f9 |
+| Charcoal + brick | roofing, remodeling, masonry | #262a2e | #33393f | #17191c | #a8361f | #f0703f | #de5c2b | #a3391a | #1f0d06 | #1b1d20 | #50565c | #e4e1dc | #f6f4f1 |
+| Slate + teal | bathroom remodel, gutters, cleaning | #1f3340 | #2a4555 | #13212a | #0f6f75 | #3cc2b0 | #2aae9c | #0d6b60 | #06201c | #16222a | #4a5a64 | #dde4e6 | #f2f6f6 |
+
+## Brand images
+
+```bash
+python3 tools/site-kit/make_brand_images.py <domain>
+```
+
+Writes the house logo mark (SVG, used in the header and as the SVG favicon), `logo.png` 512 (schema
+logo), `apple-touch-icon.png` 180, `favicon.ico` 32 and `og.png` 1200x630 with "{TRADE} IN" over
+"{CITY}, {ST}" in the palette. Rerun it after changing colors. Long trade names shrink to fit; use
+`--line1` and `--line2` to change the share text (letters, digits and , . ' - & only). Look at `og.png`
+with the Read tool before committing.

@@ -1,0 +1,56 @@
+{
+  "domain": "example.com",
+  "brand": "TODO Brand Name, e.g. Cypress Roofing TX",
+  "brand_short": "TODO header name, e.g. Cypress Roofing",
+  "brand_tagline": "TODO header small line, e.g. Cypress, Texas",
+  "worker_name": "example-com",
+  "compatibility_date": "2026-01-01",
+
+  "city": "TODO Main City",
+  "state": "TODO State",
+  "state_abbr": "TX",
+  "region": "TODO the wider area in plain words, e.g. northwest Harris County",
+
+  "trade": "TODO lowercase job, e.g. roofing",
+  "trade_title": "TODO Title Case job, e.g. Roofing",
+  "pro": "TODO lowercase person, e.g. roofing contractor",
+  "pro_short": "TODO short person, e.g. roofer",
+  "schema_type": "HomeAndConstructionBusiness",
+  "org_description": "Helps homeowners in {{city}}, {{state}} reach independent local {{pro}}s.",
+
+  "phone": "281-555-0100",
+  "form_endpoint": "",
+  "tracking_script": "",
+  "same_as": [],
+
+  "hero_image": null,
+  "hero_eyebrow": "{{trade_title}} help for {{city}} homes",
+  "hero_points": ["Free estimates", "No obligation", "Serving {{city}} and nearby towns"],
+  "form_message_label": "TODO What is going on? (e.g. What is going on with the roof?)",
+  "footer_blurb": "TODO Help with X, Y and Z for homes in {{city}} and nearby towns. One request, a free estimate, no obligation.",
+
+  "services": [
+    ["todo-service-slug", "TODO Service Name"]
+  ],
+  "areas": [
+    ["todo-trade-town-st", "TODO Town"]
+  ],
+  "guides": [
+    ["todo-guide-slug", "TODO Guide Title"]
+  ],
+
+  "colors": {
+    "brand": "#12352c",
+    "brand_2": "#1c4a3d",
+    "brand_deep": "#0c241e",
+    "link": "#1b6a50",
+    "accent": "#f28a3c",
+    "accent_dark": "#e2762a",
+    "accent_ink": "#9a4d14",
+    "on_accent": "#1d1206",
+    "ink": "#16231f",
+    "ink_soft": "#46554f",
+    "line": "#e3e0d6",
+    "cream": "#f7f4ec"
+  }
+}
