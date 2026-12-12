@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>How a mold project works in Texas</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#0f3b57"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="440" rx="14" fill="#f3f7f9"/>
+
+  <!-- question -->
+  <rect x="190" y="18" width="340" height="58" rx="10" fill="#0f3b57"/>
+  <text x="360" y="42" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Does the mold cover 25 contiguous</text>
+  <text x="360" y="62" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">square feet or more?</text>
+
+  <!-- no branch -->
+  <path d="M190 47 L110 47 L110 104" stroke="#0f3b57" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <text x="128" y="40" font-size="14" font-weight="700" fill="#a43b1c">No</text>
+  <rect x="18" y="108" width="190" height="150" rx="10" fill="#ffffff" stroke="#dde5ea" stroke-width="2"/>
+  <g font-size="13.5" fill="#13212b">
+    <text x="32" y="134" font-weight="700">Smaller job</text>
+    <text x="32" y="158">A state mold license is</text>
+    <text x="32" y="176">generally not required.</text>
+    <text x="32" y="200">Fix the moisture first,</text>
+    <text x="32" y="218">then clean or remove</text>
+    <text x="32" y="236">the growth safely.</text>
+  </g>
+
+  <!-- yes branch -->
+  <path d="M530 47 L620 47 L620 104" stroke="#0f3b57" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <text x="572" y="40" font-size="14" font-weight="700" fill="#a43b1c">Yes</text>
+
+  <!-- step 1 -->
+  <rect x="236" y="108" width="222" height="120" rx="10" fill="#ffffff" stroke="#136f9e" stroke-width="2"/>
+  <circle cx="258" cy="132" r="13" fill="#ff7a59"/><text x="258" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#23100a">2</text>
+  <!-- step 0 (assessment) on the right, flow goes right to left on top row -->
+  <rect x="482" y="108" width="222" height="120" rx="10" fill="#ffffff" stroke="#136f9e" stroke-width="2"/>
+  <circle cx="504" cy="132" r="13" fill="#ff7a59"/><text x="504" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#23100a">1</text>
+  <g font-size="13.5" fill="#13212b">
+    <text x="524" y="137" font-weight="700">Assessment</text>
+    <text x="496" y="162">A licensed mold assessment</text>
+    <text x="496" y="180">consultant inspects and</text>
+    <text x="496" y="198">writes the protocol</text>
+    <text x="278" y="137" font-weight="700">Remediation</text>
+    <text x="250" y="162">A different licensed company</text>
+    <text x="250" y="180">notifies TDLR, contains the</text>
+    <text x="250" y="198">area and removes the mold</text>
+  </g>
+  <path d="M482 168 L462 168" stroke="#0f3b57" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+
+  <!-- step 3 and 4 -->
+  <path d="M347 228 L347 262" stroke="#0f3b57" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+  <rect x="236" y="266" width="222" height="104" rx="10" fill="#ffffff" stroke="#136f9e" stroke-width="2"/>
+  <circle cx="258" cy="290" r="13" fill="#ff7a59"/><text x="258" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#23100a">3</text>
+  <rect x="482" y="266" width="222" height="104" rx="10" fill="#0f3b57"/>
+  <circle cx="504" cy="290" r="13" fill="#ff7a59"/><text x="504" y="295" text-anchor="middle" font-size="14" font-weight="700" fill="#23100a">4</text>
+  <g font-size="13.5" fill="#13212b">
+    <text x="278" y="295" font-weight="700">Clearance</text>
+    <text x="250" y="320">The assessment consultant</text>
+    <text x="250" y="338">checks the work against</text>
+    <text x="250" y="356">the protocol</text>
+  </g>
+  <g font-size="13.5" fill="#ffffff">
+    <text x="524" y="295" font-weight="700">Certificate</text>
+    <text x="496" y="320">You receive a Certificate</text>
+    <text x="496" y="338">of Mold Remediation.</text>
+    <text x="496" y="356">Keep it with your records.</text>
+  </g>
+  <path d="M458 318 L478 318" stroke="#0f3b57" stroke-width="2.5" fill="none" marker-end="url(#a)"/>
+
+  <text x="24" y="404" font-size="13" fill="#475866">One license holder may not do both the assessment and the remediation on the same project.</text>
+  <text x="24" y="424" font-size="13" fill="#475866">Licenses are issued by the Texas Department of Licensing and Regulation (TDLR).</text>
+</svg>

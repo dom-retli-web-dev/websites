@@ -1,0 +1,77 @@
+{
+  "domain": "garlandwaterdamagerestorationpros.com",
+  "brand": "Garland Water Damage Restoration Pros",
+  "brand_tagline": "Garland, Texas",
+  "monogram": "GWD",
+  "worker_name": "garlandwaterdamagerestorationpros-com",
+  "compatibility_date": "2026-12-12",
+  "city": "Garland",
+  "state": "Texas",
+  "state_abbr": "TX",
+  "region": "the northeast Dallas area",
+  "trade": "water damage",
+  "trade_title": "Water Damage",
+  "pro": "water damage restoration company",
+  "pro_short": "restoration company",
+  "org_description": "Helps homeowners in {{city}}, {{state}} reach independent local {{pros}}.",
+  "phone": "972-555-0147",
+  "form_endpoint": "",
+  "tracking_script": "",
+  "same_as": [],
+  "hero_image": {
+    "file": "water-dripping-into-bucket.jpg",
+    "width": 1600,
+    "height": 1066
+  },
+  "placeholder_photos": [
+    "water-dripping-into-bucket.jpg",
+    "wall-repair-with-trowels.jpg",
+    "floor-fan-on-wood-floor.jpg",
+    "pipes-under-sink-repair.jpg",
+    "car-on-flooded-street.jpg",
+    "roofer-shingles-allen-tx.jpg"
+  ],
+  "hero_eyebrow": "{{trade_title}} help for {{city}} homes",
+  "hero_points": [
+    "Free estimates",
+    "No obligation",
+    "Serving {{city}} and nearby towns"
+  ],
+  "form_message_label": "What happened, and where is the water?",
+  "footer_blurb": "Help with water removal, drying, burst pipes, flooding, sewage backups and mold for homes in {{city}} and nearby towns. One request, a free estimate, no obligation.",
+  "services": [
+    ["water-extraction", "Water Extraction & Drying"],
+    ["burst-pipe-water-damage", "Burst Pipe Water Damage"],
+    ["flood-damage-cleanup", "Flood Damage Cleanup"],
+    ["ceiling-water-damage", "Ceiling Water Damage"],
+    ["sewage-backup-cleanup", "Sewage Backup Cleanup"],
+    ["mold-remediation", "Mold Remediation"]
+  ],
+  "areas": [
+    ["water-damage-rowlett-tx", "Rowlett"],
+    ["water-damage-mesquite-tx", "Mesquite"],
+    ["water-damage-richardson-tx", "Richardson"],
+    ["water-damage-sachse-tx", "Sachse"],
+    ["water-damage-wylie-tx", "Wylie"],
+    ["water-damage-rockwall-tx", "Rockwall"]
+  ],
+  "guides": [
+    ["water-damage-first-steps", "What to Do in the First Hour After Water Damage"],
+    ["water-damage-insurance-texas", "Water Damage Insurance Claims in Texas"],
+    ["choosing-a-water-damage-company", "How to Choose a Water Damage Company in Texas"]
+  ],
+  "colors": {
+    "brand": "#0f3b57",
+    "brand_2": "#165073",
+    "brand_deep": "#0a2638",
+    "link": "#136f9e",
+    "accent": "#ff7a59",
+    "accent_dark": "#f0623f",
+    "accent_ink": "#a43b1c",
+    "on_accent": "#23100a",
+    "ink": "#13212b",
+    "ink_soft": "#475866",
+    "line": "#dde5ea",
+    "cream": "#f3f7f9"
+  }
+}

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>Where water goes after a leak in the attic</title>
+  <defs>
+    <linearGradient id="wick" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#3f8fc4" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#3f8fc4" stop-opacity="0"/>
+    </linearGradient>
+    <marker id="head" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#1f6fa3"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="480" rx="14" fill="#f3f7f9"/>
+  <text x="30" y="44" font-size="19" font-weight="700" fill="#13212b">After a leak in the attic</text>
+
+  <!-- roof and attic -->
+  <polygon points="20,200 240,90 460,200" fill="#ffffff" stroke="#0f3b57" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="20,200 56,182 424,182 460,200" fill="#f4dc93"/>
+  <rect x="200" y="182" width="130" height="18" fill="#3f8fc4" opacity="0.3"/>
+  <!-- attic water heater and pan -->
+  <rect x="262" y="128" width="40" height="58" rx="6" fill="#d5dde3" stroke="#475866" stroke-width="2"/>
+  <rect x="256" y="186" width="52" height="6" fill="#8a9aa6"/>
+  <path d="M256 192 q-10 4 -20 6" stroke="#3f8fc4" stroke-width="3" fill="none"/>
+  <rect x="200" y="196" width="130" height="4" fill="#3f8fc4"/>
+
+  <!-- ceiling drywall and stain -->
+  <rect x="30" y="200" width="420" height="6" fill="#ffffff" stroke="#9fb0bc" stroke-width="1"/>
+  <ellipse cx="290" cy="208" rx="40" ry="4" fill="#9c7a4e" opacity="0.75"/>
+  <path d="M300 222 q-5 8 0 12 q5 -4 0 -12z" fill="#3f8fc4"/>
+  <path d="M300 262 q-5 8 0 12 q5 -4 0 -12z" fill="#3f8fc4"/>
+  <path d="M300 302 q-5 8 0 12 q5 -4 0 -12z" fill="#3f8fc4"/>
+  <path d="M300 342 q-5 8 0 12 q5 -4 0 -12z" fill="#3f8fc4"/>
+
+  <!-- walls -->
+  <rect x="30" y="206" width="14" height="194" fill="#e4e9ed" stroke="#9fb0bc"/>
+  <rect x="436" y="206" width="14" height="194" fill="#e4e9ed" stroke="#9fb0bc"/>
+  <rect x="234" y="206" width="14" height="194" fill="#eef2f5"/>
+  <rect x="230" y="206" width="4" height="194" fill="#ffffff" stroke="#9fb0bc" stroke-width="1"/>
+  <rect x="248" y="206" width="4" height="194" fill="#ffffff" stroke="#9fb0bc" stroke-width="1"/>
+  <line x1="241" y1="212" x2="241" y2="372" stroke="#1f6fa3" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#head)"/>
+  <rect x="234" y="376" width="14" height="24" fill="#3f8fc4" opacity="0.7"/>
+  <rect x="230" y="340" width="4" height="60" fill="url(#wick)"/>
+  <rect x="248" y="340" width="4" height="60" fill="url(#wick)"/>
+  <rect x="218" y="389" width="12" height="11" fill="#ffffff" stroke="#9fb0bc"/>
+  <rect x="252" y="389" width="12" height="11" fill="#ffffff" stroke="#9fb0bc"/>
+
+  <!-- floor: carpet, pad, slab -->
+  <rect x="44" y="400" width="392" height="6" fill="#b9a58a"/>
+  <rect x="44" y="406" width="392" height="9" fill="#ead9b5"/>
+  <rect x="110" y="406" width="300" height="9" fill="#3f8fc4" opacity="0.45"/>
+  <ellipse cx="330" cy="400" rx="72" ry="4" fill="#3f8fc4"/>
+  <line x1="320" y1="410.5" x2="128" y2="410.5" stroke="#1f6fa3" stroke-width="2.5" marker-end="url(#head)"/>
+  <rect x="20" y="415" width="440" height="26" fill="#c8d0d6"/>
+  <line x1="10" y1="441" x2="470" y2="441" stroke="#475866" stroke-width="2"/>
+
+  <!-- numbered markers -->
+  <g font-size="14" font-weight="700" text-anchor="middle" fill="#23100a">
+    <circle cx="282" cy="112" r="12" fill="#ff7a59"/><text x="282" y="117">1</text>
+    <circle cx="186" cy="168" r="12" fill="#ff7a59"/><text x="186" y="173">2</text>
+    <circle cx="352" cy="230" r="12" fill="#ff7a59"/><text x="352" y="235">3</text>
+    <circle cx="210" cy="290" r="12" fill="#ff7a59"/><text x="210" y="295">4</text>
+    <circle cx="204" cy="356" r="12" fill="#ff7a59"/><text x="204" y="361">5</text>
+    <circle cx="160" cy="430" r="12" fill="#ff7a59"/><text x="160" y="435">6</text>
+  </g>
+
+  <!-- legend -->
+  <g font-size="14" fill="#13212b">
+    <g font-weight="700" text-anchor="middle" fill="#23100a">
+      <circle cx="496" cy="86" r="12" fill="#ff7a59"/><text x="496" y="91">1</text>
+      <circle cx="496" cy="150" r="12" fill="#ff7a59"/><text x="496" y="155">2</text>
+      <circle cx="496" cy="214" r="12" fill="#ff7a59"/><text x="496" y="219">3</text>
+      <circle cx="496" cy="278" r="12" fill="#ff7a59"/><text x="496" y="283">4</text>
+      <circle cx="496" cy="342" r="12" fill="#ff7a59"/><text x="496" y="347">5</text>
+      <circle cx="496" cy="406" r="12" fill="#ff7a59"/><text x="496" y="411">6</text>
+    </g>
+    <text x="516" y="84">Attic water heater or AC</text><text x="516" y="102">drain pan overflows</text>
+    <text x="516" y="148">Wet insulation holds water</text><text x="516" y="166">on the ceiling drywall</text>
+    <text x="516" y="212">The ceiling stains, sags</text><text x="516" y="230">and drips</text>
+    <text x="516" y="276">Water runs down inside</text><text x="516" y="294">the wall cavity</text>
+    <text x="516" y="340">Drywall wicks water up</text><text x="516" y="358">from the floor</text>
+    <text x="516" y="404">Carpet pad carries it under</text><text x="516" y="422">the wall to the next room</text>
+  </g>
+  <text x="30" y="466" font-size="12" fill="#475866">Simplified cutaway of a one-story house on a concrete slab.</text>
+</svg>

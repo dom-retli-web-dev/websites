@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 430" width="720" height="430" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title>The three categories of water damage</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#475866"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="430" rx="14" fill="#f3f7f9"/>
+  <text x="24" y="38" font-size="19" font-weight="700" fill="#13212b">The three categories of water damage</text>
+  <text x="24" y="60" font-size="13" fill="#475866">From the IICRC S500 water damage standard used by restoration companies</text>
+
+  <!-- Category 1 -->
+  <rect x="20" y="80" width="216" height="290" rx="12" fill="#e6f2fa" stroke="#9fcbe6" stroke-width="2"/>
+  <path d="M128 98 C116 116 108 126 108 138 a20 20 0 0 0 40 0 C148 126 140 116 128 98z" fill="#5aa6d6"/>
+  <g font-size="14" fill="#13212b">
+    <text x="128" y="186" text-anchor="middle" font-size="17" font-weight="700">Category 1</text>
+    <text x="128" y="206" text-anchor="middle" font-weight="700" fill="#136f9e">Clean water</text>
+    <text x="36" y="236" font-weight="700">Sources</text>
+    <text x="36" y="254">Supply line, water heater,</text>
+    <text x="36" y="272">ice maker, sink overflow</text>
+    <text x="36" y="302" font-weight="700">Usually means</text>
+    <text x="36" y="320">Carpet and drywall can</text>
+    <text x="36" y="338">often be dried if work</text>
+    <text x="36" y="356">starts quickly</text>
+  </g>
+
+  <!-- Category 2 -->
+  <rect x="252" y="80" width="216" height="290" rx="12" fill="#eef0f2" stroke="#b7c0c7" stroke-width="2"/>
+  <path d="M360 98 C348 116 340 126 340 138 a20 20 0 0 0 40 0 C380 126 372 116 360 98z" fill="#8a9aa6"/>
+  <g font-size="14" fill="#13212b">
+    <text x="360" y="186" text-anchor="middle" font-size="17" font-weight="700">Category 2</text>
+    <text x="360" y="206" text-anchor="middle" font-weight="700" fill="#475866">Gray water</text>
+    <text x="268" y="236" font-weight="700">Sources</text>
+    <text x="268" y="254">Washer or dishwasher</text>
+    <text x="268" y="272">discharge, toilet overflow</text>
+    <text x="268" y="290">with no waste</text>
+    <text x="268" y="320" font-weight="700">Usually means</text>
+    <text x="268" y="338">Cleaning and treatment,</text>
+    <text x="268" y="356">and the pad is thrown out</text>
+  </g>
+
+  <!-- Category 3 -->
+  <rect x="484" y="80" width="216" height="290" rx="12" fill="#0f3b57"/>
+  <path d="M592 98 C580 116 572 126 572 138 a20 20 0 0 0 40 0 C612 126 604 116 592 98z" fill="#b08a5a"/>
+  <g font-size="14" fill="#ffffff">
+    <text x="592" y="186" text-anchor="middle" font-size="17" font-weight="700">Category 3</text>
+    <text x="592" y="206" text-anchor="middle" font-weight="700" fill="#ff9a80">Black water</text>
+    <text x="500" y="236" font-weight="700">Sources</text>
+    <text x="500" y="254">Sewage backup, toilet</text>
+    <text x="500" y="272">with waste, floodwater</text>
+    <text x="500" y="290">from outside</text>
+    <text x="500" y="320" font-weight="700">Usually means</text>
+    <text x="500" y="338">Soaked carpet, pad and</text>
+    <text x="500" y="356">drywall come out</text>
+  </g>
+
+  <path d="M128 378 C128 400 160 404 196 404" stroke="#475866" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+  <text x="208" y="409" font-size="13" fill="#475866">Clean water left a day or two can be treated as Category 2</text>
+</svg>
