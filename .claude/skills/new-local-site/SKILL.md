@@ -74,14 +74,6 @@ still missing:
 
 Do not ask about brand name, colors, services, towns, page list or wording. Those are yours.
 
-**Overlap check (before anything else):** list the repo's site folders and the niche funnel's picks
-(`tools/niche-check/verify/verified.csv`, `queue.csv`). If a site in the same trade already exists, or is
-planned, within about 25 miles of the new main town, stop and tell the user: the new town belongs on that
-site as a town page, not on a new domain. Google's spam policies name multiple sites aimed at nearby
-cities that funnel to one place as doorway abuse, and a separate company look on each makes it worse,
-not better. Examples: Katy roofing is already a Cypress town page; Pearland and League City are under 20
-miles apart, so they would share one roofing site, with the other town as a town page.
-
 ## Phase 1: Research (before writing anything)
 
 Read `references/seo-playbook.md`. Use WebSearch (send several searches per turn) and record every fact
@@ -216,10 +208,7 @@ plain words:
   ownership, affiliation or primary purpose.
 - **No FAQPage schema, no review or rating schema, no address in schema.** Google shows FAQ rich results
   only for government and health sites, rating markup without real reviews is a manual-action risk,
-  and a service-area referral site has no public office.
-- **One site per trade per service radius.** Nearby towns become town pages, never new domains (see the
-  overlap check in Phase 0).
-- **No town page for the main city, no service x town grid.** Both produce near-duplicate pages, which
+  and a service-area referral site has no public office.- **No town page for the main city, no service x town grid.** Both produce near-duplicate pages, which
   Google treats as doorway pages and scaled content abuse.
 - **No indexing services, link packages, PBNs or Google Business Profile without a real address.**
   These either do nothing or get the domain penalized. GBP belongs to the renter, at their address.

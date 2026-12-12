@@ -165,9 +165,7 @@ Never add:
 | Scaled content abuse | Many thin pages made for search | 5 or 6 services, 5 or 6 towns, depth per page |
 | Fake reviews / ratings | Testimonials, star schema | Banned phrases in the audit; no review schema |
 | Misleading business info | Fake address, "our crew", a contractor schema type | No address, plain disclosure, Organization schema, audit bans |
-| Hidden purpose | Company look with who-does-the-work moved to fine print | One plain sentence in the footer, homepage, About and How It Works |
-| Doorway network | Several domains for nearby towns in the same trade, all feeding one offer | One site per trade per service radius; nearby towns become town pages on the existing site |
-| Link schemes | Bought links, PBNs, link packages | Don't. Earn local mentions instead |
+| Hidden purpose | Company look with who-does-the-work moved to fine print | One plain sentence in the footer, homepage, About and How It Works || Link schemes | Bought links, PBNs, link packages | Don't. Earn local mentions instead |
 | Keyword stuffing | Town name in every sentence | Read it aloud; the keyword goes where a person would put it |
 
 ## 9. Off-page: links and mentions
