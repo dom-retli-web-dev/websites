@@ -1,12 +1,8 @@
 #!/usr/bin/env python3
-"""Zone settings for every site's domain, so a new site needs no clicks in the Cloudflare dashboard.
+"""Zone settings for every site's domain, so a new site needs fewer clicks in the Cloudflare dashboard.
 
 1. Always Use HTTPS: Cloudflare 301-redirects http:// to https:// before a request reaches a Worker.
-2. Crawler Hints: Cloudflare tells Bing, Yandex and the other IndexNow search engines when a page
-   changes (a cache miss after a deploy), so they recrawl it sooner. Cloudflare documents only the
-   dashboard toggle; this uses the flag behind it. If Cloudflare refuses, the job prints a warning
-   with the dashboard steps and carries on.
-3. Email spoofing records, for domains that never send email: an SPF record and a DMARC record with
+2. Email spoofing records, for domains that never send email: an SPF record and a DMARC record with
    p=reject, so mail servers reject anyone faking mail from the domain. The SPF record is the one
    Cloudflare Email Routing itself adds, so forwarding contact@<domain> to an inbox still works.
    Existing records are never changed. A domain is skipped when it is in SENDS_EMAIL, when its mail
@@ -14,6 +10,9 @@
 
 The domains are the same ones make_config.py gives a www. redirect. Only what is missing or off is
 changed, so running this again changes nothing.
+
+Crawler Hints is not here: Cloudflare refuses to change it with an API token (HTTP 403 even with
+Zone Settings, DNS and Cache Rules permissions), so it stays a dashboard switch (README.md).
 
 The deploy workflow runs it. It needs CLOUDFLARE_API_TOKEN with the Zone permissions "Zone: Read",
 "Zone Settings: Edit" and "DNS: Edit" (see README.md). CLOUDFLARE_ACCOUNT_ID, if set, limits the
@@ -97,24 +96,6 @@ def always_https(zone):
     else:
         call("PATCH", path, {"value": "on"})
         print(f"{zone['name']}: turned Always Use HTTPS on")
-
-
-def crawler_hints(zone):
-    """Never fails the job: the flag is undocumented, so a refusal becomes a warning."""
-    path = f"/zones/{zone['id']}/flags/products/cache"
-    try:
-        flags = call("GET", path)
-        if isinstance(flags, dict) and flags.get("crawlhints_enabled") is True:
-            print(f"{zone['name']}: Crawler Hints already on")
-            return
-    except ApiError:
-        pass  # reading may be refused even where writing works; try the change anyway
-    try:
-        call("POST", path + "/changes", {"feature": "crawlhints_enabled", "value": True})
-        print(f"{zone['name']}: turned Crawler Hints on")
-    except ApiError as err:
-        print(f"::warning::{zone['name']}: Cloudflare refused to turn Crawler Hints on ({err}). "
-              "Turn it on in the dashboard: the domain → Caching → Configuration → Crawler Hints.")
 
 
 def txt_value(record):
@@ -204,7 +185,6 @@ def main():
                             " (README.md, One-time setup).")
                 print(f"::error::{zone['name']}: {err}.{hint}")
                 failed = True
-        crawler_hints(zone)
 
     sys.exit(1 if failed else 0)
 

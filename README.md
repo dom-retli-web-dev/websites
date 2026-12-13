@@ -57,8 +57,8 @@ The steps below are what happens underneath.
 3. Static site: put the files in `example.com/public/`, copy
    `basementwaterproofingakronohio.com/wrangler.jsonc`, and change `name` and the `routes` pattern.
 4. Push to `main`. The workflow creates the Worker and attaches the domain, attaches
-   `www.` + the domain to the shared redirect Worker, turns on Always Use HTTPS and Crawler Hints,
-   and adds SPF and DMARC records (see **Zone settings** below).
+   `www.` + the domain to the shared redirect Worker, turns on Always Use HTTPS, and adds SPF and
+   DMARC records (see **Zone settings** below).
    Don't add a `www` DNS record or redirect rule in the dashboard: an existing `www` record blocks
    the attach.
 
@@ -73,8 +73,10 @@ Once the site is live, once per domain:
       `contact@` + the domain to your inbox. Every kit page shows that address, so it has to work.
       Send a test message from a phone. The SPF record the deploy added is the one Email Routing
       expects, so the setup finds it already in place.
-- [ ] **If the deploy warned about Crawler Hints:** turn it on by hand, the domain → **Caching** →
-      **Configuration** → **Crawler Hints**.
+- [ ] **Cloudflare → the domain → Caching → Configuration → Crawler Hints: on.** Cloudflare then
+      tells Bing and the other IndexNow search engines when a page changes, so they recrawl it
+      sooner (Google doesn't use IndexNow). It can't be automated: Cloudflare refuses the change
+      from an API token, even one with Zone Settings, DNS and Cache Rules permissions.
 
 ## www redirects
 
@@ -96,10 +98,6 @@ domains whenever the www redirects are redeployed. It only turns on what is off 
 missing; it never edits an existing DNS record.
 
 - **Always Use HTTPS:** 301-redirects `http://` to `https://`.
-- **Crawler Hints:** Cloudflare tells Bing and the other IndexNow search engines when a page
-  changes, so they recrawl it sooner (Google doesn't use IndexNow). Cloudflare documents only the
-  dashboard toggle, so the job uses the flag behind it. If Cloudflare refuses, the job shows a
-  warning (not a failure) and the toggle has to be turned on by hand.
 - **SPF and DMARC records,** for domains that never send email: `v=spf1
   include:_spf.mx.cloudflare.net ~all` (Cloudflare Email Routing's own record, so forwarding
   `contact@` still works) and `_dmarc` `v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s`. Mail

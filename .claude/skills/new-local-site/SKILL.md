@@ -206,8 +206,8 @@ plain words:
    so the user knows which 5 or 6 photos to send. The site can go live before they arrive.
 5. The push command.
 6. After it is live: the checklist in `references/launch-and-handover.md` (Search Console Domain
-   property and sitemap, Bing import, Email Routing for `contact@`, WhatConverts, no indexers).
-   Crawler Hints, SPF and DMARC are set by the deploy; mention Crawler Hints only if its job warned.
+   property and sitemap, Bing import, Crawler Hints, Email Routing for `contact@`, WhatConverts, no
+   indexers). SPF and DMARC are set by the deploy.
 
 ## Rules that never bend, and why
 

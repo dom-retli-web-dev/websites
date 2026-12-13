@@ -4,8 +4,8 @@
 # On a push to main, only the sites whose folders changed are deployed.
 # Run it by hand from the Actions tab to redeploy one site, or "all".
 # A shared Worker (tools/www-redirect) sends www.<domain> to <domain> for every site,
-# and every site's zone gets Always Use HTTPS (http:// -> https://), Crawler Hints, and
-# SPF and DMARC records that stop anyone faking email from the domain (zone_settings.py).
+# and every site's zone gets Always Use HTTPS (http:// -> https://) and SPF and DMARC
+# records that stop anyone faking email from the domain (zone_settings.py).
 #
 # Needs a GitHub environment named "production" holding two secrets:
 #   CLOUDFLARE_API_TOKEN   (Cloudflare "Edit Cloudflare Workers" token, plus the Zone
@@ -191,7 +191,7 @@ jobs:
         run: npx --yes wrangler@4 deploy --config wrangler.generated.json
 
   zone-settings:
-    name: Zone settings (HTTPS, Crawler Hints, email records)
+    name: Zone settings (HTTPS, email records)
     needs: detect
     if: needs.detect.outputs.domains == 'true'
     runs-on: ubuntu-latest
@@ -204,7 +204,7 @@ jobs:
 
       # Same domains as the www redirects. Only settings that are off and records that are
       # missing are changed; existing DNS records are never edited.
-      - name: Turn on Always Use HTTPS and Crawler Hints, add SPF and DMARC
+      - name: Turn on Always Use HTTPS, add SPF and DMARC
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

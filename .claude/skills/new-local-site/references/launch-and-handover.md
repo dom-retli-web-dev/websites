@@ -21,21 +21,21 @@
 
 1. **GitHub → Actions → Deploy sites:** the run for the new folder should be green. The first deploy
    creates the Worker, attaches the domain and `www.` redirect, and its **Zone settings** job turns on
-   Always Use HTTPS and Crawler Hints and adds the SPF and DMARC records (README, "Zone settings").
-   If that job shows a Crawler Hints warning, the user turns the toggle on by hand: the domain →
-   Caching → Configuration → Crawler Hints.
+   Always Use HTTPS and adds the SPF and DMARC records (README, "Zone settings").
 2. **Open the site** on a phone: homepage loads on the bare domain, `www.` redirects, the call button
    dials, and a test form submission arrives (Formspree asks to confirm the email on the first one).
 3. **Google Search Console:** Add property → **Domain** (not URL prefix) → verify through Cloudflare when
    offered → Sitemaps → submit `https://<domain>/sitemap.xml` → URL Inspection → Request indexing for the
    homepage and each service page. Ignore "Page with redirect" for the http and www versions.
 4. **Bing Webmaster Tools:** sign in → Import from Google Search Console. Covers Bing, DuckDuckGo, Yahoo.
-5. **Cloudflare → the domain → Email → Email Routing → Get started:** add `contact@<domain>` (or the
+5. **Cloudflare → the domain → Caching → Configuration → Crawler Hints: on.** Sends IndexNow pings when
+   pages change. Cloudflare refuses this change from an API token, so the deploy can't do it.
+6. **Cloudflare → the domain → Email → Email Routing → Get started:** add `contact@<domain>` (or the
    `email` set in `site.json`) forwarding to the user's inbox, and confirm the destination address once.
    Every page shows that address and the schema lists it, so it has to work: a real business answers its
    email, and a bounce tells a visitor the opposite. Send a test message from a phone to check. The SPF
    record the deploy added is Email Routing's own, so the setup finds it in place.
-6. **Do not** buy indexing services, link packages or directory blasts (see `seo-playbook.md` section 9).
+7. **Do not** buy indexing services, link packages or directory blasts (see `seo-playbook.md` section 9).
 
 ## When LeadSmart and WhatConverts are set up
 

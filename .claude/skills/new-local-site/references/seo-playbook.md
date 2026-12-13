@@ -188,8 +188,8 @@ penalized domain can't be rented.
   Cloudflare DNS, submit `/sitemap.xml`, and use URL Inspection → Request indexing for the homepage and
   service pages. Ignore "Page with redirect" for the http and www URLs.
 - **Bing Webmaster Tools:** import from Search Console (one click), which also feeds DuckDuckGo and Yahoo.
-- **Cloudflare Crawler Hints:** the deploy turns it on (README, "Zone settings"); by hand only if the
-  deploy warned. It pings IndexNow (Bing, Yandex and others) when pages change. Google doesn't use
+- **Cloudflare Crawler Hints:** turn on by hand (Caching → Configuration); the deploy can't, because
+  Cloudflare refuses the change from an API token. It pings IndexNow (Bing, Yandex and others) when pages change. Google doesn't use
   IndexNow; it uses the sitemap.
 - **What to watch:** Search Console Performance (queries, pages, average position), Coverage/Pages for
   "Crawled, currently not indexed" (usually a thin or duplicate page: improve it), and call/form counts
