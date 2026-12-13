@@ -65,7 +65,7 @@ here with its source, so it can be rechecked. Recheck everything once a year. La
 | April 11, 2016 Wylie hail: early estimates of 80% of homes and businesses damaged; mayor said about 12,000 of 15,000 homes | Wylie | https://www.cbsnews.com/dfw/news/hailstorm-damaged-80-percent-of-wylie-homes/ ; https://www.nbcdfw.com/news/local/wylie-hailstorm-damaged-12000-homes-estimate/190179/ ; NWS: https://www.weather.gov/fwd/20160411 | 2026-12-12 |
 | Rockwall: 47,251 people (2020 Census); county seat of Rockwall County, the smallest Texas county by area; ZIPs 75032 and 75087 | Rockwall | https://www.census.gov/quickfacts/rockwallcitytexas ; https://www.texasalmanac.com/places/rockwall-county | 2026-12-12 |
 | Rockwall: median year built 2003; 62% built 2000 or later; 8.5% before 1980 (ACS 2020-2024) | Rockwall | https://censusreporter.org/profiles/16000US4862828-rockwall-tx/ | 2026-12-12 |
-| Town and lake positions on the service area map | Service areas map | Census Gazetteer 2024 place file: https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html | 2026-12-12 |
+| Service area map | Service areas page | Screenshot of Google Maps supplied by the owner (Garland city limits shown); credited "Map data © 2026 Google" in the caption, as Google requires for map images on websites | 2026-12-12 |
 
 ## Photos
 
@@ -82,5 +82,5 @@ with ffmpeg, metadata stripped.
 | roofer-shingles-allen-tx.jpg (1200x800) | Ceiling Water Damage | https://www.pexels.com/photo/professional-roofing-installation-in-allen-texas-37677394/ | Ryan Stephens | Pexels License | placeholder |
 
 Original diagrams drawn for this site (SVG, no license needed): water-path-diagram.svg (home),
-water-categories-diagram.svg (sewage backup), texas-mold-rules-diagram.svg (mold),
-water-damage-service-area-map.svg (service areas).
+water-categories-diagram.svg (sewage backup), texas-mold-rules-diagram.svg (mold).
+The service area map (water-damage-service-area-map.png, 546x457) is the owner's Google Maps screenshot.
