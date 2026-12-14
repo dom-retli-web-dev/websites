@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Coral Springs, Florida, USA",
+    "locationLabel": "Coral Springs, Florida, USA",
+    "locationCode": 9051769
+  },
+  "fetchedAt": "2026-12-13T09:06:16",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-coral-springs-florida",
+  "report": {
+    "slug": "water-damage-coral-springs-florida",
+    "niche": "water damage",
+    "locationName": "Coral Springs,Florida,United States",
+    "locationCode": 9051769,
+    "overall": 68,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 50,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 82,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 92,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-13T14:06:15.902Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 40 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Coral Springs is showing, and the weakest business in it only has 14 reviews. And 2 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 40,
+      "avgCompIdx": 4,
+      "packCount": 3,
+      "weakestReviews": 14,
+      "packAvgReviews": 42,
+      "packMaxReviews": 81,
+      "noWebsiteCount": 2,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage coral springs",
+          "volume": 40,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Speedy Water Damage Restoration Coral Springs",
+          "rating": 4.9,
+          "reviews": 81,
+          "hasWebsite": true
+        },
+        {
+          "title": "Water Restoration Emergency, LLC",
+          "rating": 5,
+          "reviews": 14,
+          "hasWebsite": false
+        },
+        {
+          "title": "QuickDry Restoration Coral Springs",
+          "rating": 5,
+          "reviews": 30,
+          "hasWebsite": false
+        }
+      ]
+    }
+  }
+}

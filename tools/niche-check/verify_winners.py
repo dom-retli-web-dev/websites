@@ -24,6 +24,7 @@ Writes:
 Examples:
   python3 verify_winners.py                       # the top towns, picked by settings.ini [verify]
   python3 verify_winners.py --town "Cypress, TX"  # just this town (repeat --town for more)
+  python3 verify_winners.py --town "Everett, WA" --job "water damage"   # just one of its jobs
   python3 verify_winners.py --top 3               # the top 3 instead of max_towns
   python3 verify_winners.py --fresh               # search Google again even if already done today
   python3 verify_winners.py --town "Cypress, TX" --search-counts   # add searches from the town
@@ -156,7 +157,6 @@ def load_settings(path: Path = opp.SETTINGS_FILE) -> dict:
         "extra_directories": set(listed("extra_directories", "")),
         **count_settings(cp),
         "call_rate": opp.load_settings(path)["call_rate"],
-        "booking_rate": opp.load_settings(path)["booking_rate"],
     }
 
 
@@ -188,11 +188,13 @@ def load_login(path: Path = ENV_FILE) -> tuple[str, str] | None:
 
 
 # ------------------------------------------------------------------ which towns
-def pick_towns(settings: dict, towns: list[str], top: int | None) -> list[dict]:
+def pick_towns(settings: dict, towns: list[str], top: int | None, job: str | None = None) -> list[dict]:
     if not opp.OPPORTUNITIES_FILE.exists():
         sys.exit("No opportunities.csv yet. Run `python3 opportunities.py rank` first.")
     with opp.OPPORTUNITIES_FILE.open(newline="") as fh:
         rows = list(csv.DictReader(fh))
+    if job:
+        rows = [r for r in rows if r["search_phrase"].lower() == job.strip().lower()]
 
     if towns:
         picked = []
@@ -613,8 +615,7 @@ def check_town(row: dict, serp: Serp | None, rdap: Rdap, settings: dict, offers:
                       "payout_before": row["checked_payout"],
                       "terms": offers.get(row["offer"], {}).get("terms", "")}
     # No zips on file for the town: today's payout is unknown, so keep the ranked one.
-    t["value_per_call"] = (opp.value_per_call(typical, row["pays_on"], settings) if typical is not None
-                           else float(row["value_per_call"] or 0))
+    t["value_per_call"] = typical if typical is not None else float(row["value_per_call"] or 0)
     t["est_now"] = float(row["town_searches_mo"] or 0) * settings["call_rate"] * t["value_per_call"]
 
     # 3. Searches from inside the town (only when asked: it costs more than the rest together)
@@ -698,13 +699,12 @@ def summary_lines(t: dict, settings: dict) -> dict:
     elif t.get("counts_error"):
         lines["town_counts"] = f"not checked ({t['counts_error']})"
 
-    unit = "call" if row["pays_on"] == "call" else "appointment"
     if ls["zips_now"] == 0:
         lines["leadsmart"] = f"no longer lists this offer in the town's zips (export {ls['export']})"
     else:
         spread = (f"{_money(ls['payout_min'])}-{_money(ls['payout_max'])}, typical {_money(ls['payout_now'])}"
                   if ls["payout_min"] != ls["payout_max"] else _money(ls["payout_now"]))
-        lines["leadsmart"] = (f"{spread} per {unit} in {ls['zips_now']} of "
+        lines["leadsmart"] = (f"{spread} per call in {ls['zips_now']} of "
                               f"{ls['zips_before']} zips (export {ls['export']})")
         if ls["payout_now"] is not None and abs(ls["payout_now"] - ls["payout_before"]) > 0.005:
             lines["leadsmart"] += f"; was {_money(ls['payout_before'])} when checked"
@@ -838,6 +838,8 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Check the best towns in opportunities.csv and say how each looks.")
     p.add_argument("--town", action="append", default=[], metavar='"CITY, ST"',
                    help="check this town (repeat for more); default: the top towns by settings.ini [verify]")
+    p.add_argument("--job", help='only this job, by its search phrase (e.g. "water damage"); '
+                                 "without it, --town checks every job found for the town")
     p.add_argument("--top", type=int, help="check this many top towns instead of max_towns")
     p.add_argument("--fresh", action="store_true",
                    help="look up again even if already done (Google results today, search counts this month)")
@@ -846,7 +848,7 @@ def main(argv: list[str] | None = None) -> int:
     args = p.parse_args(argv)
 
     settings = load_settings()
-    picked = pick_towns(settings, args.town, args.top)
+    picked = pick_towns(settings, args.town, args.top, args.job)
     if not picked:
         print("No towns to check. Loosen [verify] in settings.ini or name one with --town.")
         return 1

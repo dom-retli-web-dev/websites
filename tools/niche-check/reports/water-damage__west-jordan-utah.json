@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "West Jordan, Utah, USA",
+    "locationLabel": "West Jordan, Utah, USA",
+    "locationCode": 1027010
+  },
+  "fetchedAt": "2026-12-13T09:01:54",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-west-jordan-utah",
+  "report": {
+    "slug": "water-damage-west-jordan-utah",
+    "niche": "water damage",
+    "locationName": "West Jordan,Utah,United States",
+    "locationCode": 1027010,
+    "overall": 48,
+    "grade": "D",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 44,
+        "grade": "D",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 50,
+        "grade": "D",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-13T14:01:54.831Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack here is dug in. The weakest business already has 306 reviews, so cracking it takes patience. Competition is the catch here. The results are held by established players, so ranking takes patience and a real content push. Honestly, the numbers say look elsewhere. There are thousands of niche and city combos out there, and plenty score way better than this one.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 306,
+      "packAvgReviews": 842,
+      "packMaxReviews": 1900,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "SERVPRO of West Jordan",
+          "rating": 4.7,
+          "reviews": 306,
+          "hasWebsite": true
+        },
+        {
+          "title": "Five Point Restoration",
+          "rating": 4.7,
+          "reviews": 320,
+          "hasWebsite": true
+        },
+        {
+          "title": "Utah Water and Fire",
+          "rating": 4.9,
+          "reviews": 1900,
+          "hasWebsite": false
+        }
+      ]
+    }
+  }
+}

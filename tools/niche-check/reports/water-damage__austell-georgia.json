@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Austell, Georgia, USA",
+    "locationLabel": "Austell, Georgia, USA",
+    "locationCode": 1015257
+  },
+  "fetchedAt": "2026-12-13T09:02:13",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-austell-georgia",
+  "report": {
+    "slug": "water-damage-austell-georgia",
+    "niche": "water damage",
+    "locationName": "Austell,Georgia,United States",
+    "locationCode": 1015257,
+    "overall": 59,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-13T14:02:13.328Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Austell and the incumbents are beatable. The weakest one sits at 54 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 54,
+      "packAvgReviews": 88,
+      "packMaxReviews": 114,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "Rainbow Restoration of Douglasville",
+          "rating": 5,
+          "reviews": 96,
+          "hasWebsite": true
+        },
+        {
+          "title": "Dry Pros",
+          "rating": 5,
+          "reviews": 114,
+          "hasWebsite": true
+        },
+        {
+          "title": "Win Win Emergency Corporation",
+          "rating": 4.9,
+          "reviews": 54,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

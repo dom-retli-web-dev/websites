@@ -77,13 +77,11 @@ That runs four steps. The last three also run on their own (`shortlist`, `run`, 
    about 6 minutes for ~260,000 rows. If today's file is already there it is not fetched again; if
    LeadSmart is mid-refresh it waits for the next run and uses the newest saved file. To download
    on its own: `python3 tools/niche-check/leadsmart.py --download` (`--force` fetches again).
-   The file has the button's columns plus `offer_key` and `pays_on` (call or appointment, from
-   LeadSmart's own offer groups). `daily --no-download` skips this step; `daily --export FILE` uses
-   a file you exported by hand.
+   The file has the button's columns plus `offer_key`. `daily --no-download` skips this step;
+   `daily --export FILE` uses a file you exported by hand.
 1. **shortlist**: reads the export, fills in missing cities (see below), combines zips into
-   cities, and keeps the city x offer pairs that pass `settings.ini`: minimum payout (separate for
-   per-call and per-appointment offers), city size, states. They go into `queue.csv`, highest value
-   per call first. Already-checked pairs keep their results, unless their offer's search phrase
+   cities, and keeps the city x offer pairs that pass `settings.ini`: minimum payout per call, city
+   size, states. They go into `queue.csv`, highest payout first. Already-checked pairs keep their results, unless their offer's search phrase
    changed in `offers.csv`: then they go back in the queue to be checked with the new phrase.
    A checked pair that drops out of the shortlist (say its payout fell below the minimum)
    stays in, always at today's payout, with a note in `queue.csv` saying why.
@@ -107,15 +105,16 @@ That runs four steps. The last three also run on their own (`shortlist`, `run`, 
 
 Files you edit:
 
-- `offers.csv`: each LeadSmart offer's search phrase for the niche checker, whether it pays per
-  call or per booked appointment, `include` (set `no` to skip an offer), and `terms` (the offer's
-  call rules once LeadSmart tells you them; see below).
-- `settings.ini`: the thresholds and the guesses behind the earnings estimate (call rate,
-  booking rate). Every setting has a comment.
+- `offers.csv`: each LeadSmart offer's search phrase for the niche checker, `include` (set `no` to
+  skip an offer), and `terms` (the offer's call rules as LeadSmart gave them). Its header also
+  says how LeadSmart pays.
+- `settings.ini`: the thresholds and the guess behind the earnings estimate (call rate). Every
+  setting has a comment.
 
-Value per call: a per-call offer is worth its payout; a per-appointment offer is worth its payout
-x the booking rate (one booked job per three calls by default). Pest control's "$1–$75" range
-counts as its midpoint.
+Value per call: every LeadSmart offer is paid per call, never per booked appointment (LeadSmart's
+answers, Dec 2026). So a call is worth the offer's typical top payout across the town's zips. That
+is a best case: calls at night, at weekends or to lower bidders pay less, and some payouts are
+taken back within the week. Pest control's "$1–$75" range counts as its midpoint.
 
 **Searches a month, and why there are three columns.** The niche checker's count can't be taken
 as it is (checked 7 Dec 2026):
@@ -194,9 +193,8 @@ names. All of these are in `[verify]` in `settings.ini`. For each town:
      one of the two.
 2. **LeadSmart:** whether it still lists the offer in the town's zips, at what payout, from the
    newest export. Every estimate in the report uses this payout, not the one when the town was
-   ranked. LeadSmart's data has no call rules, so ask them once per offer about minimum call
-   length, hours, and repair vs replacement. Note the answers in the `terms` column of
-   `offers.csv`. Each report then shows them, and the script reminds you while they're blank.
+   ranked. Each report also shows the offer's call rules from the `terms` column of `offers.csv`,
+   and reminds you if an offer has none.
 3. **Domain names:** which of the `domains` patterns in settings.ini aren't registered yet
    (katyroofingpros.com, ...). A registrar may still charge a premium price for some.
 

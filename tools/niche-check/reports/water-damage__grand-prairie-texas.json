@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Grand Prairie, Texas, USA",
+    "locationLabel": "Grand Prairie, Texas, USA",
+    "locationCode": 1026439
+  },
+  "fetchedAt": "2026-12-10T20:49:23",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-grand-prairie-texas",
+  "report": {
+    "slug": "water-damage-grand-prairie-texas",
+    "niche": "water damage",
+    "locationName": "Grand Prairie,Texas,United States",
+    "locationCode": 1026439,
+    "overall": 53,
+    "grade": "D",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 54,
+        "grade": "D",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 63,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-11T01:49:23.351Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 10 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Grand Prairie and the incumbents are beatable. The weakest one sits at 121 reviews, which takes work but is very doable. Competition is the catch here. The results are held by established players, so ranking takes patience and a real content push. Honestly, the numbers say look elsewhere. There are thousands of niche and city combos out there, and plenty score way better than this one.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 10,
+      "avgCompIdx": 0,
+      "packCount": 3,
+      "weakestReviews": 121,
+      "packAvgReviews": 591,
+      "packMaxReviews": 1400,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage grand prairie",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Any Hour Water and Fire",
+          "rating": 5,
+          "reviews": 252,
+          "hasWebsite": false
+        },
+        {
+          "title": "American Water Damage of DFW",
+          "rating": 4.4,
+          "reviews": 1400,
+          "hasWebsite": true
+        },
+        {
+          "title": "Paul Davis Restoration Central DFW",
+          "rating": 4.9,
+          "reviews": 121,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

@@ -3,9 +3,11 @@
 
 --download fetches the same data as the "Export CSV" button on
 https://affiliate-bid-coverage.leadsmartinc.com, the same way the button does: the page's own
-database queries, one offer at a time, 1,000 rows per request. It adds two columns the button
-leaves out: offer_key, and pays_on ("appointment" for offers LeadSmart groups under
-"CPL Call (Pay on Appointment)", "call" for its "Main" group).
+database queries, one offer at a time, 1,000 rows per request. It adds one column the button
+leaves out: offer_key. The page's offer list also carries group names such as "CPL Call (Pay on
+Appointment)". They are left out: they contradict each other (Plumbing is "Main" in one field and
+"Pay on Appointment" in the other), and LeadSmart said in Dec 2026 that every offer is paid per
+call (see offers.csv).
 
 The export has one row per zip x offer. About 1 in 9 rows has a zip but no city. Cities are
 filled in this order:
@@ -57,7 +59,7 @@ USER_AGENT = "niche-check-script/1.0"
 EXCLUDED_GROUPS = {"legal", "facebook marketplace"}
 PEST_CONTROL_RANGE = "$1–$75"  # the page shows this instead of a number for pest control
 EXPORT_FIELDS = ["zip", "city", "state", "ringba_offer_name", "top_payout", "last_updated",
-                 "offer_key", "pays_on"]
+                 "offer_key"]
 
 SOURCE_LEADSMART = "leadsmart"
 SOURCE_SAME_FILE = "same zip, other row"
@@ -164,8 +166,7 @@ class CoverageApi:
             group = v.get("offer_group") or v.get("group_label") or "Other"
             if group.lower() in EXCLUDED_GROUPS or key in out:
                 continue
-            out[key] = {"key": key, "name": v.get("offer_name") or v.get("name"), "group": group,
-                        "pays_on": "appointment" if "appointment" in group.lower() else "call"}
+            out[key] = {"key": key, "name": v.get("offer_name") or v.get("name"), "group": group}
         return list(out.values())
 
     def bids(self, offer_key: str, page: int = 1000) -> list[dict]:
@@ -207,12 +208,11 @@ def download_export(folder: Path = LEADSMART_DIR, force: bool = False) -> Path |
               f"still show older payouts.")
 
     offers = api.offers()
-    pays_on = {o["key"]: o["pays_on"] for o in offers}
     rows = []
     for o in offers:
         got = api.bids(o["key"])
         rows.extend(got)
-        print(f"  {clean_offer_name(o['name'])[:50]:50} {len(got):7,} zips  ({o['pays_on']})", flush=True)
+        print(f"  {clean_offer_name(o['name'])[:50]:50} {len(got):7,} zips", flush=True)
 
     rows.sort(key=lambda r: (r["top_payout"] is None, -(r["top_payout"] or 0), r["zip"], r["offer_key"]))
     folder.mkdir(parents=True, exist_ok=True)
@@ -226,7 +226,7 @@ def download_export(folder: Path = LEADSMART_DIR, force: bool = False) -> Path |
             else:
                 payout = f"{float(r['top_payout']):.2f}" if r["top_payout"] is not None else ""
             w.writerow([r["zip"], r["city"] or "", r["state"] or "", clean_offer_name(r["offer_name"] or ""),
-                        payout, r["last_updated"] or "", r["offer_key"], pays_on.get(r["offer_key"], "")])
+                        payout, r["last_updated"] or "", r["offer_key"]])
     tmp.replace(out)
     print(f"Saved {out.name}: {len(rows):,} rows, {len(offers)} offers.")
     if len(rows) < 100_000:
@@ -358,7 +358,7 @@ def city_key(r: dict) -> tuple[str, str]:
 
 
 CITY_FIELDS = [
-    "city", "state", "offer", "pays_on", "payout_typical", "payout_min", "payout_max",
+    "city", "state", "offer", "payout_typical", "payout_min", "payout_max",
     "payout_is_range", "zip_count", "zips_city_looked_up", "city_source", "zips", "last_updated",
 ]
 
@@ -380,8 +380,6 @@ def roll_up_cities(rows: list[dict]) -> list[dict]:
             "city": named[0]["city"],
             "state": named[0]["state"],
             "offer": offer,
-            # From --download exports; blank in exports saved from the page by hand.
-            "pays_on": Counter(r.get("pays_on") or "" for r in rs).most_common(1)[0][0],
             "payout_typical": round(statistics.median(pays), 2),
             "payout_min": min(pays),
             "payout_max": max(pays),

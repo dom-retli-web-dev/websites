@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Edmonds, Washington, USA",
+    "locationLabel": "Edmonds, Washington, USA",
+    "locationCode": 1027576
+  },
+  "fetchedAt": "2026-12-10T20:53:58",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-edmonds-washington",
+  "report": {
+    "slug": "water-damage-edmonds-washington",
+    "niche": "water damage",
+    "locationName": "Edmonds,Washington,United States",
+    "locationCode": 1027576,
+    "overall": 59,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-11T01:53:58.223Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Edmonds and the incumbents are beatable. The weakest one sits at 50 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 50,
+      "packAvgReviews": 136,
+      "packMaxReviews": 252,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "American Water Damage Restoration",
+          "rating": 4.8,
+          "reviews": 106,
+          "hasWebsite": true
+        },
+        {
+          "title": "24Restore",
+          "rating": 5,
+          "reviews": 50,
+          "hasWebsite": true
+        },
+        {
+          "title": "Pacific Rim Complete Restoration",
+          "rating": 4.8,
+          "reviews": 252,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

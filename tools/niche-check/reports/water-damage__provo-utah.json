@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Provo, Utah, USA",
+    "locationLabel": "Provo, Utah, USA",
+    "locationCode": 1026980
+  },
+  "fetchedAt": "2026-12-10T20:53:51",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-provo-utah",
+  "report": {
+    "slug": "water-damage-provo-utah",
+    "niche": "water damage",
+    "locationName": "Provo,Utah,United States",
+    "locationCode": 1026980,
+    "overall": 50,
+    "grade": "D",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 52,
+        "grade": "D",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 50,
+        "grade": "D",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-11T01:53:51.680Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 20 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack here is dug in. The weakest business already has 321 reviews, so cracking it takes patience. Competition is the catch here. The results are held by established players, so ranking takes patience and a real content push. Honestly, the numbers say look elsewhere. There are thousands of niche and city combos out there, and plenty score way better than this one.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 20,
+      "avgCompIdx": 100,
+      "packCount": 3,
+      "weakestReviews": 321,
+      "packAvgReviews": 469,
+      "packMaxReviews": 683,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage provo",
+          "volume": 20,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Western Disaster Cleanup",
+          "rating": 4.9,
+          "reviews": 321,
+          "hasWebsite": true
+        },
+        {
+          "title": "Epic Restoration, LLC",
+          "rating": 4.8,
+          "reviews": 404,
+          "hasWebsite": false
+        },
+        {
+          "title": "Quality Restoration",
+          "rating": 4.9,
+          "reviews": 683,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

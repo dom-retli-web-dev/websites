@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "bathroom remodel",
+    "location": "Issaquah, Washington, USA",
+    "locationLabel": "Issaquah, Washington, USA",
+    "locationCode": 1027615
+  },
+  "fetchedAt": "2026-12-13T09:05:14",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/bathroom-remodel-issaquah-washington",
+  "report": {
+    "slug": "bathroom-remodel-issaquah-washington",
+    "niche": "bathroom remodel",
+    "locationName": "Issaquah,Washington,United States",
+    "locationCode": 1027615,
+    "overall": 81,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 60,
+        "grade": "C",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 86,
+        "grade": "A",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 85,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-13T14:05:14.065Z",
+    "locked": false,
+    "verdict": "A typical bathroom remodel job runs about $8,000 to $25,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $165 to $415 each. Demand is moderate at about 180 monthly searches. There is a pie here, just not a huge one. The map pack in Issaquah is showing, and the weakest business in it only has 12 reviews. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 35.03,
+      "topBid": 51.72,
+      "totalVolume": 180,
+      "avgCompIdx": 31,
+      "packCount": 3,
+      "weakestReviews": 12,
+      "packAvgReviews": 58,
+      "packMaxReviews": 90,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 0.2,
+      "money": {
+        "basis": "industry",
+        "matchedService": "bathroom remodel",
+        "jobValueLow": 8000,
+        "jobValueHigh": 25000,
+        "leadValueLow": 165,
+        "leadValueHigh": 415
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "bathroom remodel issaquah",
+          "volume": 90,
+          "cpc": 46.28
+        },
+        {
+          "keyword": "issaquah bathroom remodel",
+          "volume": 90,
+          "cpc": 23.79
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "BelRed Construction - Bathroom Renovation",
+          "rating": 5,
+          "reviews": 12,
+          "hasWebsite": true
+        },
+        {
+          "title": "American Remodeling Experts",
+          "rating": 5,
+          "reviews": 90,
+          "hasWebsite": true
+        },
+        {
+          "title": "Be Home Remodeling",
+          "rating": 4.9,
+          "reviews": 71,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

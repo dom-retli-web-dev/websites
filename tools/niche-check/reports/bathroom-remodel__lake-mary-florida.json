@@ -1,0 +1,95 @@
+{
+  "query": {
+    "niche": "bathroom remodel",
+    "location": "Lake Mary, Florida, USA",
+    "locationLabel": "Lake Mary, Florida, USA",
+    "locationCode": 1015084
+  },
+  "fetchedAt": "2026-12-13T09:03:49",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/bathroom-remodel-lake-mary-florida",
+  "report": {
+    "slug": "bathroom-remodel-lake-mary-florida",
+    "niche": "bathroom remodel",
+    "locationName": "Lake Mary,Florida,United States",
+    "locationCode": 1015084,
+    "overall": 67,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 64,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-13T14:03:49.339Z",
+    "locked": false,
+    "verdict": "A typical bathroom remodel job runs about $8,000 to $25,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $165 to $415 each. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Lake Mary and the incumbents are beatable. The weakest one sits at 49 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 49,
+      "packAvgReviews": 634,
+      "packMaxReviews": 1800,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "industry",
+        "matchedService": "bathroom remodel",
+        "jobValueLow": 8000,
+        "jobValueHigh": 25000,
+        "leadValueLow": 165,
+        "leadValueHigh": 415
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "bathroom remodel lake mary",
+          "volume": 0,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Complete Remodel LLC",
+          "rating": 5,
+          "reviews": 52,
+          "hasWebsite": true
+        },
+        {
+          "title": "Prestige Kitchen & Bath",
+          "rating": 4.6,
+          "reviews": 49,
+          "hasWebsite": true
+        },
+        {
+          "title": "West Shore Home",
+          "rating": 4.8,
+          "reviews": 1800,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

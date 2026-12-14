@@ -50,7 +50,7 @@ PENDING, DONE, NO_LOCATION, FAILED = "pending", "done", "no location", "failed"
 SHORTLIST_NOTES = ("not in the latest shortlist",)
 
 QUEUE_FIELDS = [
-    "status", "city", "state", "offer", "search_phrase", "pays_on",
+    "status", "city", "state", "offer", "search_phrase",
     "payout_typical", "payout_max", "value_per_call", "zip_count", "zips",
     "checked_payout", "checked_zips",  # LeadSmart's payout and zip count when it was checked
     "location", "report_file", "checked_at", "note", "key",
@@ -64,15 +64,13 @@ def load_settings(path: Path = SETTINGS_FILE) -> dict:
         sys.exit(f"Missing {path.name}.")
     s = cp["shortlist"]
     return {
-        "min_payout_call": s.getfloat("min_payout_call", 50),
-        "min_payout_appointment": s.getfloat("min_payout_appointment", 150),
+        "min_payout": s.getfloat("min_payout", 50),
         "min_zips": s.getint("min_zips", 2),
         "max_zips": s.getint("max_zips", 10),
         "include_zip_only": s.getboolean("include_zip_only", True),
         "states": {x.strip().upper() for x in s.get("states", "").split(",") if x.strip()},
         "max_per_offer": s.getint("max_per_offer", 100),
         "call_rate": cp["estimate"].getfloat("call_rate", 0.03),
-        "booking_rate": cp["estimate"].getfloat("booking_rate", 0.33),
         "min_score": cp["rank"].getint("min_score", 70),
         "min_payout_change": cp.getfloat("alerts", "min_payout_change", fallback=10) / 100,
         "checks_per_run": cp["run"].getint("checks_per_run", 25),
@@ -84,13 +82,6 @@ def load_offers(path: Path = OFFERS_FILE) -> dict[str, dict]:
     with path.open(newline="") as fh:
         rows = csv.DictReader(line for line in fh if not line.lstrip().startswith("#"))
         return {r["offer"].strip(): {k: (v or "").strip() for k, v in r.items()} for r in rows}
-
-
-def value_per_call(payout: float, pays_on: str, settings: dict) -> float:
-    """What one call is worth: the payout for per-call offers, payout x booking rate otherwise."""
-    if pays_on == "call":
-        return payout
-    return payout * settings["booking_rate"]
 
 
 def item_key(city: str, state: str, offer: str) -> str:
@@ -181,24 +172,16 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
     if unknown_offers:
         print("Not in offers.csv, so skipped (add them to check them): " + "; ".join(unknown_offers))
 
-    # How each offer pays: LeadSmart's own grouping (in downloaded exports) wins over offers.csv.
-    live = {c["offer"]: c["pays_on"] for c in cities if c.get("pays_on")}
-    for name, value in sorted(live.items()):
-        listed = offers.get(name, {}).get("pays_on", "").lower()
-        if listed and listed != value:
-            print(f"Note: LeadSmart now groups '{name}' as pays per {value}; offers.csv says {listed}. "
-                  f"Using LeadSmart's.")
-
+    # Every offer is paid per call (offers.csv), so a call is worth the town's typical payout.
+    minimum = settings["min_payout"]
     picked, per_offer, listed_now = [], Counter(), {}
     for c in cities:
         o = offers.get(c["offer"])
         if not o or o.get("include", "yes").lower() == "no" or not o.get("search_phrase"):
             continue
-        pays_on = (live.get(c["offer"]) or o.get("pays_on", "")).lower()
-        minimum = settings["min_payout_call"] if pays_on == "call" else settings["min_payout_appointment"]
         # Every pair LeadSmart lists today, filters or not, so checked pairs that fall out of the
         # shortlist still get today's payout.
-        listed_now[item_key(c["city"] or "zip " + c["zips"], c["state"], c["offer"])] = (c, pays_on, minimum)
+        listed_now[item_key(c["city"] or "zip " + c["zips"], c["state"], c["offer"])] = c
         if c["payout_typical"] < minimum:
             continue
         zip_only = not c["city"]
@@ -215,10 +198,9 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
             "state": c["state"],
             "offer": c["offer"],
             "search_phrase": o["search_phrase"],
-            "pays_on": pays_on or "unknown",
             "payout_typical": c["payout_typical"],
             "payout_max": c["payout_max"],
-            "value_per_call": round(value_per_call(c["payout_typical"], pays_on, settings), 2),
+            "value_per_call": c["payout_typical"],
             "zip_count": c["zip_count"],
             "zips": c["zips"],
             "key": item_key(c["city"] or "zip " + c["zips"], c["state"], c["offer"]),
@@ -243,7 +225,7 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
                 and old[key]["search_phrase"] == item["search_phrase"]):
             kept = dict(old[key])
             for f in ("payout_typical", "payout_max", "value_per_call", "zip_count", "zips",
-                      "search_phrase", "pays_on"):
+                      "search_phrase"):
                 kept[f] = item[f]
             if kept.get("note", "").startswith(SHORTLIST_NOTES):
                 kept["note"] = ""  # back in the shortlist
@@ -255,14 +237,13 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
             # Kept, since it was already checked, but always at today's payout.
             now = listed_now.get(key)
             if now:
-                c, pays_on, minimum = now
                 item.update({
-                    "payout_typical": c["payout_typical"], "payout_max": c["payout_max"],
-                    "value_per_call": round(value_per_call(c["payout_typical"], pays_on, settings), 2),
-                    "zip_count": c["zip_count"], "zips": c["zips"], "pays_on": pays_on or "unknown",
+                    "payout_typical": now["payout_typical"], "payout_max": now["payout_max"],
+                    "value_per_call": now["payout_typical"],
+                    "zip_count": now["zip_count"], "zips": now["zips"],
                 })
                 item["note"] = (f"{SHORTLIST_NOTES[0]}: below the ${minimum:g} payout minimum now"
-                                if c["payout_typical"] < minimum
+                                if now["payout_typical"] < minimum
                                 else f"{SHORTLIST_NOTES[0]}: cut by the per-job cap, town size or states in settings.ini")
             else:
                 item.update({"payout_typical": 0, "payout_max": 0, "value_per_call": 0})
@@ -274,8 +255,6 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
     pending = sum(1 for i in merged if i["status"] == PENDING)
     print(f"{export.name}: {len(capped):,} city x offer pairs pass the filters in settings.ini "
           f"({new:,} new to the queue).")
-    by_type = Counter(i["pays_on"] for i in capped)
-    print("  by how they pay: " + ", ".join(f"{k} {v:,}" for k, v in by_type.most_common()))
     print(f"  queue: {pending:,} waiting to be checked, {len(merged) - pending:,} already checked.")
     alert_changes(before, merged, settings)
     return merged
@@ -406,7 +385,7 @@ def run(settings: dict, checks: int | None = None) -> int:
 
 # --------------------------------------------------------------------- rank
 OPPORTUNITY_FIELDS = [
-    "rank", "best_of_both", "city", "state", "offer", "pays_on", "est_earnings_mo",
+    "rank", "best_of_both", "city", "state", "offer", "est_earnings_mo",
     "payout_change", "est_calls_mo", "ease", "competition_score", "map_pack_score", "map_pack_weakest_reviews",
     "town_searches_mo", "searches_mo", "tool_searches_mo", "name_share", "shares_name_with",
     "company_name_check", "payout_typical", "payout_max", "value_per_call", "good_niche",
@@ -459,7 +438,6 @@ def rank(settings: dict) -> list[dict]:
             "city": item["city"] or "zip " + item["zips"],
             "state": item["state"],
             "offer": item["offer"],
-            "pays_on": item["pays_on"],
             "payout_typical": item["payout_typical"],
             "payout_max": item["payout_max"],
             "value_per_call": vpc,

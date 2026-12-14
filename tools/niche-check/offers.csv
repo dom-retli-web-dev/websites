@@ -2,35 +2,40 @@
 # search_phrase: what to type into the niche checker for this offer (the city is added for you).
 #   Chosen 7 Dec 2026 from Google autocomplete next to city names plus Google Ads volumes from
 #   the niche checker's sub-niche lookup. Evidence: keyword-research.md.
-# pays_on: call = paid for a qualified call (in the service area, real need, 90+ seconds)
-#          appointment = paid only when the call ends in a booked appointment
-#   Source: LeadSmart's own offer groups ("Main" / "CPL Call (Pay on Appointment)"). Exports
-#   downloaded with leadsmart.py --download carry this per row and it overrides this column;
-#   shortlist prints a note if they ever disagree.
 # include: no = never shortlist this offer (e.g. a vertical you won't build sites for).
-# terms: the offer's call rules as LeadSmart gives them (minimum call length, hours, repair vs
-#   replacement, anything else the site should promise or avoid). Wrap in quotes if it has
-#   commas. verify_winners.py shows it next to each town and reminds you while it's blank.
-offer,search_phrase,pays_on,include,terms
-Bath Remodeling,bathroom remodel,call,yes,
-Biohazard,biohazard cleanup,appointment,yes,
-Decking Variable Rate,deck builder,appointment,yes,
-Fire Damage,fire damage restoration,appointment,yes,
-Foundation Repair,foundation repair,appointment,yes,
-Garage Door - Nationwide up to $80,garage door repair,appointment,yes,
-Kitchen Remodeling,kitchen remodel,call,yes,
-Main Appliance Repair - Nationwide - Variable Rate,appliance repair,call,yes,
-Main Electrician - Nationwide - Variable Rate,electrician,call,yes,
-Main Gutters - Nationwide - Variable Rate - Install only,gutters,call,yes,
-Main HVAC - Nationwide - Variable Rate,hvac,call,yes,
-Main Pest Control - Nationwide - Variable Rate,pest control,call,yes,
-Main Plumbing - Nationwide - Variable Rate,plumber,call,yes,
-Main Roofing - Nationwide - Variable Rate,roofing,call,yes,
-Mold Removal,mold remediation,appointment,yes,
-Painting,house painters,appointment,yes,
-Pool Services,pool service,call,yes,
-Siding Services - Up to $120,siding contractor,appointment,yes,
-Solar Inbound - Variable Rate,solar panels,appointment,yes,
-Water Damage Removal,water damage,appointment,yes,
-Waterproofing,basement waterproofing,appointment,yes,
-Windows,window replacement,appointment,yes,
+# terms: the offer's call rules as LeadSmart gives them (anything the site should promise or
+#   avoid). Wrap in quotes if it has commas. verify_winners.py shows it next to each town and
+#   reminds you while it's blank.
+#
+# How LeadSmart pays, the same for every offer (its answers, 13-14 Dec 2026):
+#   - Per phone call only. Nothing is paid per booked appointment or per form.
+#   - Two kinds of buyers share every offer. Duration buyers pay for a call of 90+ seconds from a
+#     real customer in the service area. Intent buyers ignore call length, pay more and may pay
+#     for missed calls, but their payouts show up late and can be taken back within the week.
+#     Intent buyers are most common in water damage, bathroom remodeling and plumbing.
+#   - Fewer buyers and lower payouts at night, at weekends and outside 8am-6pm Central.
+#   - Send calls through the Command Center only (https://leadsmartinc.com/acc).
+#   The coverage page's hidden group names ("CPL Call (Pay on Appointment)") are not how it pays.
+offer,search_phrase,include,terms
+Bath Remodeling,bathroom remodel,yes,per call: 90+ sec or caller intent (intent buyers common: payouts can be taken back within a week); best 8am-6pm Central weekdays
+Biohazard,biohazard cleanup,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Decking Variable Rate,deck builder,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Fire Damage,fire damage restoration,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Foundation Repair,foundation repair,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Garage Door - Nationwide up to $80,garage door repair,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Kitchen Remodeling,kitchen remodel,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Main Appliance Repair - Nationwide - Variable Rate,appliance repair,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Main Electrician - Nationwide - Variable Rate,electrician,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Main Gutters - Nationwide - Variable Rate - Install only,gutters,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Main HVAC - Nationwide - Variable Rate,hvac,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Main Pest Control - Nationwide - Variable Rate,pest control,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Main Plumbing - Nationwide - Variable Rate,plumber,yes,per call: 90+ sec or caller intent (intent buyers common: payouts can be taken back within a week); best 8am-6pm Central weekdays
+Main Roofing - Nationwide - Variable Rate,roofing,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Mold Removal,mold remediation,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Painting,house painters,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Pool Services,pool service,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Siding Services - Up to $120,siding contractor,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Solar Inbound - Variable Rate,solar panels,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Water Damage Removal,water damage,yes,per call: 90+ sec or caller intent (intent buyers common: payouts can be taken back within a week); best 8am-6pm Central weekdays
+Waterproofing,basement waterproofing,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays
+Windows,window replacement,yes,per call: 90+ sec or caller intent; best 8am-6pm Central weekdays

@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "bathroom remodel",
+    "location": "Bellevue, Washington, USA",
+    "locationLabel": "Bellevue, Washington, USA",
+    "locationCode": 1027509
+  },
+  "fetchedAt": "2026-12-13T09:05:02",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/bathroom-remodel-bellevue-washington",
+  "report": {
+    "slug": "bathroom-remodel-bellevue-washington",
+    "niche": "bathroom remodel",
+    "locationName": "Bellevue,Washington,United States",
+    "locationCode": 1027509,
+    "overall": 84,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 95,
+        "grade": "A",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 76,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-13T14:05:02.135Z",
+    "locked": false,
+    "verdict": "A typical bathroom remodel job runs about $8,000 to $25,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $165 to $415 each. Search demand checks out too. Roughly 6,920 monthly searches across the core terms means real people are looking for this every day. The map pack is live in Bellevue and the incumbents are beatable. The weakest one sits at 70 reviews, which takes work but is very doable. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 42.61,
+      "topBid": 52,
+      "totalVolume": 6920,
+      "avgCompIdx": 8,
+      "packCount": 3,
+      "weakestReviews": 70,
+      "packAvgReviews": 96,
+      "packMaxReviews": 145,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 0.3,
+      "money": {
+        "basis": "industry",
+        "matchedService": "bathroom remodel",
+        "jobValueLow": 8000,
+        "jobValueHigh": 25000,
+        "leadValueLow": 165,
+        "leadValueHigh": 415
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "bathroom remodel bellevue",
+          "volume": 6600,
+          "cpc": 52.58
+        },
+        {
+          "keyword": "bellevue bathroom remodel",
+          "volume": 320,
+          "cpc": 32.64
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Puget Sound Builders & Renovation - Kitchen & Bathroom",
+          "rating": 5,
+          "reviews": 72,
+          "hasWebsite": true
+        },
+        {
+          "title": "Rain City Kitchen & Bath",
+          "rating": 5,
+          "reviews": 145,
+          "hasWebsite": true
+        },
+        {
+          "title": "12 Brothers Construction",
+          "rating": 5,
+          "reviews": 70,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

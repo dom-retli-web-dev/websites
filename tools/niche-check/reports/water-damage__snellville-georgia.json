@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Snellville, Georgia, USA",
+    "locationLabel": "Snellville, Georgia, USA",
+    "locationCode": 1015508
+  },
+  "fetchedAt": "2026-12-11T23:12:37",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-snellville-georgia",
+  "report": {
+    "slug": "water-damage-snellville-georgia",
+    "niche": "water damage",
+    "locationName": "Snellville,Georgia,United States",
+    "locationCode": 1015508,
+    "overall": 59,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-12T04:12:37.681Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Snellville and the incumbents are beatable. The weakest one sits at 62 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 62,
+      "packAvgReviews": 77,
+      "packMaxReviews": 95,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "Masterpiece Water & Fire Restoration Of Snellville GA",
+          "rating": 5,
+          "reviews": 62,
+          "hasWebsite": true
+        },
+        {
+          "title": "SERVPRO of Gwinnett County South",
+          "rating": 4.6,
+          "reviews": 74,
+          "hasWebsite": true
+        },
+        {
+          "title": "PuroClean of Snellville & Lawrenceville",
+          "rating": 5,
+          "reviews": 95,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

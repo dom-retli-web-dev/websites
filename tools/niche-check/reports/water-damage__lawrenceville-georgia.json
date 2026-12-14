@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Lawrenceville, Georgia, USA",
+    "locationLabel": "Lawrenceville, Georgia, USA",
+    "locationCode": 1015408
+  },
+  "fetchedAt": "2026-12-11T23:11:45",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-lawrenceville-georgia-2",
+  "report": {
+    "slug": "water-damage-lawrenceville-georgia-2",
+    "niche": "water damage",
+    "locationName": "Lawrenceville,Georgia,United States",
+    "locationCode": 1015408,
+    "overall": 59,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-12T04:11:45.152Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Lawrenceville and the incumbents are beatable. The weakest one sits at 95 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 95,
+      "packAvgReviews": 251,
+      "packMaxReviews": 375,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "PuroClean of Snellville & Lawrenceville",
+          "rating": 5,
+          "reviews": 95,
+          "hasWebsite": true
+        },
+        {
+          "title": "RestoPros of Northeast Georgia",
+          "rating": 4.9,
+          "reviews": 283,
+          "hasWebsite": true
+        },
+        {
+          "title": "Southeast Restoration",
+          "rating": 4.9,
+          "reviews": 375,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

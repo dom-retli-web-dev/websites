@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Norcross, Georgia, USA",
+    "locationLabel": "Norcross, Georgia, USA",
+    "locationCode": 1015455
+  },
+  "fetchedAt": "2026-12-11T23:12:10",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-norcross-georgia",
+  "report": {
+    "slug": "water-damage-norcross-georgia",
+    "niche": "water damage",
+    "locationName": "Norcross,Georgia,United States",
+    "locationCode": 1015455,
+    "overall": 55,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 62,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 63,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-12T04:12:10.307Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 20 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Norcross and the incumbents are beatable. The weakest one sits at 122 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 20,
+      "avgCompIdx": 3,
+      "packCount": 3,
+      "weakestReviews": 122,
+      "packAvgReviews": 282,
+      "packMaxReviews": 369,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage norcross",
+          "volume": 20,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "PuroClean of Norcross",
+          "rating": 4.9,
+          "reviews": 122,
+          "hasWebsite": true
+        },
+        {
+          "title": "Floodmasters",
+          "rating": 4.6,
+          "reviews": 369,
+          "hasWebsite": true
+        },
+        {
+          "title": "AdvantaClean of Norcross and Buford",
+          "rating": 5,
+          "reviews": 356,
+          "hasWebsite": false
+        }
+      ]
+    }
+  }
+}

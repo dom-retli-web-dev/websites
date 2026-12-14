@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Keller, Texas, USA",
+    "locationLabel": "Keller, Texas, USA",
+    "locationCode": 1026518
+  },
+  "fetchedAt": "2026-12-10T20:50:43",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-keller-texas",
+  "report": {
+    "slug": "water-damage-keller-texas",
+    "niche": "water damage",
+    "locationName": "Keller,Texas,United States",
+    "locationCode": 1026518,
+    "overall": 65,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 82,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 92,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-11T01:50:43.665Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 10 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Keller is showing, and the weakest business in it only has 4 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 10,
+      "avgCompIdx": 14,
+      "packCount": 3,
+      "weakestReviews": 4,
+      "packAvgReviews": 71,
+      "packMaxReviews": 175,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage keller",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "SERVPRO of Grapevine, Southlake & Colleyville",
+          "rating": 4.8,
+          "reviews": 175,
+          "hasWebsite": true
+        },
+        {
+          "title": "Casadry Water Damage Restoration",
+          "rating": 5,
+          "reviews": 4,
+          "hasWebsite": false
+        },
+        {
+          "title": "SERVPRO of Northeast Ft. Worth",
+          "rating": 5,
+          "reviews": 33,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}
