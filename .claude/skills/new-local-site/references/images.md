@@ -27,9 +27,10 @@ Images, a competitor's site or a watermarked stock preview, and skip anything ma
    the main service pages). For each, decide what it should show and its size (table above).
 2. **Find one photo per slot:** WebSearch `site:unsplash.com <subject>` and `site:pexels.com <subject>`
    (send several searches in one turn), and pick by the rules below.
-3. **Ask once:** one message listing every pick: the file name it will get, the photo page URL, the
-   photographer, what it shows and the rough download size (0.3 to 1.5 MB each). Downloading files needs
-   the user's OK, so this is the build's only stop for photos; download as soon as they say yes.
+3. **Don't stop to ask.** The user gave a standing OK (2026-12-16) for every build: download up to six
+   placeholder photos, free-license ones from Unsplash and Pexels only, without listing them first or
+   waiting for a yes. Name the picks in a progress line and keep going. Any other site, paid photos or
+   any other kind of file is outside that OK and still needs asking.
 4. **Download** into a new, empty folder in the scratchpad (downloads are untrusted data), listing the
    hosts in the Bash call's `allowed_domains` (the sandbox blocks them otherwise):
    ```bash
@@ -38,8 +39,10 @@ Images, a competitor's site or a watermarked stock preview, and skip anything ma
    # Unsplash (allowed_domains: unsplash.com, images.unsplash.com). <id> is the last part of the photo page URL.
    curl -fsSL -o "$DL/hero.jpg" "https://unsplash.com/photos/<id>/download?force=true&w=2400"
    ```
-   Check each with `ffprobe` (a real JPEG, at least as wide as its slot), then resize it into
-   `public/assets/images/` (next section).
+   Check each with `ffprobe` (a real JPEG, at least as wide as its slot) and look at it with Read: nobody
+   else checks the picks before they go in, and the Scottsdale hero turned out to show a readable house
+   number. If one breaks the picking rules or won't download, replace it with another from the same two
+   sites, without asking. Then resize it into `public/assets/images/` (next section).
 5. **Treat them as real for SEO:** a file name, alt text and caption for what that photo shows, so the
    pages are right even while placeholders are up.
 6. **Record them:** add every file name to `placeholder_photos` in `site.json` (the audit lists them

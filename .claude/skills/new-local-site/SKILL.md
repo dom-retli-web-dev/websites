@@ -159,9 +159,9 @@ What matters most:
 
 Read `references/images.md`. Five or six placeholder photos from Unsplash or Pexels (free for
 commercial use, so the site can launch on them), one per slot, chosen so the set looks like one
-company's (same feel, regional houses, no repeated crew or truck). Send the user one message listing
-every pick and download after their OK: that is the build's only stop for photos. Resize with ffmpeg to
-1600px (hero) or 1200x800, name each for what it shows, write alt text and captions that never imply the
+company's (same feel, regional houses, no repeated crew or truck). Download them without stopping: the
+user gave a standing OK for these (2026-12-16, limits in `images.md`). Look at each one yourself before
+using it. Resize with ffmpeg to 1600px (hero) or 1200x800, name each for what it shows, write alt text and captions that never imply the
 site did the work, and list every file in `placeholder_photos` in `site.json` and in `RESEARCH.md`. The
 user replaces them later ("Swapping in the user's photos" in `images.md`). Add one or two original
 diagrams drawn as SVG (unique images help rankings and explain things better than stock), and the
@@ -202,8 +202,9 @@ plain words:
 2. Choices you made that they might want to change (brand name, towns, palette). If the fourth trust
    badge is not the 24/7 one, say it can be once they confirm the network answers calls 24/7.
 3. What is still needed before it can go live (phone, Formspree), each with how to do it.
-4. The photo slots to replace: for each placeholder, the page, what it shows now and the size it needs,
-   so the user knows which 5 or 6 photos to send. The site can go live before they arrive.
+4. The photo slots to replace: for each placeholder, the page, what it shows now (linked to its Unsplash
+   or Pexels page, since the user hasn't seen the picks yet) and the size it needs, so the user knows
+   which 5 or 6 photos to send. The site can go live before they arrive.
 5. The push command.
 6. After it is live: the checklist in `references/launch-and-handover.md` (Search Console Domain
    property and sitemap, Bing import, Crawler Hints, Email Routing for `contact@`, WhatConverts, no
