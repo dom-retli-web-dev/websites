@@ -1,0 +1,152 @@
+{
+  "domain": "everettwaterdamagecleanup.com",
+  "brand": "Everett Water Damage Cleanup",
+  "brand_tagline": "Everett, Washington",
+  "monogram": "EW",
+  "worker_name": "everettwaterdamagecleanup-com",
+  "compatibility_date": "2026-12-17",
+  "city": "Everett",
+  "state": "Washington",
+  "state_abbr": "WA",
+  "region": "Snohomish County",
+  "trade": "water damage restoration",
+  "trade_title": "Water Damage Restoration",
+  "pro": "water damage contractor",
+  "pro_short": "contractor",
+  "org_description": "A referral service that passes water damage requests in {{city}}, {{state}} and nearby towns to independent local contractors. It does not do contracting work itself.",
+  "phone": "425-555-0142",
+  "form_endpoint": "",
+  "tracking_script": "",
+  "same_as": [],
+  "hero_image": {
+    "file": "rain-pouring-off-roof-gutter.jpg",
+    "width": 1600,
+    "height": 1066
+  },
+  "placeholder_photos": [
+    "rain-pouring-off-roof-gutter.jpg",
+    "unfinished-basement-with-support-posts.jpg",
+    "water-spraying-from-brass-pipe-fitting.jpg",
+    "dark-mold-streaks-on-painted-wall.jpg",
+    "hallway-opened-to-wood-framing.jpg",
+    "rainwater-running-off-roof-edge.jpg"
+  ],
+  "hero_eyebrow": "Local contractors for {{city}} homes",
+  "trust_badges": [
+    [
+      "estimate",
+      "Free estimates",
+      "No cost to have it looked at"
+    ],
+    [
+      "check",
+      "No obligation",
+      "You decide after the estimate"
+    ],
+    [
+      "pin",
+      "Local to {{city}}",
+      "{{city}} and nearby towns"
+    ],
+    [
+      "phone",
+      "Call or send a request",
+      "It goes to an independent contractor"
+    ]
+  ],
+  "calls_24_7": false,
+  "form_message_label": "What got wet, and is water still coming in?",
+  "footer_blurb": "Reach a local contractor about flooded basements, burst pipes, wet ceilings, sewage backups and mold in {{city}} and nearby towns.",
+  "services": [
+    [
+      "water-removal-drying",
+      "Water Removal & Drying"
+    ],
+    [
+      "water-damage-repair",
+      "Water Damage Repair"
+    ],
+    [
+      "flooded-basement-cleanup",
+      "Flooded Basement & Crawl Space"
+    ],
+    [
+      "burst-pipe-water-damage",
+      "Burst Pipes & Leaks"
+    ],
+    [
+      "ceiling-water-damage",
+      "Ceiling & Roof Leak Damage"
+    ],
+    [
+      "sewage-backup-cleanup",
+      "Sewage Backup Cleanup"
+    ],
+    [
+      "mold-after-water-damage",
+      "Mold After Water Damage"
+    ]
+  ],
+  "areas": [
+    [
+      "water-damage-restoration-marysville-wa",
+      "Marysville"
+    ],
+    [
+      "water-damage-restoration-lake-stevens-wa",
+      "Lake Stevens"
+    ],
+    [
+      "water-damage-restoration-snohomish-wa",
+      "Snohomish"
+    ],
+    [
+      "water-damage-restoration-mukilteo-wa",
+      "Mukilteo"
+    ],
+    [
+      "water-damage-restoration-mill-creek-wa",
+      "Mill Creek"
+    ],
+    [
+      "water-damage-restoration-lynnwood-wa",
+      "Lynnwood"
+    ]
+  ],
+  "guides": [
+    [
+      "what-to-do-when-your-house-floods",
+      "What to Do When Your House Floods"
+    ],
+    [
+      "everett-sewer-backups-backwater-valves",
+      "Everett Sewer Backups and Backwater Valves"
+    ],
+    [
+      "water-damage-insurance-claims-washington",
+      "Water Damage Insurance Claims in Washington"
+    ],
+    [
+      "hiring-a-water-damage-contractor-washington",
+      "Hiring a Water Damage Contractor in Washington"
+    ],
+    [
+      "asbestos-wet-drywall-everett",
+      "Asbestos and Wet Walls in Older Everett Homes"
+    ]
+  ],
+  "colors": {
+    "brand": "#22343f",
+    "brand_2": "#2f4857",
+    "brand_deep": "#15222a",
+    "link": "#1b5f7d",
+    "accent": "#f5c443",
+    "accent_dark": "#e3ae25",
+    "accent_ink": "#785400",
+    "on_accent": "#1c1604",
+    "ink": "#17222a",
+    "ink_soft": "#4a5962",
+    "line": "#dce3e6",
+    "cream": "#f3f6f5"
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" width="800" height="720" role="img" aria-label="Cutaway of a house with six numbered places water gets in">
+<rect width="800" height="720" fill="#e6eef1"/>
+<g stroke="#8fb3c4" stroke-width="3" stroke-linecap="round"><path d="M60 40l-12 34M150 60l-12 34M250 30l-12 34M560 30l-12 34M660 62l-12 34M750 36l-12 34M90 130l-12 34M720 130l-12 34M40 210l-12 34M770 220l-12 34"/></g>
+<path d="M0 430H800V720H0Z" fill="#b9a68c"/><path d="M0 430H800V446H0Z" fill="#7f9a6b"/>
+<path d="M190 430V230L400 92L610 230V430Z" fill="#fff" stroke="#22343f" stroke-width="5"/>
+<path d="M160 246L400 84L640 246" fill="none" stroke="#22343f" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 250H610M190 340H610" stroke="#22343f" stroke-width="5"/>
+<path d="M190 430H430V610H190Z" fill="#f3f6f5" stroke="#5c666c" stroke-width="12"/>
+<path d="M430 430H610V500H430Z" fill="#dcd2c2" stroke="#5c666c" stroke-width="10"/>
+<path d="M190 427H610" stroke="#22343f" stroke-width="8"/>
+<path d="M196 578H424V604H196Z" fill="#7db3cc"/>
+<path d="M440 486H600V495H440Z" fill="#7db3cc"/>
+<path d="M480 120C470 170 500 200 486 246" fill="none" stroke="#2f86ad" stroke-width="7" stroke-dasharray="4 11" stroke-linecap="round"/>
+<rect x="225" y="276" width="90" height="44" rx="20" fill="#dfe8ec" stroke="#22343f" stroke-width="4"/><path d="M270 322C262 350 282 372 270 402" fill="none" stroke="#2f86ad" stroke-width="7" stroke-dasharray="4 11" stroke-linecap="round"/>
+<rect x="520" y="362" width="44" height="64" rx="12" fill="#dfe8ec" stroke="#22343f" stroke-width="4"/><path d="M520 420q-34 2-48 6" stroke="#2f86ad" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M300 604V660H800" fill="none" stroke="#5a4636" stroke-width="20"/><path d="M660 660H340" stroke="#f5c443" stroke-width="5" fill="none"/><path d="M356 648L336 660L356 672Z" fill="#f5c443"/>
+<path d="M70 470C100 500 130 510 176 516M60 530C100 552 130 560 176 566" fill="none" stroke="#2f86ad" stroke-width="7" stroke-dasharray="4 11" stroke-linecap="round"/>
+<path d="M740 452C700 470 660 480 622 486" fill="none" stroke="#2f86ad" stroke-width="7" stroke-dasharray="4 11" stroke-linecap="round"/>
+<g fill="#22343f"><circle cx="530" cy="150" r="25"/><circle cx="350" cy="298" r="25"/><circle cx="470" cy="385" r="25"/><circle cx="110" cy="500" r="25"/><circle cx="690" cy="500" r="25"/><circle cx="300" cy="540" r="25"/></g>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="30" font-weight="700" fill="#f5c443" text-anchor="middle"><text x="530" y="161">1</text><text x="350" y="309">2</text><text x="470" y="396">3</text><text x="110" y="511">4</text><text x="690" y="511">5</text><text x="300" y="551">6</text></g>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="26" font-weight="600" fill="#17222a"><text x="562" y="158">Roof</text><text x="384" y="307">Bathroom</text><text x="622" y="402" stroke="#e6eef1" stroke-width="6" paint-order="stroke">Water heater</text><text x="206" y="478">Basement</text><text x="452" y="466">Crawl space</text><text x="452" y="640" >Sewer line to street</text></g>
+</svg>

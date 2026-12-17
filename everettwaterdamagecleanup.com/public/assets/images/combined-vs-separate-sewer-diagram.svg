@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 940" width="700" height="940" role="img" aria-label="Two panels comparing a combined sewer with separate sewer and storm pipes">
+<rect width="700" height="940" fill="#f3f6f5"/>
+<g id="p"><rect x="20" y="70" width="660" height="370" fill="#e6eef1"/><path d="M20 230H680V440H20Z" fill="#b9a68c"/><path d="M20 226H680V240H20Z" fill="#6d777d"/>
+<path d="M70 230V150L160 96L250 150V230Z" fill="#fff" stroke="#22343f" stroke-width="5"/><path d="M70 230H250V320H70Z" fill="#f3f6f5" stroke="#5c666c" stroke-width="9"/>
+<rect x="470" y="222" width="70" height="16" fill="#22343f"/></g>
+<path d="M160 322V372H600" fill="none" stroke="#5a4636" stroke-width="18"/><path d="M505 238V380" stroke="#2f86ad" stroke-width="14"/><circle cx="600" cy="372" r="52" fill="#5a4636" stroke="#3a2c20" stroke-width="6"/><path d="M556 350a50 50 0 1 0 88 0z" fill="#7fa8a0"/>
+<path d="M72 296H248V316H74Z" fill="#8a7a52"/><path d="M460 372H200" stroke="#f5c443" stroke-width="5"/><path d="M216 360L194 372L216 384Z" fill="#f5c443"/>
+<g transform="translate(0 470)"><rect x="20" y="70" width="660" height="370" fill="#e6eef1"/><path d="M20 230H680V440H20Z" fill="#b9a68c"/><path d="M20 226H680V240H20Z" fill="#6d777d"/>
+<path d="M70 230V150L160 96L250 150V230Z" fill="#fff" stroke="#22343f" stroke-width="5"/><path d="M70 230H250V320H70Z" fill="#f3f6f5" stroke="#5c666c" stroke-width="9"/><rect x="470" y="222" width="70" height="16" fill="#22343f"/>
+<path d="M160 322V392H600" fill="none" stroke="#5a4636" stroke-width="18"/><circle cx="612" cy="392" r="32" fill="#5a4636" stroke="#3a2c20" stroke-width="6"/><path d="M505 238V290H600" fill="none" stroke="#2f86ad" stroke-width="14"/><circle cx="612" cy="290" r="36" fill="#2f86ad" stroke="#1b5f7d" stroke-width="6"/></g>
+<g stroke="#2f86ad" stroke-width="4" stroke-linecap="round"><path d="M480 150l-10 30M520 140l-10 30M560 152l-10 30M480 620l-10 30M520 610l-10 30M560 622l-10 30"/></g>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" fill="#17222a"><text x="20" y="46" font-size="31" font-weight="700">Combined sewer: older north Everett</text><text x="20" y="516" font-size="31" font-weight="700">Separate pipes: south Everett</text>
+<g font-size="25" font-weight="600"><text x="290" y="210">Storm drain in the street</text><text x="84" y="275">Basement</text><text x="262" y="346">Full pipe backs up</text><text x="262" y="422">One pipe, rain + sewage</text>
+<text x="290" y="680">Storm drain in the street</text><text x="84" y="745">Basement</text><text x="345" y="768">Rain</text><text x="262" y="842">Sewage only</text></g></g>
+</svg>
