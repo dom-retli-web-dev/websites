@@ -120,6 +120,10 @@ One original SVG map on the service areas page (and optionally About): the main 
 page's town, placed by their real positions, with major highways or the county line for orientation.
 - Take town positions (and, if you draw them, boundaries) from the Census Bureau's TIGER/Line or
   Gazetteer files, which are public domain. Note the source in `RESEARCH.md`.
+- Draw city limits and land from the Census **cartographic boundary** files (`cb_<year>_<state>_place_500k`,
+  `cb_<year>_us_county_500k`), which stop at the shoreline. TIGER/Line legal boundaries run out into bays
+  and lakes, so a coastal town drawn from them looks like it covers water (the user caught this on the
+  Everett map, 2026-12-17). Look at the finished SVG yourself before using it.
 - Label every town, and link nothing inside the SVG (the town links are in the page text).
 - No pin, star or radius circle: each implies an office at a spot.
 - No Google Maps or OpenStreetMap tiles or screenshots (licenses and attribution), and no embedded map
