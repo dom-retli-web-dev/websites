@@ -9,8 +9,12 @@ here with its source, so it can be rechecked. Recheck everything once a year. La
   to Nov 2026), `tools/niche-check/verify/water-damage__scottsdale-arizona.md` and the report of the same name.
 - "Restoration", "cleanup" and "repair" with Scottsdale return largely the same Google results, so the
   homepage owns all three.
-- Services (8, one more than first planned): wood floor and drywall searches return almost entirely different
-  pages, so they are two pages. Everything else is one page per intent.
+- Services (9): wood floor and drywall searches return almost entirely different pages, so they are two pages.
+  Roof leaks and wet attics got their own page on 2026-12-16: about 18 phrases in the keyword file ("roof water
+  damage", "tile roof leaks in heavy rain", "attic water damage repair"), and scottsdalerestorationco.com ranks
+  fifth for "water damage scottsdale az" with an attic page. Everything else is one page per intent.
+- Checked and not built: commercial (6 phrases; ask LeadSmart first), emergency and 24 hour (32; no 24/7 promise),
+  fire (50; a different trade), mitigation and remediation (30; same intent as the homepage), Gilbert (1).
 - Towns (5): Fountain Hills, Cave Creek (with a Carefree section, since Carefree is too small for its own page),
   Paradise Valley, Tempe and Mesa. No Scottsdale town page: the homepage is that page.
 - "Flooded basement": basements are very rare in Arizona, so it is one FAQ answer and not a page.
@@ -48,13 +52,21 @@ here with its source, so it can be rechecked. Recheck everything once a year. La
 | Scottsdale sewer backups: city crew can help locate it; city repairs the main and handles claims through Risk Management; owner is responsible for the lateral including the tap; grease warning; voluntary service line warranty | Sewage, FAQ | Same city page, Sewer Backups section | 2026-12-16 |
 | Scottsdale Water 480-312-5650, general and 24-hour emergency | Slab leak, First hour, Paradise Valley | https://www.paradisevalleyaz.gov/223/Water-Companies and the city page above | 2026-12-16 |
 | Hardness in grains per gallon: 22 to 25 south of Indian School Rd, 16 to 18 north of Chaparral Rd | Home, Slab leak | https://www.scottsdaleaz.gov/water/water-quality/drinking-water | 2026-12-16 |
+| Scottsdale permits: none to re-roof with the same material (also on the city's development process page) | Roof leak | https://www.scottsdaleaz.gov/planning-development/home-improvement | 2026-12-16 |
+| Angi roof leak (updated Oct 12, 2026): average $900, most $700 to $3,000 | Roof leak, Cost | https://www.angi.com/articles/cost-to-fix-leaky-roof.htm | 2026-12-16 |
+| Tile sheds water but is not waterproof; underlayment keeps the house dry; blocked drainage is the most common cause of tile roof leaks; flat roofs need debris cleared at least yearly | Roof leak | https://tucson.com/lifestyles/home-and-garden/article_4bb0e758-c8a9-11eb-8f35-2f704c01c20d.html | 2026-12-16 |
+| Wet cellulose must come out; waterlogged fiberglass should too | Roof leak | https://extension.msstate.edu/publications/disaster-relief-home-cleanup-and-renovation-for-walls (written for walls) | 2026-12-16 |
+| Vermiculite: pebble-like, gray-brown or silver-gold; assume asbestos, do not disturb | Roof leak | https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation | 2026-12-16 |
+| Attics near 200 degrees on a 116 degree day, technicians taught 20 minutes at a time (Goettl manager, 2020) | Roof leak | https://www.kjzz.org/2020-07-11/content-1600076-116-degrees-outside-200-degrees-inside-arizona-ac-technicians-swelter-attics-during | 2026-12-16 |
+| Wind opens the roof and rain enters: typically covered (a Valley insurance agent); worn-out roofs often are not (insurer websites) | Roof leak | https://www.azfamily.com/2026/10/22/seal-your-home-now-save-thousands-storm-damage-valley-insurance-expert-says/ | 2026-12-16 |
+| R-42 is the residential roofing license class | Roof leak | Arizona Administrative Code R4-9-103, https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R4-9-103 | 2026-12-16 |
 | Scottsdale permits: none for drywall, flooring, cabinets, trim, interior paint; minimum plumbing permit for water heater, broken water lines, sewer line repair | Drywall, Wood floor, Slab leak, FAQ | https://www.scottsdaleaz.gov/planning-development/home-improvement | 2026-12-16 |
 | Reata Wash: alluvial fan floodplain from about Pinnacle Peak Rd to the CAP canal, more than 4,600 structures | Home, Flood, Service areas, FAQ | https://www.scottsdaleaz.gov/capital-improvement/reata-wash-flood-control-study | 2026-12-16 |
 | FEMA flood zones in Scottsdale, including AO | Flood | https://www.scottsdaleaz.gov/stormwater/fema | 2026-12-16 |
 | Flood insurance: not in a normal homeowners policy; 1 in 4 claims come from outside a floodplain; 30-day wait | Flood, Claims | https://www.maricopa.gov/230/Flood-Insurance | 2026-12-16 |
 | Monsoon June 15 to Sept 30, Phoenix normal 2.43 inches | Home | https://www.weather.gov/psr (NWS Phoenix monsoon pages) | 2026-12-16 |
 | Sept 16, 2026: 2 to 4 inches across northern Maricopa County, mostly in 2 to 3 hours; street flooding on Hualapai Dr | Home, Flood | https://www.weather.gov/psr/September162026 | 2026-12-16 |
-| Oct 30, 2026: more than 2 inches in 3 hours in parts of Scottsdale; water rescue near McCormick Pkwy and Hayden Rd | Home, Ceiling, Flood, Service areas, Cost | https://www.weather.gov/psr/October30_November1 | 2026-12-16 |
+| Oct 30, 2026: more than 2 inches in 3 hours in parts of Scottsdale; water rescue near McCormick Pkwy and Hayden Rd | Home, Roof leak, Flood, Service areas, Cost | https://www.weather.gov/psr/October30_November1 | 2026-12-16 |
 | Dec 1 to 2, 2026: heaviest rain in the north Valley and northern and eastern Maricopa County. A death was reported near Cave Creek; left out on purpose | Home, Flood, Cave Creek | https://www.weather.gov/psr/December_1-2_2026 | 2026-12-16 |
 | Sept 26, 2025: Indian Bend Wash flooding near Indian School Rd, car submerged | Flood | https://www.weather.gov/psr/Sep252025 | 2026-12-16 |
 | Sept 8, 2014: 3.30 inches in 7 hours at Sky Harbor; flooding at Baseline and Gilbert (Mesa) and Kiwanis Park (Tempe) | Home, Tempe, Mesa | https://www.weather.gov/psr/Sep82014 | 2026-12-16 |

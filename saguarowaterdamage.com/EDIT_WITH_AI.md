@@ -37,7 +37,8 @@ placeholders still in use.
 | --- | --- |
 | `/` | water damage restoration Scottsdale AZ; restoration near me, companies, cleanup, repair |
 | `/water-extraction-drying` | water extraction, water removal, drying, wet carpet |
-| `/ceiling-water-damage` | ceiling water damage, leaks and stains, roof and AC leaks |
+| `/ceiling-water-damage` | ceiling water damage, leaks and stains, AC drain leaks |
+| `/roof-leak-water-damage` | roof leak water damage, roof leaks in heavy rain, attic water damage, wet insulation |
 | `/slab-leak-burst-pipe-water-damage` | slab leak, burst pipe water damage |
 | `/flood-restoration` | flood restoration, storm and monsoon cleanup |
 | `/wood-floor-water-damage` | wood floor water damage, cupped boards, cabinets |
