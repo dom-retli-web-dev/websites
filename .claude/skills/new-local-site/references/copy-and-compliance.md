@@ -31,8 +31,8 @@ shown truthfully is shown.
 ## Where the independent contractors are mentioned
 
 The user wants it on the site but kept quiet, so it never draws attention. The visible copy only says
-"a local {pro} will follow up". The independent contractors are mentioned in these places and nowhere
-else:
+"a {job} expert will follow up" (hero) or "a local {pro} will follow up". The independent contractors
+are mentioned in these places and nowhere else:
 
 1. **Footer small print, every page** (written by `build.py`, after the copyright line):
    > Estimates and work are provided by independent local {pros}.
@@ -53,8 +53,10 @@ operate a staffed office", or a FAQ question about who does the work.
 
 ## Proven fixed wording
 
-- **Hero lead:** "{Two or three symptoms or jobs}? Tell us what is going on, and a local {pro} will
-  follow up with a free estimate."
+- **Hero lead:** "{Two or three symptoms or jobs}? Tell us what is going on, and a {job} expert will
+  follow up with a free estimate." {job} is the short everyday name for the work, the words people
+  search: "a water damage expert", "a roofing expert", "a plumbing expert", "a sewer line expert".
+  The user chose "expert" over "a local {pro}" on 2026-12-17 (Everett site); use it on every new site.
 - **Trust strip** (`trust_badges`, the four badges under the homepage hero): Free estimates / No
   obligation / Local to {City} / Call or send a request. See "Trust strip" below.
 - **Hero eyebrow:** "{Trade} help for {City} homes".

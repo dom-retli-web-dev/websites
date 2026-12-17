@@ -16,9 +16,9 @@ The homepage owns "<job> <main town>", so it is the deepest page. Template secti
 1. **Hero** (built from `site.json` and front matter):
    - Eyebrow: `{{trade_title}} help for {{city}} homes`.
    - H1 in two short lines, e.g. "Roofing in Cypress, TX" (the CSS caps it at 13 characters a line).
-   - Lead in the Livonia pattern: "{Two or three symptoms}? Tell us what is going on, and a local {pro}
-     will follow up with a free estimate." Example: "Leaks, storm damage or an aging roof? Tell us
-     what is going on, and a local roofing contractor will follow up with a free estimate."
+   - Lead: "{Two or three symptoms}? Tell us what is going on, and a {job} expert will follow up with
+     a free estimate." {job} is the short everyday name for the work. Example: "Leaks, storm damage or
+     an aging roof? Tell us what is going on, and a roofing expert will follow up with a free estimate."
    - Call button and estimate button. Under the hero, overlapping its bottom edge, the trust strip: four
      icon badges from `site.json` `trust_badges` (Free estimates / No obligation / Local to {City} /
      Call or send a request), 2 by 2 on phones.
