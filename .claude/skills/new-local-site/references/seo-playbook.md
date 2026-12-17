@@ -147,7 +147,10 @@ Never add:
 - `sitemap.xml` with every indexable page and a per-page `lastmod` that moves only when that page's
   words, links, schema, phone or menus change (not for stylesheet versions, tracking scripts or the
   copyright year); `robots.txt` points to it. The audit fails if a date falls behind a change.
-- `noindex, follow` on thank-you and 404; 404 served with a real 404 status.
+- `noindex, follow` on thank-you, 404 and the legal pages (privacy, terms, accessibility), which the build
+  also leaves out of the sitemap. The legal pages' titles carry the brand, often the main search phrase,
+  so Google can show them in place of a service page. The audit warns if one is open to Google. 404 is
+  served with a real 404 status.
 - Open Graph and Twitter tags with a 1200x630 share image.
 - No web fonts (system font stack), one small CSS file, one tiny script, hashed asset URLs cached for a
   year, images with width/height (no layout shift), lazy loading below the fold, `fetchpriority="high"`
@@ -185,8 +188,10 @@ penalized domain can't be rented.
 ## 10. After launch: indexing and measurement
 
 - **Google Search Console:** add a **Domain** property (covers http, https and www), verify through
-  Cloudflare DNS, submit `/sitemap.xml`, and use URL Inspection → Request indexing for the homepage and
-  service pages. Ignore "Page with redirect" for the http and www URLs.
+  Cloudflare DNS, and submit `/sitemap.xml`. Google finds the pages from there by itself; URL Inspection →
+  Request indexing is optional and only asks it to look sooner, so keep it to the homepage and service
+  pages. Ignore "Page with redirect" for the http and www URLs and "Excluded by 'noindex' tag" for the
+  legal pages.
 - **Bing Webmaster Tools:** import from Search Console (one click), which also feeds DuckDuckGo and Yahoo.
 - **Cloudflare Crawler Hints:** turn on by hand (Caching → Configuration); the deploy can't, because
   Cloudflare refuses the change from an API token. It pings IndexNow (Bing, Yandex and others) when pages change. Google doesn't use

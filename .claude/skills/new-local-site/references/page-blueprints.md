@@ -116,5 +116,7 @@ about the area. No founder, team, history or "our story". How It Works keeps its
 
 ## Utility pages
 
-Contact, estimate, thank-you (noindex), privacy, terms, accessibility, 404 (noindex) come from the
-template. Check that the trade words read naturally. The legal pages use `{{updated}}` for their date.
+Contact, estimate, thank-you, privacy, terms, accessibility and 404 come from the template. Check that the
+trade words read naturally. The legal pages use `{{updated}}` for their date. Thank-you, 404, privacy,
+terms and accessibility have `noindex: yes` in their front matter, which hides them from Google and leaves
+them out of the sitemap. Keep it. Contact and estimate stay open to Google.

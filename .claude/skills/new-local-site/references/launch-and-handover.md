@@ -25,8 +25,10 @@
 2. **Open the site** on a phone: homepage loads on the bare domain, `www.` redirects, the call button
    dials, and a test form submission arrives (Formspree asks to confirm the email on the first one).
 3. **Google Search Console:** Add property → **Domain** (not URL prefix) → verify through Cloudflare when
-   offered → Sitemaps → submit `https://<domain>/sitemap.xml` → URL Inspection → Request indexing for the
-   homepage and each service page. Ignore "Page with redirect" for the http and www versions.
+   offered → Sitemaps → submit `https://<domain>/sitemap.xml`. Google finds the pages from there. Optional,
+   to ask it to look sooner: URL Inspection → Request indexing for the homepage and each service page.
+   Ignore "Page with redirect" for the http and www versions and "Excluded by 'noindex' tag" for the legal
+   pages, which are hidden on purpose.
 4. **Bing Webmaster Tools:** sign in → Import from Google Search Console. Covers Bing, DuckDuckGo, Yahoo.
 5. **Cloudflare → the domain → Caching → Configuration → Crawler Hints: on.** Sends IndexNow pings when
    pages change. Cloudflare refuses this change from an API token, so the deploy can't do it.

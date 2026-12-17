@@ -242,6 +242,13 @@ plain words:
   Akron, Rocco), set the `<lastmod>` of every page you changed to today in the same commit, and leave the
   rest. The audit fails on a stale date either way. Changes that touch every page (header, footer,
   schema) go out together in one build and one commit, so all the dates move once, not every few days.
+- **Legal pages stay out of Google.** Privacy, terms and accessibility (plus any disclaimer, complaints
+  or disclosure page on an older site) are `noindex, follow` and not in the sitemap, with their footer
+  links kept. On the Livonia site the privacy policy showed up 79 times in searches and took its only
+  click (Search Console, Dec 2026), because its title ends in the brand, which is also the main search
+  phrase. The `noindex` tag is what hides a page; leaving it out of the sitemap alone does not. Never
+  block these pages in `robots.txt`: Google has to open a page to see the tag. Services, service areas,
+  About, Contact, estimate, FAQ, guides and How It Works stay open to Google and in the sitemap.
 - **Every page answers one search intent and passes the audit.**
 
 ## Editing an existing kit site later
@@ -254,3 +261,5 @@ whose built output changed (see the sitemap rule above), so build before committ
 
 Editing a hand-built site (no `build.py`): change the page files in `public/`, then update those pages'
 `<lastmod>` in `public/sitemap.xml` to today, and run the audit on the folder to confirm no date is stale.
+To hide a page there, set its robots meta to `noindex, follow` and delete its `<url>` line from the sitemap.
+On a kit site, add `noindex: yes` to the page's front matter and rebuild; the build does both.

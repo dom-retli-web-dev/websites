@@ -38,6 +38,9 @@ CLAIMS = [r"\b(we|we're|we are|our)\b[^.]{0,40}\b(licensed|insured|bonded|certif
 HOURS_CLAIM = (r"24/7|24 hours a day, 7 days|\b(call|calls|answer\w*|available|open|reach)\b[^.]{0,30}"
                r"\b(24 hours|around the clock|day or night|nights and weekends)")
 UTILITY = {"privacy-policy", "terms", "accessibility", "contact", "404", "thank-you", "estimate"}
+# Pages for visitors, not for search. Kept out of Google so they don't show up in place of the service pages.
+LEGAL = {"privacy-policy", "terms", "terms-conditions", "accessibility", "disclaimer", "complaints-policy",
+         "referral-marketing-disclosure"}
 REFERRAL_OK = {"about", "how-your-request-works", "terms", "privacy-policy", "faq"}
 
 
@@ -488,6 +491,8 @@ def main():
         err("robots.txt", "blocks the whole site")
     if "404" in pages and "noindex" not in pages["404"].meta.get("robots", ""):
         err("404", "404 page should be noindex")
+    for slug in sorted(LEGAL & set(indexable)):
+        warn(slug, "legal page is open to Google; add `noindex: yes` so it doesn't compete with the service pages")
     est = pages.get("estimate")
     if est and not any("formspree.io" in f.get("action", "") for f in est.forms):
         warn("estimate", "form is not live (no Formspree action yet)")
