@@ -1,0 +1,88 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Gainesville, Georgia, USA",
+    "locationLabel": "Gainesville, Georgia, USA",
+    "locationCode": 1015362
+  },
+  "fetchedAt": "2026-12-14T15:11:33",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-gainesville-georgia",
+  "report": {
+    "slug": "water-damage-gainesville-georgia",
+    "niche": "water damage",
+    "locationName": "Gainesville,Georgia,United States",
+    "locationCode": 1015362,
+    "overall": 56,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 50,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 62,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 55,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-14T20:11:33.187Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 40 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack here is dug in. The weakest business already has 111 reviews, so cracking it takes patience. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 100,
+      "totalVolume": 40,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 111,
+      "packAvgReviews": 151,
+      "packMaxReviews": 172,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "water damage gainesville",
+          "volume": 40,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Clean Way Restoration",
+          "rating": 4.9,
+          "reviews": 172,
+          "hasWebsite": true
+        },
+        {
+          "title": "SERVPRO of Gainesville",
+          "rating": 4.9,
+          "reviews": 170,
+          "hasWebsite": true
+        },
+        {
+          "title": "Pure Protection Restorations",
+          "rating": 5,
+          "reviews": 111,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

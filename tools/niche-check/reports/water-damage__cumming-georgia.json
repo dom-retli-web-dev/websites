@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Cumming, Georgia, USA",
+    "locationLabel": "Cumming, Georgia, USA",
+    "locationCode": 1015313
+  },
+  "fetchedAt": "2026-12-14T15:07:55",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-cumming-georgia",
+  "report": {
+    "slug": "water-damage-cumming-georgia",
+    "niche": "water damage",
+    "locationName": "Cumming,Georgia,United States",
+    "locationCode": 1015313,
+    "overall": 53,
+    "grade": "D",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 62,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 55,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-14T20:07:54.998Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack here is dug in. The weakest business already has 151 reviews, so cracking it takes patience. Competition is middling. Some beatable results up top, a few that will take real work to pass. Honestly, the numbers say look elsewhere. There are thousands of niche and city combos out there, and plenty score way better than this one.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 151,
+      "packAvgReviews": 261,
+      "packMaxReviews": 459,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "Water & Fire Damage Restoration | Experienced Claims Services",
+          "rating": 4.9,
+          "reviews": 151,
+          "hasWebsite": true
+        },
+        {
+          "title": "Georgia Water & Fire Restoration",
+          "rating": 4.9,
+          "reviews": 459,
+          "hasWebsite": true
+        },
+        {
+          "title": "DRYmedic Restoration Services of Cumming",
+          "rating": 5,
+          "reviews": 174,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

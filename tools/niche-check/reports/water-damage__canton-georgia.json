@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Canton, Georgia, USA",
+    "locationLabel": "Canton, Georgia, USA",
+    "locationCode": 1015286
+  },
+  "fetchedAt": "2026-12-16T00:57:56",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-canton-georgia",
+  "report": {
+    "slug": "water-damage-canton-georgia",
+    "niche": "water damage",
+    "locationName": "Canton,Georgia,United States",
+    "locationCode": 1015286,
+    "overall": 59,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 64,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 80,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-16T05:57:56.061Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Canton is showing, and the weakest business in it only has 84 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 84,
+      "packAvgReviews": 451,
+      "packMaxReviews": 1100,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "Southeast Restoration",
+          "rating": 4.9,
+          "reviews": 1100,
+          "hasWebsite": true
+        },
+        {
+          "title": "North Metro Restoration",
+          "rating": 5,
+          "reviews": 84,
+          "hasWebsite": false
+        },
+        {
+          "title": "Southeast Restoration",
+          "rating": 4.5,
+          "reviews": 170,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

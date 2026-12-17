@@ -1,0 +1,110 @@
+{
+  "query": {
+    "niche": "plumber",
+    "location": "Huntington Beach, California, USA",
+    "locationLabel": "Huntington Beach, California, USA",
+    "locationCode": 1013869
+  },
+  "fetchedAt": "2026-12-17T09:15:25",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/plumber-huntington-beach-california",
+  "report": {
+    "slug": "plumber-huntington-beach-california",
+    "niche": "plumber",
+    "locationName": "Huntington Beach,California,United States",
+    "locationCode": 1013869,
+    "overall": 56,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 40,
+        "grade": "D",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 88,
+        "grade": "A",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 44,
+        "grade": "D",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 55,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-17T14:15:25.337Z",
+    "locked": false,
+    "verdict": "A typical plumber job only runs about $250 to $800, so this niche needs real lead volume before the math adds up. In a pay per lead setup, leads like these typically sell for $10 to $20 each. Search demand checks out too. Roughly 3,920 monthly searches across the core terms means real people are looking for this every day. The map pack here is dug in. The weakest business already has 178 reviews, so cracking it takes patience. Competition is the catch here. The results are held by established players, so ranking takes patience and a real content push. Advertisers here are paying about 14.5% of a whole job for a single click, which tells you how hard businesses are fighting over these customers. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 76.1,
+      "topBid": 145,
+      "totalVolume": 3920,
+      "avgCompIdx": 69,
+      "packCount": 3,
+      "weakestReviews": 178,
+      "packAvgReviews": 356,
+      "packMaxReviews": 464,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 14.5,
+      "money": {
+        "basis": "industry",
+        "matchedService": "plumber",
+        "jobValueLow": 250,
+        "jobValueHigh": 800,
+        "leadValueLow": 10,
+        "leadValueHigh": 20
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "best plumber huntington beach",
+          "volume": 20,
+          "cpc": 16.73
+        },
+        {
+          "keyword": "huntington beach plumber",
+          "volume": 1300,
+          "cpc": 95.89
+        },
+        {
+          "keyword": "plumber huntington beach",
+          "volume": 1300,
+          "cpc": 95.89
+        },
+        {
+          "keyword": "plumber in huntington beach",
+          "volume": 1300,
+          "cpc": 95.89
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Plumbing by Tony",
+          "rating": 5,
+          "reviews": 178,
+          "hasWebsite": true
+        },
+        {
+          "title": "Orange Coast Plumbing",
+          "rating": 5,
+          "reviews": 464,
+          "hasWebsite": true
+        },
+        {
+          "title": "Wish Granted Plumbing",
+          "rating": 5,
+          "reviews": 425,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

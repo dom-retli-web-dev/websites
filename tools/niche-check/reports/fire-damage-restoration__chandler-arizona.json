@@ -1,0 +1,89 @@
+{
+  "query": {
+    "niche": "fire damage restoration",
+    "location": "Chandler, Arizona, USA",
+    "locationLabel": "Chandler, Arizona, USA",
+    "locationCode": 1013387
+  },
+  "fetchedAt": "2026-12-14T15:05:44",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/fire-damage-restoration-chandler-arizona",
+  "report": {
+    "slug": "fire-damage-restoration-chandler-arizona",
+    "niche": "fire damage restoration",
+    "locationName": "Chandler,Arizona,United States",
+    "locationCode": 1013387,
+    "overall": 63,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 54,
+        "grade": "D",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 63,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-14T20:05:44.515Z",
+    "locked": false,
+    "verdict": "A typical fire damage restoration job runs about $5,000 to $30,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $175 to $440 each. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Chandler and the incumbents are beatable. The weakest one sits at 169 reviews, which takes work but is very doable. One nuance: that pack only shows for desktop searchers. On phones this search is still pack-free, so mobile searchers land straight on the organic results. Competition is the catch here. The results are held by established players, so ranking takes patience and a real content push. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 169,
+      "packAvgReviews": 483,
+      "packMaxReviews": 823,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": true,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "industry",
+        "matchedService": "fire damage restoration",
+        "jobValueLow": 5000,
+        "jobValueHigh": 30000,
+        "leadValueLow": 175,
+        "leadValueHigh": 440
+      },
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "A1 Restoration",
+          "rating": 5,
+          "reviews": 823,
+          "hasWebsite": false
+        },
+        {
+          "title": "SERVPRO of Gilbert / Chandler South / Ahwatukee & South Tempe",
+          "rating": 4.9,
+          "reviews": 169,
+          "hasWebsite": true
+        },
+        {
+          "title": "Gateway Restoration",
+          "rating": 4.9,
+          "reviews": 457,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

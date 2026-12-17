@@ -133,7 +133,7 @@ class CoverageApi:
         html = _http(COVERAGE_SITE + "/").decode("utf-8", "replace")
         scripts = re.findall(r'src="(/assets/[^"]+\.js)"', html)
         for path in scripts:
-            js = _http(COVERAGE_SITE + path).decode("utf-8", "replace")
+            js = _http_resumable(COVERAGE_SITE + path).decode("utf-8", "replace")
             base = re.search(r'"(https://[\w.-]+\.(?:lovable\.cloud|supabase\.co))"', js)
             key = re.search(r'"(sb_publishable_[\w-]+|eyJ[\w-]+\.[\w-]+\.[\w-]+)"', js)
             if base and key:
@@ -176,7 +176,14 @@ class CoverageApi:
                       "offer_key": f"eq.{offer_key}", "order": "zip.asc", "limit": str(page)}
             if last_zip:
                 params["zip"] = f"gt.{last_zip}"
-            batch = self._rest("offer_bids", params)
+            try:
+                batch = self._rest("offer_bids", params)
+            except http.client.IncompleteRead:
+                # Cut off on every try. Long replies get cut off more, so ask for fewer rows.
+                if page <= 125:
+                    raise
+                page //= 2
+                continue
             rows.extend(batch)
             if len(batch) < page:
                 return rows
@@ -203,7 +210,7 @@ def download_export(folder: Path = LEADSMART_DIR, force: bool = False) -> Path |
     if out.exists() and not force:
         print(f"{out.name} is already downloaded (LeadSmart last refreshed {refreshed}).")
         return out
-    if sync.get("status") and sync["status"] != "completed":
+    if sync.get("status") and sync["status"] not in ("completed", "succeeded"):
         print(f"Note: LeadSmart's last refresh finished as '{sync['status']}', so some offers may "
               f"still show older payouts.")
 

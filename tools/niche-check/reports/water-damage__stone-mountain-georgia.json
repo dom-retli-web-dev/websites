@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Stone Mountain, Georgia, USA",
+    "locationLabel": "Stone Mountain, Georgia, USA",
+    "locationCode": 1015519
+  },
+  "fetchedAt": "2026-12-16T00:57:30",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-stone-mountain-georgia",
+  "report": {
+    "slug": "water-damage-stone-mountain-georgia",
+    "niche": "water damage",
+    "locationName": "Stone Mountain,Georgia,United States",
+    "locationCode": 1015519,
+    "overall": 59,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-16T05:57:30.821Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Stone Mountain and the incumbents are beatable. The weakest one sits at 66 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 66,
+      "packAvgReviews": 143,
+      "packMaxReviews": 288,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "SERVPRO of Stone Mountain/Clarkston",
+          "rating": 4.8,
+          "reviews": 76,
+          "hasWebsite": true
+        },
+        {
+          "title": "ATI Restoration",
+          "rating": 4.4,
+          "reviews": 288,
+          "hasWebsite": true
+        },
+        {
+          "title": "Air Drop Water Restoration",
+          "rating": 4.9,
+          "reviews": 66,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

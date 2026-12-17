@@ -46,12 +46,13 @@ VERIFIED_FILE = HERE / "verify" / "verified.csv"  # towns the nightly payout ale
 STATE_NAMES = town_checks.STATE_NAMES
 
 PENDING, DONE, NO_LOCATION, FAILED = "pending", "done", "no location", "failed"
+FAILED_TWICE = "failed twice"  # starts the note of a check that also failed on its retry
 # Notes on checked pairs that dropped out of the shortlist; cleared when they come back.
 SHORTLIST_NOTES = ("not in the latest shortlist",)
 
 QUEUE_FIELDS = [
     "status", "city", "state", "offer", "search_phrase",
-    "payout_typical", "payout_max", "value_per_call", "zip_count", "zips",
+    "payout_typical", "payout_max", "value_per_call", "zip_count", "zips", "population",
     "checked_payout", "checked_zips",  # LeadSmart's payout and zip count when it was checked
     "location", "report_file", "checked_at", "note", "key",
 ]
@@ -95,9 +96,31 @@ def read_queue(path: Path = QUEUE_FILE) -> list[dict]:
         return list(csv.DictReader(fh))
 
 
+def town_population(zips: str, population: dict[str, int]) -> int:
+    """People living in the pair's zips (0 without zipcodes/population.csv)."""
+    return sum(population.get(z, 0) for z in zips.split())
+
+
+def offer_demand(offers: dict[str, dict]) -> dict[str, float]:
+    """Each offer's demand from offers.csv (1 when blank or unreadable)."""
+    demand = {}
+    for name, o in offers.items():
+        try:
+            demand[name] = float(o.get("demand") or 1)
+        except ValueError:
+            demand[name] = 1.0
+    return demand
+
+
 def write_queue(items: list[dict], path: Path = QUEUE_FILE) -> None:
+    # Most payout x people x demand first: a free stand-in for searches, so the daily checks go
+    # to the towns that could earn the most. demand (offers.csv) sends rare jobs such as fire
+    # damage further back. Without population data it is payout x demand.
+    demand = offer_demand(load_offers()) if OFFERS_FILE.exists() else {}
     order = {PENDING: 0, DONE: 1, FAILED: 2, NO_LOCATION: 3}
-    items.sort(key=lambda i: (order.get(i["status"], 9), -float(i["value_per_call"] or 0)))
+    items.sort(key=lambda i: (order.get(i["status"], 9),
+                              -float(i["value_per_call"] or 0) * max(int(i.get("population") or 0), 1)
+                              * demand.get(i["offer"], 1.0)))
     tmp = path.with_suffix(".tmp")
     with tmp.open("w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=QUEUE_FIELDS, extrasaction="ignore")
@@ -174,6 +197,7 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
 
     # Every offer is paid per call (offers.csv), so a call is worth the town's typical payout.
     minimum = settings["min_payout"]
+    population = leadsmart.load_population()
     picked, per_offer, listed_now = [], Counter(), {}
     for c in cities:
         o = offers.get(c["offer"])
@@ -203,6 +227,7 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
             "value_per_call": c["payout_typical"],
             "zip_count": c["zip_count"],
             "zips": c["zips"],
+            "population": town_population(c["zips"], population),
             "key": item_key(c["city"] or "zip " + c["zips"], c["state"], c["offer"]),
         })
 
@@ -225,7 +250,7 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
                 and old[key]["search_phrase"] == item["search_phrase"]):
             kept = dict(old[key])
             for f in ("payout_typical", "payout_max", "value_per_call", "zip_count", "zips",
-                      "search_phrase"):
+                      "population", "search_phrase"):
                 kept[f] = item[f]
             if kept.get("note", "").startswith(SHORTLIST_NOTES):
                 kept["note"] = ""  # back in the shortlist
@@ -241,6 +266,7 @@ def shortlist(settings: dict, export: Path | None = None) -> list[dict]:
                     "payout_typical": now["payout_typical"], "payout_max": now["payout_max"],
                     "value_per_call": now["payout_typical"],
                     "zip_count": now["zip_count"], "zips": now["zips"],
+                    "population": town_population(now["zips"], population),
                 })
                 item["note"] = (f"{SHORTLIST_NOTES[0]}: below the ${minimum:g} payout minimum now"
                                 if now["payout_typical"] < minimum
@@ -327,7 +353,11 @@ def run(settings: dict, checks: int | None = None) -> int:
     if not items:
         print("The queue is empty. Run `shortlist` first.")
         return 0
-    pending = [i for i in items if i["status"] == PENDING]
+    # Checks that failed last time go first and get one retry, so a hiccup in the niche checker
+    # doesn't lose a town, and one that always fails doesn't use up a check every day.
+    retries = [i for i in items if i["status"] == FAILED
+               and not i.get("note", "").startswith((FAILED_TWICE, *SHORTLIST_NOTES))]
+    pending = retries + [i for i in items if i["status"] == PENDING]
     if not pending:
         print("Nothing waiting in the queue.")
         return 0
@@ -368,7 +398,8 @@ def run(settings: dict, checks: int | None = None) -> int:
                 status = 3
                 break
             except nc.ToolError as e:
-                item["status"], item["note"] = FAILED, str(e)
+                note = f"{FAILED_TWICE}: {e}" if item["status"] == FAILED else str(e)
+                item["status"], item["note"] = FAILED, note
                 print(f"  failed: {e}", file=sys.stderr)
             else:
                 item.update(status=DONE, location=loc["label"], report_file=result["file"],

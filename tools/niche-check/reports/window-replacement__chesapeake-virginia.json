@@ -1,0 +1,95 @@
+{
+  "query": {
+    "niche": "window replacement",
+    "location": "Chesapeake, Virginia, USA",
+    "locationLabel": "Chesapeake, Virginia, USA",
+    "locationCode": 1027073
+  },
+  "fetchedAt": "2026-12-16T01:01:01",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/window-replacement-chesapeake-virginia",
+  "report": {
+    "slug": "window-replacement-chesapeake-virginia",
+    "niche": "window replacement",
+    "locationName": "Chesapeake,Virginia,United States",
+    "locationCode": 1027073,
+    "overall": 72,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 82,
+        "grade": "B",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 50,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 70,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 85,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-16T06:01:01.503Z",
+    "locked": false,
+    "verdict": "A typical window replacement job runs about $3,000 to $10,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $65 to $165 each. Search demand is on the lighter side at around 70 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Chesapeake is showing, and the weakest business in it only has 2 reviews. That is the kind of gap a new player can actually close. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 126.23,
+      "topBid": 100.59,
+      "totalVolume": 70,
+      "avgCompIdx": 78,
+      "packCount": 3,
+      "weakestReviews": 2,
+      "packAvgReviews": 576,
+      "packMaxReviews": 1100,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 1.9,
+      "money": {
+        "basis": "industry",
+        "matchedService": "window replacement",
+        "jobValueLow": 3000,
+        "jobValueHigh": 10000,
+        "leadValueLow": 65,
+        "leadValueHigh": 165
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "chesapeake window replacement",
+          "volume": 70,
+          "cpc": 126.23
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Thompson Creek Window Company Chesapeake",
+          "rating": 4.7,
+          "reviews": 626,
+          "hasWebsite": true
+        },
+        {
+          "title": "Chesapeake Windows",
+          "rating": 5,
+          "reviews": 2,
+          "hasWebsite": true
+        },
+        {
+          "title": "Mr. Rogers Windows",
+          "rating": 4.8,
+          "reviews": 1100,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

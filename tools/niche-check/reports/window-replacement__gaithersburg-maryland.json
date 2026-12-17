@@ -1,0 +1,95 @@
+{
+  "query": {
+    "niche": "window replacement",
+    "location": "Gaithersburg, Maryland, USA",
+    "locationLabel": "Gaithersburg, Maryland, USA",
+    "locationCode": 1018594
+  },
+  "fetchedAt": "2026-12-17T09:19:25",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/window-replacement-gaithersburg-maryland",
+  "report": {
+    "slug": "window-replacement-gaithersburg-maryland",
+    "niche": "window replacement",
+    "locationName": "Gaithersburg,Maryland,United States",
+    "locationCode": 1018594,
+    "overall": 75,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 82,
+        "grade": "B",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 50,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 78,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 92,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-17T14:19:25.432Z",
+    "locked": false,
+    "verdict": "A typical window replacement job runs about $3,000 to $10,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $65 to $165 each. Search demand is on the lighter side at around 50 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Gaithersburg is showing, and the weakest business in it only has 13 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 162.14,
+      "topBid": 162.35,
+      "totalVolume": 50,
+      "avgCompIdx": 55,
+      "packCount": 3,
+      "weakestReviews": 13,
+      "packAvgReviews": 220,
+      "packMaxReviews": 535,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 2.5,
+      "money": {
+        "basis": "industry",
+        "matchedService": "window replacement",
+        "jobValueLow": 3000,
+        "jobValueHigh": 10000,
+        "leadValueLow": 65,
+        "leadValueHigh": 165
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "gaithersburg window replacement",
+          "volume": 50,
+          "cpc": 162.14
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Premier Windows & Glass",
+          "rating": 4.9,
+          "reviews": 535,
+          "hasWebsite": true
+        },
+        {
+          "title": "Window Replacement DC",
+          "rating": 5,
+          "reviews": 13,
+          "hasWebsite": false
+        },
+        {
+          "title": "Dream Exterior",
+          "rating": 5,
+          "reviews": 113,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

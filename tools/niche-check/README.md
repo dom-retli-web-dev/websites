@@ -81,8 +81,14 @@ That runs four steps. The last three also run on their own (`shortlist`, `run`, 
    `daily --export FILE` uses a file you exported by hand.
 1. **shortlist**: reads the export, fills in missing cities (see below), combines zips into
    cities, and keeps the city x offer pairs that pass `settings.ini`: minimum payout per call, city
-   size, states. They go into `queue.csv`, highest payout first. Already-checked pairs keep their results, unless their offer's search phrase
-   changed in `offers.csv`: then they go back in the queue to be checked with the new phrase.
+   size, states. They go into `queue.csv`, most payout x people x demand first: payout per call
+   times the population of the town's zips (`zipcodes/population.csv`) times the job's `demand`
+   in `offers.csv`, a free stand-in for searches, so the daily checks go to the towns that could
+   earn the most. `demand` sends rarely searched jobs (fire damage, biohazard: 0.1) behind common
+   ones without dropping them. Bigger towns are harder to rank on average, but every pair still
+   gets its competition checked before you pick it. Already-checked pairs keep their results,
+   unless their offer's search phrase changed in `offers.csv`: then they go back in the queue to
+   be checked with the new phrase.
    A checked pair that drops out of the shortlist (say its payout fell below the minimum)
    stays in, always at today's payout, with a note in `queue.csv` saying why.
    It also prints an alert when LeadSmart changed the payout, or the number of zips it pays in,
@@ -90,6 +96,8 @@ That runs four steps. The last three also run on their own (`shortlist`, `run`, 
 2. **run**: checks the next `checks_per_run` pending pairs with the niche checker. Reports go in
    `reports/` like any other search. A pair checked earlier this month reuses its report instead of
    using a check. At the tool's daily limit it stops, and the next run carries on.
+   A check that fails is tried once more, first thing in the next run; if it fails again its note
+   in `queue.csv` starts "failed twice" and it is left alone (set it back to `pending` to retry).
 3. **rank**: writes `opportunities.csv`, most estimated monthly earnings first
    (= the town's searches a month x call rate x value per call). Next to it:
    - `ease`: how winnable the town looks, the average of the niche checker's competition and map
@@ -106,7 +114,8 @@ That runs four steps. The last three also run on their own (`shortlist`, `run`, 
 Files you edit:
 
 - `offers.csv`: each LeadSmart offer's search phrase for the niche checker, `include` (set `no` to
-  skip an offer), and `terms` (the offer's call rules as LeadSmart gave them). Its header also
+  skip an offer), `terms` (the offer's call rules as LeadSmart gave them) and `demand` (how often
+  the job is searched compared with a typical one; only sets the queue order). Its header also
   says how LeadSmart pays.
 - `settings.ini`: the thresholds and the guess behind the earnings estimate (call rate). Every
   setting has a comment.

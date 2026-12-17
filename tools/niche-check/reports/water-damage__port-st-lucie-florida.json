@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "Port St. Lucie, Florida, USA",
+    "locationLabel": "Port St. Lucie, Florida, USA",
+    "locationCode": 1015182
+  },
+  "fetchedAt": "2026-12-14T15:05:17",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-port-st-lucie-florida",
+  "report": {
+    "slug": "water-damage-port-st-lucie-florida",
+    "niche": "water damage",
+    "locationName": "Port St. Lucie,Florida,United States",
+    "locationCode": 1015182,
+    "overall": 53,
+    "grade": "D",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 62,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 55,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-14T20:05:17.272Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack here is dug in. The weakest business already has 139 reviews, so cracking it takes patience. Competition is middling. Some beatable results up top, a few that will take real work to pass. Honestly, the numbers say look elsewhere. There are thousands of niche and city combos out there, and plenty score way better than this one.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 139,
+      "packAvgReviews": 318,
+      "packMaxReviews": 534,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "Wet Out Restoration",
+          "rating": 4.9,
+          "reviews": 534,
+          "hasWebsite": true
+        },
+        {
+          "title": "United Water Restoration Group of Port St Lucie",
+          "rating": 5,
+          "reviews": 139,
+          "hasWebsite": true
+        },
+        {
+          "title": "SERVPRO of Port St. Lucie NE",
+          "rating": 4.9,
+          "reviews": 280,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

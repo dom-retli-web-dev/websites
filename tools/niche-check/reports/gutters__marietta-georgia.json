@@ -1,0 +1,105 @@
+{
+  "query": {
+    "niche": "gutters",
+    "location": "Marietta, Georgia, USA",
+    "locationLabel": "Marietta, Georgia, USA",
+    "locationCode": 1015431
+  },
+  "fetchedAt": "2026-12-17T09:17:20",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/gutters-marietta-georgia",
+  "report": {
+    "slug": "gutters-marietta-georgia",
+    "niche": "gutters",
+    "locationName": "Marietta,Georgia,United States",
+    "locationCode": 1015431,
+    "overall": 72,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 78,
+        "grade": "B",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 60,
+        "grade": "C",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 80,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-17T14:17:20.548Z",
+    "locked": false,
+    "verdict": "Advertisers are paying around $13.32 per click here, with top bids near $43.72. When businesses pay that much for a single click, one customer is worth serious money. In a pay per lead setup, leads like these typically sell for $25 to $55 each. Demand is moderate at about 150 monthly searches. There is a pie here, just not a huge one. The map pack in Marietta is showing, and the weakest business in it only has 50 reviews. And 2 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 13.32,
+      "topBid": 43.72,
+      "totalVolume": 150,
+      "avgCompIdx": 68,
+      "packCount": 3,
+      "weakestReviews": 50,
+      "packAvgReviews": 145,
+      "packMaxReviews": 231,
+      "noWebsiteCount": 2,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "cpc",
+        "matchedService": null,
+        "leadValueLow": 25,
+        "leadValueHigh": 55,
+        "jobValueLow": 1300,
+        "jobValueHigh": 3300
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "gutters in marietta",
+          "volume": 50,
+          "cpc": 13.32
+        },
+        {
+          "keyword": "gutters marietta",
+          "volume": 50,
+          "cpc": 13.32
+        },
+        {
+          "keyword": "marietta gutters",
+          "volume": 50,
+          "cpc": 13.32
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "G & N Gutters",
+          "rating": 5,
+          "reviews": 153,
+          "hasWebsite": false
+        },
+        {
+          "title": "Gutters Plus",
+          "rating": 4.7,
+          "reviews": 231,
+          "hasWebsite": true
+        },
+        {
+          "title": "Aj Gutters Installation Marietta",
+          "rating": 5,
+          "reviews": 50,
+          "hasWebsite": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "query": {
+    "niche": "siding contractor",
+    "location": "Woodbridge, Virginia, USA",
+    "locationLabel": "Woodbridge, Virginia, USA",
+    "locationCode": 1027343
+  },
+  "fetchedAt": "2026-12-17T09:14:41",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/siding-contractor-woodbridge-virginia",
+  "report": {
+    "slug": "siding-contractor-woodbridge-virginia",
+    "niche": "siding contractor",
+    "locationName": "Woodbridge,Virginia,United States",
+    "locationCode": 1027343,
+    "overall": 64,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 62,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 55,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-17T14:14:41.092Z",
+    "locked": false,
+    "verdict": "A typical siding job runs about $6,000 to $16,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $110 to $275 each. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack here is dug in. The weakest business already has 184 reviews, so cracking it takes patience. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 184,
+      "packAvgReviews": 339,
+      "packMaxReviews": 515,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "industry",
+        "matchedService": "siding",
+        "jobValueLow": 6000,
+        "jobValueHigh": 16000,
+        "leadValueLow": 110,
+        "leadValueHigh": 275
+      },
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "Green Oak Exteriors",
+          "rating": 5,
+          "reviews": 515,
+          "hasWebsite": true
+        },
+        {
+          "title": "Sunshine Contracting Corporation",
+          "rating": 4.7,
+          "reviews": 317,
+          "hasWebsite": true
+        },
+        {
+          "title": "MidAtlantic Contracting Inc.",
+          "rating": 4.9,
+          "reviews": 184,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

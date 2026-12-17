@@ -1,0 +1,95 @@
+{
+  "query": {
+    "niche": "kitchen remodel",
+    "location": "Huntington Beach, California, USA",
+    "locationLabel": "Huntington Beach, California, USA",
+    "locationCode": 1013869
+  },
+  "fetchedAt": "2026-12-17T09:15:54",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/kitchen-remodel-huntington-beach-california",
+  "report": {
+    "slug": "kitchen-remodel-huntington-beach-california",
+    "niche": "kitchen remodel",
+    "locationName": "Huntington Beach,California,United States",
+    "locationCode": 1013869,
+    "overall": 80,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 95,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 50,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 86,
+        "grade": "A",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 85,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-17T14:15:54.543Z",
+    "locked": false,
+    "verdict": "A typical kitchen remodel job runs about $15,000 to $50,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $300 to $600 each. Search demand is on the lighter side at around 50 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Huntington Beach is showing, and the weakest business in it only has 3 reviews. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 29.36,
+      "topBid": 61.89,
+      "totalVolume": 50,
+      "avgCompIdx": 9,
+      "packCount": 3,
+      "weakestReviews": 3,
+      "packAvgReviews": 36,
+      "packMaxReviews": 71,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 0.1,
+      "money": {
+        "basis": "industry",
+        "matchedService": "kitchen remodel",
+        "jobValueLow": 15000,
+        "jobValueHigh": 50000,
+        "leadValueLow": 300,
+        "leadValueHigh": 600
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "kitchen remodel huntington beach",
+          "volume": 50,
+          "cpc": 29.36
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Huntington Beach Kitchen Remodelers",
+          "rating": 5,
+          "reviews": 3,
+          "hasWebsite": true
+        },
+        {
+          "title": "HQ Remodeling & Design Inc",
+          "rating": 4.9,
+          "reviews": 71,
+          "hasWebsite": true
+        },
+        {
+          "title": "Shape Remodeling & Design",
+          "rating": 4.7,
+          "reviews": 34,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

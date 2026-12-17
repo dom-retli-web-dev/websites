@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "foundation repair",
+    "location": "Katy, Texas, USA",
+    "locationLabel": "Katy, Texas, USA",
+    "locationCode": 1026515
+  },
+  "fetchedAt": "2026-12-17T09:14:45",
+  "cached": true,
+  "reportUrl": "https://tool.rankexpand.com/r/foundation-repair-katy-texas",
+  "report": {
+    "slug": "foundation-repair-katy-texas",
+    "niche": "foundation repair",
+    "locationName": "Katy,Texas,United States",
+    "locationCode": 1026515,
+    "overall": 84,
+    "grade": "B",
+    "factors": {
+      "demand": {
+        "grade": "B",
+        "label": "Local demand",
+        "score": 70
+      },
+      "ticket": {
+        "grade": "A",
+        "label": "Ticket price",
+        "score": 90
+      },
+      "mapPack": {
+        "grade": "A",
+        "label": "Map pack opportunity",
+        "score": 92
+      },
+      "competition": {
+        "grade": "A",
+        "label": "Competition",
+        "score": 86
+      }
+    },
+    "createdAt": "2026-12-06T08:11:25.619Z",
+    "locked": false,
+    "verdict": "A typical foundation repair job runs about $4,000 to $12,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $80 to $200 each. Demand is moderate at about 420 monthly searches. There is a pie here, just not a huge one. The map pack in Katy is showing, and the weakest business in it only has 3 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "money": {
+        "basis": "industry",
+        "jobValueLow": 4000,
+        "jobValueHigh": 12000,
+        "leadValueLow": 80,
+        "leadValueHigh": 200,
+        "matchedService": "foundation repair"
+      },
+      "adHeat": 0.3,
+      "avgCpc": 21.86,
+      "topBid": 64.51,
+      "keywords": [
+        {
+          "cpc": 21.86,
+          "volume": 210,
+          "keyword": "foundation repair katy"
+        },
+        {
+          "cpc": 21.86,
+          "volume": 210,
+          "keyword": "katy foundation repair"
+        }
+      ],
+      "adsOnPage": 0,
+      "packCount": 3,
+      "avgCompIdx": 4,
+      "totalVolume": 420,
+      "directoryCount": 0,
+      "noWebsiteCount": 1,
+      "packAvgReviews": 19,
+      "packBusinesses": [
+        {
+          "title": "Dawson Foundation Repair",
+          "rating": 4.9,
+          "reviews": 15,
+          "hasWebsite": true
+        },
+        {
+          "title": "Katy Foundation Repair Pros",
+          "rating": 5,
+          "reviews": 3,
+          "hasWebsite": false
+        },
+        {
+          "title": "Alterri Henri Foundation Repair",
+          "rating": 4.9,
+          "reviews": 40,
+          "hasWebsite": true
+        }
+      ],
+      "packMaxReviews": 40,
+      "weakestReviews": 3,
+      "packFromDesktop": false,
+      "usedCityFallback": false
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "window replacement",
+    "location": "Littleton, Colorado, USA",
+    "locationLabel": "Littleton, Colorado, USA",
+    "locationCode": 1014568
+  },
+  "fetchedAt": "2026-12-14T15:12:51",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/window-replacement-littleton-colorado",
+  "report": {
+    "slug": "window-replacement-littleton-colorado",
+    "niche": "window replacement",
+    "locationName": "Littleton,Colorado,United States",
+    "locationCode": 1014568,
+    "overall": 66,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 82,
+        "grade": "B",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 60,
+        "grade": "C",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 62,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 55,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-14T20:12:51.840Z",
+    "locked": false,
+    "verdict": "A typical window replacement job runs about $3,000 to $10,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $65 to $165 each. Demand is moderate at about 200 monthly searches. There is a pie here, just not a huge one. The map pack here is dug in. The weakest business already has 153 reviews, so cracking it takes patience. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 72.76,
+      "topBid": 228.36,
+      "totalVolume": 200,
+      "avgCompIdx": 20,
+      "packCount": 3,
+      "weakestReviews": 153,
+      "packAvgReviews": 453,
+      "packMaxReviews": 691,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 1.1,
+      "money": {
+        "basis": "industry",
+        "matchedService": "window replacement",
+        "jobValueLow": 3000,
+        "jobValueHigh": 10000,
+        "leadValueLow": 65,
+        "leadValueHigh": 165
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "littleton window replacement",
+          "volume": 110,
+          "cpc": 125.9
+        },
+        {
+          "keyword": "window replacement littleton",
+          "volume": 90,
+          "cpc": 19.62
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "Gravina's Window Center of Littleton",
+          "rating": 4.7,
+          "reviews": 515,
+          "hasWebsite": true
+        },
+        {
+          "title": "Paramount Siding & Windows",
+          "rating": 4.9,
+          "reviews": 691,
+          "hasWebsite": true
+        },
+        {
+          "title": "JDI Windows",
+          "rating": 4.8,
+          "reviews": 153,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

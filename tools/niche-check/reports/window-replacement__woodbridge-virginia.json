@@ -1,0 +1,100 @@
+{
+  "query": {
+    "niche": "window replacement",
+    "location": "Woodbridge, Virginia, USA",
+    "locationLabel": "Woodbridge, Virginia, USA",
+    "locationCode": 1027343
+  },
+  "fetchedAt": "2026-12-16T01:00:49",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/window-replacement-woodbridge-virginia",
+  "report": {
+    "slug": "window-replacement-woodbridge-virginia",
+    "niche": "window replacement",
+    "locationName": "Woodbridge,Virginia,United States",
+    "locationCode": 1027343,
+    "overall": 76,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 82,
+        "grade": "B",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 70,
+        "grade": "B",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 80,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-16T06:00:49.157Z",
+    "locked": false,
+    "verdict": "A typical window replacement job runs about $3,000 to $10,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $65 to $165 each. Demand is moderate at about 330 monthly searches. There is a pie here, just not a huge one. The map pack in Woodbridge is showing, and the weakest business in it only has 55 reviews. And 1 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 91.57,
+      "topBid": 171.97,
+      "totalVolume": 330,
+      "avgCompIdx": 43,
+      "packCount": 3,
+      "weakestReviews": 55,
+      "packAvgReviews": 91,
+      "packMaxReviews": 140,
+      "noWebsiteCount": 1,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": 1.4,
+      "money": {
+        "basis": "industry",
+        "matchedService": "window replacement",
+        "jobValueLow": 3000,
+        "jobValueHigh": 10000,
+        "leadValueLow": 65,
+        "leadValueHigh": 165
+      },
+      "usedCityFallback": false,
+      "keywords": [
+        {
+          "keyword": "window replacement woodbridge",
+          "volume": 320,
+          "cpc": 91.57
+        },
+        {
+          "keyword": "woodbridge window replacement",
+          "volume": 10,
+          "cpc": null
+        }
+      ],
+      "packBusinesses": [
+        {
+          "title": "DMV Window Repairs LLC",
+          "rating": 5,
+          "reviews": 140,
+          "hasWebsite": true
+        },
+        {
+          "title": "American Window and Door Repairs L.L.C.",
+          "rating": 4.9,
+          "reviews": 55,
+          "hasWebsite": false
+        },
+        {
+          "title": "Advanced Window & Glass Repair, LLC",
+          "rating": 5,
+          "reviews": 78,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

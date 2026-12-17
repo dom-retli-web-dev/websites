@@ -1,0 +1,89 @@
+{
+  "query": {
+    "niche": "mold remediation",
+    "location": "Whittier, California, USA",
+    "locationLabel": "Whittier, California, USA",
+    "locationCode": 1014399
+  },
+  "fetchedAt": "2026-12-16T01:02:00",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/mold-remediation-whittier-california",
+  "report": {
+    "slug": "mold-remediation-whittier-california",
+    "niche": "mold remediation",
+    "locationName": "Whittier,California,United States",
+    "locationCode": 1014399,
+    "overall": 74,
+    "grade": "B",
+    "factors": {
+      "ticket": {
+        "score": 82,
+        "grade": "B",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 82,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 92,
+        "grade": "A",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-16T06:02:00.030Z",
+    "locked": false,
+    "verdict": "A typical mold remediation job runs about $1,500 to $6,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $40 to $95 each. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack in Whittier is showing, and the weakest business in it only has 1 reviews. And 2 of the 3 businesses in it do not even have a real website. That is the kind of gap a new player can actually close. On competition, the organic results are wide open, so there is real room for a focused site to move in. Not a single ad on the results page either, which usually means nobody is fighting hard for this one yet. Overall, this is a solid opportunity. Not a slam dunk, but the numbers say there is real money here for someone willing to do the work.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 1,
+      "packAvgReviews": 131,
+      "packMaxReviews": 249,
+      "noWebsiteCount": 2,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "industry",
+        "matchedService": "mold remediation",
+        "jobValueLow": 1500,
+        "jobValueHigh": 6000,
+        "leadValueLow": 40,
+        "leadValueHigh": 95
+      },
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "Whittier Mold Removal & Restoration",
+          "rating": 5,
+          "reviews": 1,
+          "hasWebsite": false
+        },
+        {
+          "title": "SERVPRO of Whittier",
+          "rating": 4.9,
+          "reviews": 143,
+          "hasWebsite": true
+        },
+        {
+          "title": "Mr Mold Inspection & Removal",
+          "rating": 5,
+          "reviews": 249,
+          "hasWebsite": false
+        }
+      ]
+    }
+  }
+}

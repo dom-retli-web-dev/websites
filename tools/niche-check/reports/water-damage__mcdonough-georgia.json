@@ -1,0 +1,82 @@
+{
+  "query": {
+    "niche": "water damage",
+    "location": "McDonough, Georgia, USA",
+    "locationLabel": "McDonough, Georgia, USA",
+    "locationCode": 1015433
+  },
+  "fetchedAt": "2026-12-16T00:58:03",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/water-damage-mcdonough-georgia",
+  "report": {
+    "slug": "water-damage-mcdonough-georgia",
+    "niche": "water damage",
+    "locationName": "McDonough,Georgia,United States",
+    "locationCode": 1015433,
+    "overall": 53,
+    "grade": "D",
+    "factors": {
+      "ticket": {
+        "score": 55,
+        "grade": "C",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 62,
+        "grade": "C",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 55,
+        "grade": "C",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-16T05:58:03.168Z",
+    "locked": false,
+    "verdict": "I could not put a price on this one. Nobody is bidding on these exact terms, which usually means thin ad data, not cheap customers. Find out what one real job sells for before you judge the ticket here. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack here is dug in. The weakest business already has 181 reviews, so cracking it takes patience. Competition is middling. Some beatable results up top, a few that will take real work to pass. Honestly, the numbers say look elsewhere. There are thousands of niche and city combos out there, and plenty score way better than this one.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 181,
+      "packAvgReviews": 181,
+      "packMaxReviews": 181,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": null,
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "United Water Restoration Group of McDonough",
+          "rating": 4.9,
+          "reviews": 181,
+          "hasWebsite": true
+        },
+        {
+          "title": "Local Expert Water Damage Services",
+          "rating": null,
+          "reviews": null,
+          "hasWebsite": true
+        },
+        {
+          "title": "SERVPRO of Henry, Spalding, Butts and Clayton Counties",
+          "rating": null,
+          "reviews": null,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}

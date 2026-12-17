@@ -1,0 +1,89 @@
+{
+  "query": {
+    "niche": "fire damage restoration",
+    "location": "Gilbert, Arizona, USA",
+    "locationLabel": "Gilbert, Arizona, USA",
+    "locationCode": 1013416
+  },
+  "fetchedAt": "2026-12-14T15:06:52",
+  "cached": false,
+  "reportUrl": "https://tool.rankexpand.com/r/fire-damage-restoration-gilbert-arizona",
+  "report": {
+    "slug": "fire-damage-restoration-gilbert-arizona",
+    "niche": "fire damage restoration",
+    "locationName": "Gilbert,Arizona,United States",
+    "locationCode": 1013416,
+    "overall": 69,
+    "grade": "C",
+    "factors": {
+      "ticket": {
+        "score": 90,
+        "grade": "A",
+        "label": "Ticket price"
+      },
+      "demand": {
+        "score": 40,
+        "grade": "D",
+        "label": "Local demand"
+      },
+      "competition": {
+        "score": 72,
+        "grade": "B",
+        "label": "Competition"
+      },
+      "mapPack": {
+        "score": 72,
+        "grade": "B",
+        "label": "Map pack opportunity"
+      }
+    },
+    "createdAt": "2026-12-14T20:06:51.979Z",
+    "locked": false,
+    "verdict": "A typical fire damage restoration job runs about $5,000 to $30,000. That is the kind of ticket where one customer pays for a lot of marketing. In a pay per lead setup, leads like these typically sell for $175 to $440 each. Search demand is on the lighter side at around 0 monthly searches. For a high ticket service that can still pay well on just a few leads a month, but it does cap how big this can get. The map pack is live in Gilbert and the incumbents are beatable. The weakest one sits at 74 reviews, which takes work but is very doable. Competition is middling. Some beatable results up top, a few that will take real work to pass. Overall it is a mixed picture. Some real positives, some friction. I have seen people win in tougher spots than this, but go in with eyes open.",
+    "stats": {
+      "avgCpc": 0,
+      "topBid": 0,
+      "totalVolume": 0,
+      "avgCompIdx": 50,
+      "packCount": 3,
+      "weakestReviews": 74,
+      "packAvgReviews": 180,
+      "packMaxReviews": 296,
+      "noWebsiteCount": 0,
+      "directoryCount": 0,
+      "packFromDesktop": false,
+      "adsOnPage": 0,
+      "adHeat": null,
+      "money": {
+        "basis": "industry",
+        "matchedService": "fire damage restoration",
+        "jobValueLow": 5000,
+        "jobValueHigh": 30000,
+        "leadValueLow": 175,
+        "leadValueHigh": 440
+      },
+      "usedCityFallback": false,
+      "keywords": [],
+      "packBusinesses": [
+        {
+          "title": "Built Different Restoration",
+          "rating": 5,
+          "reviews": 170,
+          "hasWebsite": true
+        },
+        {
+          "title": "Flow State Restoration Inc.",
+          "rating": 5,
+          "reviews": 74,
+          "hasWebsite": true
+        },
+        {
+          "title": "Slate Restoration",
+          "rating": 4.9,
+          "reviews": 296,
+          "hasWebsite": true
+        }
+      ]
+    }
+  }
+}
