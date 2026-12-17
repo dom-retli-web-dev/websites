@@ -12,7 +12,8 @@ Keep these exactly as they are unless I say otherwise:
 - One H1 per page, keyword first: "Sewer Line Repair in Livonia, MI" on the homepage, "{Service} in Livonia, MI" on service pages, "Sewer Line Repair in {Town}" on town pages. The one exception is the Sewer Line Repair service page: its H1 is about how the job works and what it costs, with no town, so it does not compete with the homepage. Never replace an H1 with a slogan or a benefit line.
 - No town page for Livonia, MI. The homepage is that page.
 - The site passes each request to an independent local contractor and says so on the homepage, About, How Your Request Works and the Referral Marketing Disclosure. Never write copy that says this business does the work itself ("our crew", "our technicians").
-- Title tags in the form "{Page} in {Town}, {ST} | Sewer Line Repair Livonia" and the meta descriptions.
+- Title tags and the meta descriptions. Service pages use "{Service} in Livonia, MI | {Short detail}", with the town before the " | ", and the same text in og:title. About and Contact start with "About Us" and "Contact Us" and leave out the business name, because the name is also the main search phrase.
+- The legal pages (Privacy Policy, Terms & Conditions, Disclaimer, Accessibility, Complaints Policy and Referral Marketing Disclosure) are "noindex, follow" and are not in sitemap.xml, so they do not compete with the service pages in Google. Keep their footer links.
 - File names and internal links. Links are extensionless (href="about", not "about.html") and the files keep their .html names. Do not rename, move or merge pages.
 - The head of every page: canonical tag, robots meta, Open Graph tags and the JSON-LD schema blocks. If a change affects a fact (phone, towns, services), update the schema to match.
 - sitemap.xml, 404.html and .htaccess. If you add a page, add it to sitemap.xml with the same extensionless URL style.
@@ -27,7 +28,7 @@ Rules for any copy you write:
 - Say something true on every page. One real local detail beats three generic lines.
 - Image alt text describes what is in the picture ("Stump grinder working beside a wooden fence"). Never the business name plus the keyword.
 
-After editing, list every file you changed and confirm: one H1 per page, no .html in internal links, sitemap.xml still lists every page.
+After editing, list every file you changed and confirm: one H1 per page, no .html in internal links, sitemap.xml still lists every page except the legal pages, thank-you and 404.
 
 ---
 
@@ -39,7 +40,7 @@ After editing, list every file you changed and confirm: one H1 per page, no .htm
 
 ## After editing
 1. Upload the whole folder again (Cloudflare Pages: drag the folder onto the project, or push to the repo).
-2. Open yourdomain.com/sitemap.xml and check every page is listed.
+2. Open yourdomain.com/sitemap.xml and check every page is listed except the legal pages.
 3. To re-run the Builder's audit, load your project file at build.rankexpand.com and rebuild; the Finish step grades the site.
 
 ## Pages in this site
