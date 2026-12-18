@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 770" width="800" height="770" role="img" aria-label="The three water damage categories: 1 clean water, 2 used water, 3 contaminated water">
+<rect width="800" height="770" fill="#e6eef1"/>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">
+<text x="40" y="66" font-size="36" font-weight="800" fill="#17222a">Water damage categories</text>
+
+<rect x="30" y="100" width="740" height="175" rx="16" fill="#fff" stroke="#dce3e6" stroke-width="2"/>
+<rect x="30" y="100" width="12" height="175" rx="6" fill="#2f86ad"/>
+<path d="M115 132C126 154 155 178 155 206A40 40 0 0 1 75 206C75 178 104 154 115 132Z" fill="#2f86ad"/>
+<text x="115" y="221" font-size="40" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+<text x="190" y="160" font-size="34" font-weight="800" fill="#17222a">Clean water</text>
+<text x="190" y="205" font-size="26" fill="#4a5962">Supply line, ice maker, water heater</text>
+<text x="190" y="245" font-size="26" font-weight="600" fill="#17222a">Carpet and solid wood can often be dried</text>
+
+<rect x="30" y="295" width="740" height="175" rx="16" fill="#fff" stroke="#dce3e6" stroke-width="2"/>
+<rect x="30" y="295" width="12" height="175" rx="6" fill="#6f8591"/>
+<path d="M115 327C126 349 155 373 155 401A40 40 0 0 1 75 401C75 373 104 349 115 327Z" fill="#6f8591"/>
+<text x="115" y="416" font-size="40" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+<text x="190" y="355" font-size="34" font-weight="800" fill="#17222a">Used water</text>
+<text x="190" y="400" font-size="26" fill="#4a5962">Washer, dishwasher, shower overflow</text>
+<text x="190" y="440" font-size="26" font-weight="600" fill="#17222a">Pad and insulation usually go</text>
+
+<rect x="30" y="490" width="740" height="175" rx="16" fill="#fff" stroke="#dce3e6" stroke-width="2"/>
+<rect x="30" y="490" width="12" height="175" rx="6" fill="#7a5a3c"/>
+<path d="M115 522C126 544 155 568 155 596A40 40 0 0 1 75 596C75 568 104 544 115 522Z" fill="#7a5a3c"/>
+<text x="115" y="611" font-size="40" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+<text x="190" y="550" font-size="34" font-weight="800" fill="#17222a">Contaminated water</text>
+<text x="190" y="595" font-size="26" fill="#4a5962">Sewer backup, river or street water</text>
+<text x="190" y="635" font-size="26" font-weight="600" fill="#17222a">Soaked materials are thrown out</text>
+
+<rect x="30" y="690" width="740" height="56" rx="12" fill="#22343f"/>
+<text x="400" y="727" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">Water left to sit moves up a category</text>
+</g>
+</svg>

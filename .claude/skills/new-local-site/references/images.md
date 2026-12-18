@@ -112,7 +112,11 @@ and `impact-classes.svg`:
   (impact classes, pipe materials), or a simple process.
 - `viewBox` with explicit `width` and `height`, the site's colors, system-ui text at a readable size,
   no external fonts or images. Keep labels short; check it at mobile width.
-- Name it `*-diagram.svg` and use it with `{{img:…}}` like a photo.
+- Name it `*-diagram.svg` and use it with `{{img:…}}`, but in a plain `<figure>`, never
+  `<figure class="photo">`: the photo style crops every image to 3:2 (max 460px tall), which cut off
+  the Everett service area map and three of its diagrams until 2026-12-18. The same goes for the
+  service area map. On homepage sections, a photo or diagram sits beside the text with
+  `<div class="wrap split">` (or a `<div class="split">` inside the wrap, with a table below it).
 
 ## Service area map
 

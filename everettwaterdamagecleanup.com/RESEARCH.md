@@ -115,5 +115,14 @@ is acceptable. Nothing here settles that question.
 | dark-mold-streaks-on-painted-wall.jpg | mold page | https://unsplash.com/photos/1qeTU99G07Q | Hydra 4x | Unsplash License | placeholder |
 | hallway-opened-to-wood-framing.jpg (cropped from portrait) | repair page | https://unsplash.com/photos/0DDL5C5lUcA | Olek Buzunov | Unsplash License | placeholder |
 | rainwater-running-off-roof-edge.jpg | ceiling page | https://unsplash.com/photos/sEjMrYwLSC4 | Kenneth Adams | Unsplash License | placeholder |
+| water-stains-on-concrete-wall.jpg (cropped from square) | homepage, first few days | https://unsplash.com/photos/lPdS76INCSA | Maksim Shutov | Unsplash License | placeholder, added 2026-12-18 |
+| port-of-everett-marina-boats.jpg (cropped to leave out an engine logo) | homepage, neighborhoods | https://unsplash.com/photos/hAtjrdQhdo0 | Ethan Grey | Unsplash License | placeholder, added 2026-12-18; Unsplash lists it as the Port of Everett marina |
+| floor-drain-in-tile-floor.jpg (cropped from portrait) | sewage backup page | https://unsplash.com/photos/Bsw-804FEtQ | see photo page | Unsplash License | placeholder, added 2026-12-18 |
 | water-damage-service-area-map.svg | service areas | Drawn from Census Bureau cartographic boundary files, which are cut off at the shoreline (cb_2023_53_place_500k for city limits, cb_2023_us_county_500k for land), plus TIGER/Line 2024 inland water and primary/secondary roads; public domain. Redrawn 2026-12-17 because the first version used legal city limits that run out into the bay | original | | final |
 | everett-house-water-entry-diagram.svg, combined-vs-separate-sewer-diagram.svg, backwater-valve-diagram.svg, washington-claim-timeline-diagram.svg | home, sewer guide, insurance guide | Drawn for this site | original | | final |
+
+### Diagrams added 2026-12-18 (drawn for this site, no outside images)
+
+- `water-damage-categories-diagram.svg` (homepage): the three water categories, matching the homepage table.
+- `structural-drying-setup-diagram.svg` (water removal and drying page): the drying steps that page describes.
+- `house-water-shutoff-locations-diagram.svg` (first-hour guide): where to stop the water. The meter box valve belongs to the water utility, so the diagram says to call the utility rather than to turn it.

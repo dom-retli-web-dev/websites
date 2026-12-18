@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Cutaway of a house showing where to shut off the water, with five numbered places">
+<defs>
+<g id="v"><path d="M-13-10L13 10V-10L-13 10Z" fill="#c8372d" stroke="#22343f" stroke-width="2.5" stroke-linejoin="round"/><path d="M0 0V-18M-9-18H9" stroke="#22343f" stroke-width="4" stroke-linecap="round"/></g>
+<g id="m"><circle r="20" fill="#f5c443" stroke="#17222a" stroke-width="3"/></g>
+</defs>
+<rect width="800" height="800" fill="#e6eef1"/>
+<path d="M0 380H800V580H0Z" fill="#b9a68c"/><path d="M0 380H800V392H0Z" fill="#7f9a6b"/>
+<rect x="0" y="370" width="150" height="14" fill="#9aa3a8"/>
+<path d="M220 200L480 88L740 200Z" fill="#fff"/>
+<path d="M190 212L480 80L770 212" fill="none" stroke="#22343f" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="220" y="200" width="520" height="180" fill="#fff" stroke="#22343f" stroke-width="5"/>
+<rect x="220" y="380" width="520" height="170" fill="#f3f6f5" stroke="#5c666c" stroke-width="10"/>
+<path d="M220 380H740" stroke="#22343f" stroke-width="8"/>
+<rect x="66" y="384" width="58" height="44" fill="#5c666c" stroke="#22343f" stroke-width="3"/>
+<g fill="none" stroke="#2f86ad" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M95 410V470H300V400H615V446"/>
+<path d="M400 400V352"/>
+<path d="M590 400V362"/>
+<path d="M465 400V462"/>
+</g>
+<rect x="330" y="300" width="140" height="20" fill="#c9b28f" stroke="#22343f" stroke-width="3"/>
+<path d="M350 300V292H450V300" fill="none" stroke="#22343f" stroke-width="3"/>
+<path d="M410 292V266H432" fill="none" stroke="#22343f" stroke-width="6" stroke-linecap="round"/>
+<path d="M340 320V378M460 320V378" stroke="#22343f" stroke-width="3"/>
+<path d="M608 300H652V342H608Z" fill="#fff" stroke="#22343f" stroke-width="4"/>
+<path d="M600 342H664Q664 372 632 374H626V378H612Q600 362 600 342Z" fill="#fff" stroke="#22343f" stroke-width="4" stroke-linejoin="round"/>
+<path d="M590 362H604" stroke="#2f86ad" stroke-width="6" stroke-linecap="round"/>
+<rect x="600" y="446" width="60" height="96" rx="12" fill="#dfe8ec" stroke="#22343f" stroke-width="4"/>
+<path d="M430 470H500V502Q500 510 492 510H438Q430 510 430 502Z" fill="#dfe8ec" stroke="#22343f" stroke-width="4"/>
+<path d="M438 510V546M492 510V546" stroke="#22343f" stroke-width="4"/>
+<path d="M465 462Q465 470 474 470" fill="none" stroke="#22343f" stroke-width="5"/>
+<g fill="#2f86ad"><circle cx="474" cy="482" r="4"/><circle cx="474" cy="494" r="4"/></g>
+<use href="#v" x="262" y="470"/>
+<use href="#v" x="95" y="406"/>
+<use href="#v" x="615" y="424" transform="rotate(90 615 424)"/>
+<use href="#v" x="400" y="362" transform="rotate(90 400 362)"/>
+<use href="#v" x="590" y="376" transform="rotate(90 590 376)"/>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-weight="800" font-size="22" fill="#17222a" text-anchor="middle">
+<use href="#m" x="262" y="516"/><text x="262" y="524">1</text>
+<use href="#m" x="95" y="338"/><text x="95" y="346">2</text>
+<use href="#m" x="700" y="452"/><text x="700" y="460">3</text>
+<use href="#m" x="510" y="342"/><text x="510" y="350">4</text>
+<use href="#m" x="540" y="486"/><text x="540" y="494">5</text>
+</g>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="25" fill="#17222a">
+<g font-weight="800" font-size="18" text-anchor="middle">
+<circle cx="60" cy="616" r="15" fill="#f5c443" stroke="#17222a" stroke-width="2.5"/><text x="60" y="622">1</text>
+<circle cx="60" cy="654" r="15" fill="#f5c443" stroke="#17222a" stroke-width="2.5"/><text x="60" y="660">2</text>
+<circle cx="60" cy="692" r="15" fill="#f5c443" stroke="#17222a" stroke-width="2.5"/><text x="60" y="698">3</text>
+<circle cx="60" cy="730" r="15" fill="#f5c443" stroke="#17222a" stroke-width="2.5"/><text x="60" y="736">4</text>
+<circle cx="60" cy="768" r="15" fill="#f5c443" stroke="#17222a" stroke-width="2.5"/><text x="60" y="774">5</text>
+</g>
+<text x="92" y="625">Main shutoff, where the water line enters the house</text>
+<text x="92" y="663">Meter box by the street: call the water utility</text>
+<text x="92" y="701">Water heater: the valve on the cold pipe on top</text>
+<text x="92" y="739">Small valves under sinks and behind toilets</text>
+<text x="92" y="777">Then open the lowest faucet to drain the pipes</text>
+</g>
+</svg>

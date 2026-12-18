@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" width="800" height="700" role="img" aria-label="A wet room set up for drying, with five numbered parts">
+<defs>
+<g id="m"><circle r="20" fill="#f5c443" stroke="#17222a" stroke-width="3"/></g>
+<path id="ah" d="M0 0L-16-8V8Z" fill="#2f86ad"/>
+</defs>
+<rect width="800" height="700" fill="#e6eef1"/>
+<rect x="40" y="30" width="720" height="350" fill="#f7f4ee" stroke="#22343f" stroke-width="4"/>
+<rect x="470" y="80" width="200" height="150" fill="#d7e7ef" stroke="#22343f" stroke-width="5"/>
+<path d="M570 80V230M470 155H670" stroke="#22343f" stroke-width="4"/>
+<path d="M42 378V306Q122 290 202 306T362 300T522 308T682 298T758 304V378Z" fill="#bcd8e6"/>
+<g fill="#2f4857"><circle cx="100" cy="356" r="7"/><circle cx="175" cy="356" r="7"/><circle cx="250" cy="356" r="7"/><circle cx="325" cy="356" r="7"/><circle cx="400" cy="356" r="7"/><circle cx="475" cy="356" r="7"/><circle cx="550" cy="356" r="7"/><circle cx="625" cy="356" r="7"/></g>
+<path d="M40 380H760L800 470H0Z" fill="#c9b28f" stroke="#22343f" stroke-width="3"/>
+<path d="M22 410H778M8 440H792" stroke="#b19a76" stroke-width="2"/>
+<ellipse cx="420" cy="398" rx="300" ry="12" fill="#9cc6da" opacity=".7"/>
+<path d="M80 460V408Q80 376 114 376H168Q204 376 204 410V460Z" fill="#2f4857"/>
+<rect x="196" y="420" width="18" height="34" rx="3" fill="#22343f"/>
+<g fill="none" stroke="#2f86ad" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"><path d="M222 422Q300 404 400 410"/><path d="M222 437Q320 432 430 434"/><path d="M222 452Q300 462 400 458"/></g>
+<use href="#ah" x="414" y="410"/><use href="#ah" x="444" y="434"/><use href="#ah" x="414" y="458"/>
+<path d="M530 318V306H590V318" fill="none" stroke="#22343f" stroke-width="5"/>
+<rect x="500" y="318" width="120" height="140" rx="12" fill="#dfe8ec" stroke="#22343f" stroke-width="4"/>
+<path d="M516 350H604M516 366H604M516 382H604M516 398H604" stroke="#5c666c" stroke-width="4" stroke-linecap="round"/>
+<rect x="540" y="418" width="40" height="18" rx="3" fill="#22343f"/>
+<circle cx="518" cy="461" r="6" fill="#22343f"/><circle cx="602" cy="461" r="6" fill="#22343f"/>
+<path d="M700 348V366M720 348V366" stroke="#5c666c" stroke-width="4" stroke-linecap="round"/>
+<rect x="684" y="262" width="52" height="88" rx="10" fill="#22343f"/>
+<rect x="692" y="272" width="36" height="24" rx="3" fill="#f5c443"/>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-weight="800" font-size="22" fill="#17222a" text-anchor="middle">
+<use href="#m" x="100" y="320"/><text x="100" y="328">1</text>
+<use href="#m" x="142" y="418"/><text x="142" y="426">2</text>
+<use href="#m" x="560" y="280"/><text x="560" y="288">3</text>
+<use href="#m" x="710" y="236"/><text x="710" y="244">4</text>
+<use href="#m" x="440" y="155"/><text x="440" y="163">5</text>
+</g>
+<g font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif" font-size="25" fill="#17222a">
+<g font-weight="800" font-size="18" text-anchor="middle">
+<circle cx="60" cy="511" r="15" fill="#f5c443" stroke="#17222a" stroke-width="2.5"/><text x="60" y="517">1</text>
+<circle cx="60" cy="549" r="15" fill="#f5c443" stroke="#17222a" stroke-width="2.5"/><text x="60" y="555">2</text>
+<circle cx="60" cy="587" r="15" fill="#f5c443" stroke="#17222a" stroke-width="2.5"/><text x="60" y="593">3</text>
+<circle cx="60" cy="625" r="15" fill="#f5c443" stroke="#17222a" stroke-width="2.5"/><text x="60" y="631">4</text>
+<circle cx="60" cy="663" r="15" fill="#f5c443" stroke="#17222a" stroke-width="2.5"/><text x="60" y="669">5</text>
+</g>
+<text x="92" y="520">Baseboard off, small holes at the base of the wall</text>
+<text x="92" y="558">Air movers lift moisture off wet surfaces</text>
+<text x="92" y="596">A dehumidifier pulls it out of the air</text>
+<text x="92" y="634">A moisture meter checks against a dry room</text>
+<text x="92" y="672">Windows shut and heat on while machines run</text>
+</g>
+</svg>
