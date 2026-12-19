@@ -12,6 +12,7 @@ Content files are front matter, a line with ---, then HTML. Tokens usable in bot
   {{phone}} {{email}} {{form}} {{img:file.jpg}} {{updated}}
   {{service_list}} {{area_list}} {{guide_list}}
   {{review:robert}}        a review from site.json, word for word
+  {{review_count}}         how many reviews there are
   {{text:label}}           a link that opens a text to Joe; {{textbtn:label}} is the button version
   {{hand:SIZE:WORDS}}      hand lettering (hand.py), capitals SIZE px tall; | starts a new line
   {{signature}} {{call_button}} {{license_line}} (prints nothing until license_number is set)
@@ -227,10 +228,11 @@ def review(key):
     if not r:
         raise BuildError(f"no review {key!r} in site.json")
     initial = hand(r["name"][0], size=20, weight=15, label=False)
+    notable = f'<p class="slip__notable">Stood out: {esc(", ".join(r["notable"]))}</p>' if r.get("notable") else ""
     return (f'<figure class="slip"><figcaption><span class="slip__initial">{initial}</span>'
             f'<span><strong>{esc(r["name"])}</strong><span class="slip__what">Customer review, '
             f'<time datetime="{r["date"]}">{nice_date(r["date"])}</time></span></span></figcaption>'
-            f'<blockquote class="review"><p>{esc(r["text"])}</p></blockquote></figure>')
+            f'<blockquote class="review"><p>{esc(r["text"])}</p></blockquote>{notable}</figure>')
 
 
 # The marked-up estimate in the homepage hero: what a big company's price has to cover, with a red line through
@@ -308,6 +310,7 @@ def tokens(text, page, pages):
     out = out.replace("{{call_button}}", call_link("btn btn--lg", "Call " + PHONE))
     out = out.replace("{{license_line}}", license_line("My ", " is on every page of this site, so look it up."))
     out = out.replace("{{signature}}", signature())
+    out = out.replace("{{review_count}}", str(len(REVIEWS)))
     out = re.sub(r"\{\{review:(\w+)\}\}", lambda m: review(m[1]), out)
     out = re.sub(r"\{\{text:([^}]+)\}\}", lambda m: text_link("tlink", m[1], page), out)
     out = re.sub(r"\{\{textbtn:([^}]+)\}\}", lambda m: text_link("btn btn--lg btn--text", m[1], page), out)

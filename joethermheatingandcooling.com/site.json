@@ -77,12 +77,36 @@
       "text": "Life saver. Came fast when others wouldn’t. And took good care of me. With super fair prices. So happy"
     },
     {
+      "id": "bruce", "name": "Bruce", "date": "2026-08-02",
+      "text": "Great service! Recommend"
+    },
+    {
       "id": "sun", "name": "Sun", "date": "2026-07-01",
       "text": "Five Stars! Joseph is absolutely amazing and incredibly honest. He is a true professional who uses high-end digital equipment and a scale to ensure the exact precise charge. He even added a bit more refrigerant to make sure the pressure was perfect but only charged me for what we originally agreed on. What a great person to deal with! No extra charges, no hidden fees. I highly recommend him to anyone looking for a reliable HVAC technician!"
     },
     {
+      "id": "karlee", "name": "Karlee", "date": "2026-06-29",
+      "notable": ["punctuality", "communication", "pricing"],
+      "text": "Joseph was great to work with, arrived on time and did a great job for us. Highly recommend!"
+    },
+    {
       "id": "marcus", "name": "Marcus", "date": "2026-06-09",
       "text": "Joseph is someone who truly takes pride in his work and operates with integrity. He’s not a fast-talking salesman trying to tear down other companies or upsell unnecessary services. If he gives you a price, pay it — you won’t regret it, and you won’t have to waste time going back and forth with multiple companies trying to figure out who to trust. If you’re looking for a real solution instead of a temporary fix, go with Joseph. He helped me with my mother’s R-22 unit, and the entire experience was straightforward and honest. There were no hidden fees, no surprise service charges added after scheduling, and he was genuinely a great guy to work with. I would definitely recommend him and will absolutely use him again in the future."
+    },
+    {
+      "id": "joey", "name": "Joey", "date": "2025-07-17",
+      "notable": ["punctuality", "communication", "pricing"],
+      "text": "Joe is an honest guy. He recharged my AC and it’s working well. Really happy with his services. Would recommend"
+    },
+    {
+      "id": "kyle", "name": "Kyle", "date": "2025-06-17",
+      "notable": ["punctuality", "communication", "pricing"],
+      "text": "Very friendly would recommend to anyone"
+    },
+    {
+      "id": "rowel", "name": "Rowel", "date": "2025-05-14",
+      "notable": ["punctuality", "communication", "pricing"],
+      "text": "A+ highly recommended…"
     }
   ],
 

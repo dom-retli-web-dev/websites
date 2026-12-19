@@ -155,6 +155,7 @@ tbody th { font-weight: 700; width: 30%; }
 .slip__what { color: var(--ink-soft); }
 .slip time { white-space: nowrap; }
 .slip blockquote p { margin: 0; }
+.slip .slip__notable { margin: 14px 0 0; padding-top: 12px; border-top: 1.5px solid var(--sky); color: var(--ink-soft); font-size: 1rem; }
 .slip blockquote p::before { content: "\201C"; }
 .slip blockquote p::after { content: "\201D"; }
 .prose .slip, .split .slip { margin: 1.6rem 0; }

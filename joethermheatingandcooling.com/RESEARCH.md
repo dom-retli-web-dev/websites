@@ -9,7 +9,10 @@ here with its source, so it can be rechecked. Recheck everything once a year. La
   Livonia, Trenton, Wyandotte, Taylor, Ann Arbor and neighboring towns.
 - Offers: beats any written quote; mobile home furnace or AC from photos and square footage, beats any written
   estimate "with full warranty backing"; often half the price of big companies, or less; fast service.
-- Five reviews, stored word for word in `site.json`. Two typing fixes only: the missing space in Marcus's
+- Five more reviews sent 2026-12-19: Rowel, Kyle, Joey, Karlee, Bruce. Joey's text was pasted twice, once without a
+  name, so it is on the site once. Each but Bruce's came with "Notable: Punctuality, Communication, Pricing"; Kyle's
+  also had "Item description", left off because it only means something on the site where he posted it.
+- First five reviews, stored word for word in `site.json`. Two typing fixes only: the missing space in Marcus's
   "Joseph. He helped", and a capital C on Chad. "Sun" is used as the reviewer's name (July 1, 2026 was a Wednesday,
   so it isn't the day). Where they were first posted is not known, so the site doesn't say.
 - Not given, so not on the site: license number, insurance, EPA certification, years in business, brands, prices,
