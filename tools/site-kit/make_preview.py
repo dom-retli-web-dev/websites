@@ -4,7 +4,8 @@
     python3 tools/site-kit/make_preview.py joethermheatingandcooling.com joe-preview
 
 Every page in the copy is noindex, so Google doesn't list it. dist/ is gitignored. To put it online, the user runs
-`npx wrangler deploy` in <domain>/dist, which updates the Worker called <name>. Run build.py first.
+`PATH="/opt/homebrew/opt/node@24/bin:$PATH" npx wrangler deploy` in <domain>/dist, which updates the Worker called
+<name>. Run build.py first.
 """
 import json
 import re

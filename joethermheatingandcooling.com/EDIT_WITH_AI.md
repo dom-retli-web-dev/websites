@@ -63,7 +63,8 @@ allow a business to mark up reviews about itself on its own site).
 Joe is looking at the site at https://joe-preview.domretliwebdev.workers.dev before a domain is bought (he may want a
 different one). It's a noindex copy. After a change: build, then
 `python3 tools/site-kit/make_preview.py joethermheatingandcooling.com joe-preview`, then the user runs
-`npx wrangler deploy` in `joethermheatingandcooling.com/dist`. Delete that Worker in Cloudflare after launch.
+`PATH="/opt/homebrew/opt/node@24/bin:$PATH" npx wrangler deploy` in `joethermheatingandcooling.com/dist` (Node is
+installed on this Mac but isn't on the PATH; the user signed wrangler in on 2026-12-19). Delete that Worker in Cloudflare after launch.
 
 ## Keyword map (one page per search intent; do not add pages that compete)
 
