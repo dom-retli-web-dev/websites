@@ -200,22 +200,27 @@ def text_link(cls, label, page=None):
 
 
 def what_to_text(page):
-    home = "<li>The square footage of the home</li>" if "mobile-home" in page["slug"] else \
-        "<li>House or mobile home, and the square footage</li>"
-    return ("<ul><li>A photo of the whole unit</li><li>A photo of the label with the model number</li>"
-            f"{home}<li>Your town</li><li>The written quote, if you have one</li></ul>")
+    home = "The square footage of the home" if "mobile-home" in page["slug"] else \
+        "House or mobile home, and the square footage"
+    items = ("A photo of the whole unit", "A photo of the label with the model number", home, "Your town",
+             "Your written quote, if you have one")
+    return f'<ol class="steps">{"".join(f"<li>{i}</li>" for i in items)}</ol>'
 
 
 def text_card(page):
     """What the text buttons open on a computer, where a text link often does nothing (main.js). Phones never see it."""
     return f"""<dialog class="textcard" id="textcard" aria-labelledby="textcard-title">
-<form method="dialog"><button class="textcard__close">Close</button></form>
+<div class="textcard__head">
 <h2 id="textcard-title">Text me from your phone</h2>
+<form method="dialog"><button class="textcard__close">Close</button></form>
 <p class="textcard__number wc-phone">{PHONE}</p>
-<p>Put these in the text:</p>
+</div>
+<div class="textcard__body">
+<p class="textcard__ask">What to send me:</p>
 {what_to_text(page)}
-<p>It comes straight to me. No phone handy? <a href="/estimate">Use the form</a>.</p>
-<p class="textcard__mac" hidden>Your Mac may be able to send it too. <a href="sms:{TEL}">Open Messages</a></p>
+<ul class="textcard__else"><li>No phone handy? <a href="/estimate">Use the form</a></li>
+<li class="textcard__mac" hidden>On a Mac? <a href="sms:{TEL}">Open Messages</a></li></ul>
+</div>
 </dialog>"""
 
 

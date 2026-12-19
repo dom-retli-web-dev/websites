@@ -222,25 +222,27 @@ tbody th { font-weight: 700; width: 30%; }
 .aside { position: sticky; top: 24px; display: grid; gap: 28px; }
 .note-card { background: var(--accent); padding: 22px 22px 20px; transform: rotate(-.8deg); }
 .note-card .hand { color: var(--brand); margin-bottom: 10px; }
-.note-card ul { list-style: none; margin: 0 0 12px; }
-.note-card li { border-bottom: 1px solid #dcb918; padding: 8px 0; line-height: 1.35; font-size: 1rem; }
+.note-card .steps { margin-bottom: 14px; font-size: 1rem; }
 .note-card p { font-size: 1rem; margin-bottom: 14px; }
 .aside__more h2 { font-size: 1.4rem; margin-bottom: 8px; }
 .related { list-style: none; }
 .related li { padding: 7px 0; border-top: 1px solid var(--line); }
 
 /* what a text button opens on a computer */
-.textcard { width: min(440px, calc(100vw - 36px)); max-height: calc(100vh - 36px); margin: auto; padding: 26px 30px 28px; border: 0; background: var(--accent); color: var(--ink); overflow: auto; }
+.textcard { width: min(460px, calc(100vw - 36px)); max-height: calc(100vh - 36px); margin: auto; padding: 0; border: 0; background: var(--white); color: var(--ink); overflow: auto; }
 .textcard::backdrop { background: rgba(14, 26, 77, .62); }
-.textcard form { float: right; margin: -4px -8px 0 12px; }
-.textcard__close { font: inherit; font-weight: 700; color: var(--ink); background: none; border: 2px solid var(--ink); border-radius: 4px; padding: 5px 12px; cursor: pointer; }
+.textcard__head { display: grid; grid-template-columns: 1fr auto; gap: 14px 16px; align-items: center; padding: 22px 28px 24px; background: var(--accent); }
+.textcard__close { font: inherit; font-size: 1rem; font-weight: 700; color: var(--ink); background: none; border: 2px solid var(--ink); border-radius: 4px; padding: 4px 12px; cursor: pointer; }
 .textcard__close:hover { background: var(--ink); color: var(--white); }
-.textcard h2 { font-size: 1.7rem; margin-bottom: .5em; }
-.textcard__number { clear: both; font: 800 clamp(2.4rem, 9vw, 3.2rem)/1 var(--van); color: var(--brand); white-space: nowrap; user-select: all; }
-.textcard ul { list-style: none; margin: -6px 0 16px; }
-.textcard li { border-bottom: 1px solid #dcb918; padding: 8px 0; line-height: 1.35; font-size: 1rem; }
-.textcard p:last-of-type, .textcard__mac { margin-bottom: 0; }
-.textcard a { color: var(--brand); font-weight: 700; }
+.textcard h2 { font-size: 1.6rem; margin: 0; }
+.textcard__number { grid-column: 1 / -1; margin: 0; font: 800 clamp(2.4rem, 9vw, 3.4rem)/1 var(--van); color: var(--brand); white-space: nowrap; user-select: all; }
+.textcard__body { padding: 24px 28px 26px; }
+.textcard__ask { font-weight: 700; margin: 0 0 14px; }
+.textcard .steps { margin: 0; }
+.textcard .steps li, .note-card .steps li { padding-left: 34px; margin-bottom: 10px; line-height: 1.4; text-wrap: balance; }
+.textcard .steps li::before, .note-card .steps li::before { top: -.16em; font-size: 1.45rem; }
+.textcard__else { list-style: none; margin: 20px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 1rem; }
+.textcard__else a { color: var(--brand); font-weight: 700; }
 
 /* form */
 .form { display: grid; gap: 18px; margin-top: 10px; }
