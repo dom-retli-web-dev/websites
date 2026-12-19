@@ -134,6 +134,9 @@ heat pumps and ductless.
   guaranteed".
 - The homepage intro is the owner's own wording (2026-12-19): "I install and fix", and it ends at "half of what the big
   names quote." Don't reword it, even for keywords.
+- The homepage headline has a red marker line under "heating" and a blue one under "cooling" (owner's pick, 2026-12-19).
+  `marked()` in `build.py` draws them. Keep the words black, since the owner didn't like them in color, and keep the
+  lines out of the header and other headlines.
 - Wherever the warranty is mentioned on an offer, say he'll show it in writing first. Federal rules want that.
 - Talk about "the big companies" in general. Never name one.
 - No em dashes or exclamation marks in Joe's copy (reviews keep theirs), no filler adjectives.

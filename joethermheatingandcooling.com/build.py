@@ -450,13 +450,26 @@ def schema(page, trail):
     return f'<script type="application/ld+json">{data}</script>'
 
 
+MARKER = {"heating": ("hot", "M1 6 C 20 2, 46 3, 66 4 S 92 5, 99 2"),
+          "cooling": ("cold", "M1 4 C 26 8, 50 3, 70 3 S 90 6, 99 4")}
+
+
+def marked(text):
+    """The homepage headline, with a red marker line under "heating" and a blue one under "cooling"."""
+    def line(m):
+        cls, path = MARKER[m[1]]   # the outer span keeps a comma from wrapping to a line of its own
+        return (f'<span class="keep"><span class="marker marker--{cls}">{m[1]}<svg viewBox="0 0 100 10" preserveAspectRatio="none" '
+                f'aria-hidden="true"><path d="{path}"/></svg></span>{m[2]}</span>')
+    return re.sub(rf"({'|'.join(MARKER)})(,?)", line, esc(text))
+
+
 def hero(page, trail):
     kind = page["kind"]
     buttons = (f'<div class="hero__cta">{call_link("btn btn--lg", "Call " + PHONE)}'
                f'{text_link("btn btn--lg btn--text", "Text me photos", page)}</div>')
     lead = f'<p class="hero__lead">{page["lead"]}</p>' if "lead" in page else ""
     if kind == "home":
-        return f"""<section class="hero hero--home"><div class="wrap"><div class="hero__copy"><h1>{esc(page['h1'])}</h1>{lead}{buttons}{rating_line("rating hero__rating")}
+        return f"""<section class="hero hero--home"><div class="wrap"><div class="hero__copy"><h1>{marked(page['h1'])}</h1>{lead}{buttons}{rating_line("rating hero__rating")}
 <p class="hero__or">Already have a written quote? <a href="/beat-your-quote">Send it to me and I’ll beat it.</a></p></div>
 {quote_sheet()}</div></section>"""
     cta = buttons + rating_line("rating hero__rating") if kind in ("service", "area") or "cta" in page else ""
