@@ -12,7 +12,10 @@ Content files are front matter, a line with ---, then HTML. Tokens usable in bot
   {{phone}} {{email}} {{form}} {{img:file.jpg}} {{updated}}
   {{service_list}} {{area_list}} {{guide_list}}
   {{review:robert}}        a review from site.json, word for word
-  {{review_count}}         how many reviews there are
+  {{review_count}}         how many reviews are on the site
+  {{stars}} {{rating_count}} {{review_source}}   his rating and where it's from (site.json, "rating")
+  {{rating}}               the rating as a line with a star; {{rating_date}} is the day it was checked
+  {{rating_link}}          where it's from, linked to his profile once site.json has its url
   {{text:label}}           a link that opens a text to Joe; {{textbtn:label}} is the button version
   {{hand:SIZE:WORDS}}      hand lettering (hand.py), capitals SIZE px tall; | starts a new line
   {{signature}} {{call_button}} {{license_line}} (prints nothing until license_number is set)
@@ -65,6 +68,7 @@ WORDS = {
     "brand": BRAND, "domain": DOMAIN, "city": CITY, "state": STATE, "st": ST,
     "region": CFG["region"], "trade": CFG["trade"], "trade_title": CFG["trade_title"],
     "pro": CFG["pro"], "pros": CFG.get("pros") or plural(CFG["pro"]), "pro_short": CFG["pro_short"],
+    "stars": CFG["rating"]["stars"], "rating_count": str(CFG["rating"]["count"]), "review_source": CFG["rating"]["source"],
 }
 REQUIRED = ("title", "desc", "h1", "crumb")
 ORDER = {"home": 0, "service": 1, "area": 2, "guide": 3, "page": 4}
@@ -221,6 +225,13 @@ def license_line(before="", after=""):
 
 
 REVIEWS = {r["id"]: r for r in CFG["reviews"]}
+RATING = CFG["rating"]
+
+
+def rating_line(cls="rating"):
+    """His rating, always with how many reviews and where it's from. Links to the reviews page."""
+    return (f'<p class="{cls}"><span class="rating__star" aria-hidden="true">★</span> <a href="/reviews">'
+            f'<strong>{esc(RATING["stars"])} stars</strong> from {RATING["count"]} reviews</a> on {esc(RATING["source"])}</p>')
 
 
 def review(key):
@@ -231,7 +242,7 @@ def review(key):
     initial = hand(r["name"][0], size=20, weight=15, label=False)
     notable = f'<p class="slip__notable">Stood out: {esc(", ".join(r["notable"]))}</p>' if r.get("notable") else ""
     return (f'<figure class="slip"><figcaption><span class="slip__initial">{initial}</span>'
-            f'<span><strong>{esc(r["name"])}</strong><span class="slip__what">Customer review, '
+            f'<span><strong>{esc(r["name"])}</strong><span class="slip__what">{esc(RATING["source"])} review, '
             f'<time datetime="{r["date"]}">{nice_date(r["date"])}</time></span></span></figcaption>'
             f'<blockquote class="review"><p>{esc(r["text"])}</p></blockquote>{notable}</figure>')
 
@@ -312,6 +323,10 @@ def tokens(text, page, pages):
     out = out.replace("{{license_line}}", license_line("My ", " is on every page of this site, so look it up."))
     out = out.replace("{{signature}}", signature())
     out = out.replace("{{review_count}}", str(len(REVIEWS)))
+    out = out.replace("{{rating}}", rating_line())
+    out = out.replace("{{rating_date}}", nice_date(RATING["as_of"]))
+    source = f'<a href="{esc(RATING["url"])}">{esc(RATING["source"])}</a>' if RATING["url"] else esc(RATING["source"])
+    out = out.replace("{{rating_link}}", source)   # links to his profile once site.json has the address
     out = re.sub(r"\{\{review:(\w+)\}\}", lambda m: review(m[1]), out)
     out = re.sub(r"\{\{text:([^}]+)\}\}", lambda m: text_link("tlink", m[1], page), out)
     out = re.sub(r"\{\{textbtn:([^}]+)\}\}", lambda m: text_link("btn btn--lg btn--text", m[1], page), out)
@@ -441,10 +456,10 @@ def hero(page, trail):
                f'{text_link("btn btn--lg btn--text", "Text me photos", page)}</div>')
     lead = f'<p class="hero__lead">{page["lead"]}</p>' if "lead" in page else ""
     if kind == "home":
-        return f"""<section class="hero hero--home"><div class="wrap"><div class="hero__copy"><h1>{esc(page['h1'])}</h1>{lead}{buttons}
+        return f"""<section class="hero hero--home"><div class="wrap"><div class="hero__copy"><h1>{esc(page['h1'])}</h1>{lead}{buttons}{rating_line("rating hero__rating")}
 <p class="hero__or">Already have a written quote? <a href="/beat-your-quote">Send it to me and I’ll beat it.</a></p></div>
 {quote_sheet()}</div></section>"""
-    cta = buttons if kind in ("service", "area") or "cta" in page else ""
+    cta = buttons + rating_line("rating hero__rating") if kind in ("service", "area") or "cta" in page else ""
     return f"""<section class="hero hero--page"><div class="wrap">{crumbs_html(trail)}
 <h1>{esc(page['h1'])}</h1>{lead}{cta}</div></section>"""
 

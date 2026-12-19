@@ -65,6 +65,7 @@
     ["furnace-permit-michigan", "Furnace Permits in Michigan"]
   ],
 
+  "rating": {"stars": "4.9", "count": 21, "source": "Facebook Marketplace", "as_of": "2026-12-19", "url": ""},
   "reviews": [
     {
       "id": "robert", "name": "Robert", "date": "2026-12-01",

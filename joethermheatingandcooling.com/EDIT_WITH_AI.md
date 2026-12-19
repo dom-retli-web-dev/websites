@@ -53,10 +53,17 @@ placeholder is deleted and taken off the list.
 
 They live in `site.json` under `reviews` and go on a page with `{{review:robert}}`. Word for word, always. Add a new
 one only when Joe sends it, with the name and date, plus a `notable` list if the customer ticked any (shown as
-"Stood out: punctuality, communication, pricing"). `{{review_count}}` counts them. Each shows as a white card with a thin blue line: the
+"Stood out: punctuality, communication, pricing"). `{{review_count}}` counts the ones on the site. Each shows as a white card with a thin blue line: the
 customer's initial, name and date on top, then their words in quotes. No red or pink, which looked like an error
-message (owner's note, 2026-12-19). No star pictures, no average, no review schema (Google doesn't
-allow a business to mark up reviews about itself on its own site).
+message (owner's note, 2026-12-19). No review or rating schema (Google doesn't allow a business to mark up reviews about
+itself on its own site).
+
+All of them are from Facebook Marketplace, where Joe advertises: 4.9 stars, 21 reviews, "Highly rated" (from the owner,
+2026-12-19). It's in `site.json` under `rating` and shows in the hero of the home, service and town pages, on About and
+on the reviews page. Always give the count and the source with it. When the number changes, update `stars`, `count` and
+`as_of` together, down as well as up. Only some of the 21 are on the site, so never write "all my reviews". Put his
+Marketplace profile link in `url` and the reviews page links to it. Reviews from anywhere else need their own source
+label first: the cards say "Facebook Marketplace review".
 
 ## Joe's preview link
 
@@ -108,8 +115,9 @@ heat pumps and ductless.
    heat pumps or ductless as options.
 6. Three to five quotes you beat: their price, yours, the job, the town, no names. That backs up "half" and no
    competitor can copy it.
-7. Can a customer with a regular house furnace leave a review? None of the ten mentions one.
-8. Where were the reviews posted?
+7. Can a customer with a regular house furnace leave a review? None of the ten on the site mentions one.
+8. What's the link to your Facebook Marketplace profile, and can you send the other 11 reviews? Are all 21 from heating
+   and cooling work, or did you sell things there too?
 9. Read the guides. They're in your name. Once you agree with them, they can say "By Joe Therm".
 
 ## Rules for any copy

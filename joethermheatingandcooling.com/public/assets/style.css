@@ -79,7 +79,10 @@ p { margin-bottom: 1rem; text-wrap: pretty; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
 .hero--home .wrap { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); gap: 56px; align-items: center; padding-top: 56px; padding-bottom: 72px; }
 .hero--home h1 { font-size: clamp(2.6rem, 5.1vw, 3.7rem); line-height: 1; }
-.hero__or { margin: 18px 0 0; }
+.rating a { color: inherit; }
+.rating__star { color: var(--brand); font-size: 1.15em; }
+.hero__rating { margin: 20px 0 0; }
+.hero__or { margin: 10px 0 0; }
 .hero__or a { color: var(--brand); font-weight: 700; }
 .hero--page { padding: 26px 0 48px; }
 .hero--page h1 { max-width: 17em; }
@@ -146,6 +149,9 @@ tbody th { font-weight: 700; width: 30%; }
 .section--canary .board li { border-color: #e6dca6; }
 
 /* reviews: who said it, then their words in quotes. The quote marks are added here so site.json stays word for word. */
+.score { display: flex; align-items: center; gap: 20px; margin: 0 0 14px; }
+.score strong { font: 800 4.4rem/1 var(--van); font-stretch: condensed; color: var(--brand); }
+.score span { font-size: 1.16rem; line-height: 1.4; }
 .slips { columns: 2; column-gap: 28px; margin-bottom: 26px; }
 .slip { break-inside: avoid; margin: 0 0 28px; background: var(--white); border: 1.5px solid var(--sky-line); border-radius: 14px; padding: 22px 26px 24px; color: var(--ink); }
 .slip figcaption { display: flex; align-items: center; gap: 14px; margin: 0 0 14px; color: var(--ink); font-size: 1rem; line-height: 1.3; }
