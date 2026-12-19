@@ -33,7 +33,7 @@ The build writes no `wrangler.jsonc`, so nothing deploys, until items 1 and 2 ar
 3. Phone: `phone` in `site.json`. It has to ring Joe himself and **take texts with photos**: texting is the main
    button on every page, and the copy says "I answer the phone". On a phone the text buttons open a text with the
    blanks started. On a computer they open a card with the number and what to send (`text_card` in `build.py`,
-   `main.js`), because a text link often does nothing there. Test both with the real number. A 555-01xx number is a placeholder.
+   `main.js`), because a text link often does nothing there. Joe's real number went in on 2026-12-19. Test both with it.
 4. Call tracking: `tracking_script` in `site.json`. A tracking number must also take texts. WhatConverts swaps
    `tel:` links; check that the `sms:` links and the number on that card change too, or texts will go to the untracked number.
 5. Email: `joe@` the domain needs Cloudflare Email Routing to Joe's real inbox.
@@ -135,9 +135,9 @@ heat pumps and ductless.
 - The homepage intro is the owner's own wording (2026-12-19): "I install and fix", and it ends at "half of what the big
   names quote." Don't reword it, even for keywords.
 - The homepage headline has a red marker line under "heating" and a blue one under "cooling" (owner's pick, 2026-12-19).
-  Keep "heating and cooling," together on one line at every screen size (`marked()` in `build.py`, `.together` in the CSS).
   `marked()` in `build.py` draws them. Keep the words black, since the owner didn't like them in color, and keep the
-  lines out of the header and other headlines.
+  lines out of the header and other headlines. Keep "heating and cooling," together on one line at every screen size
+  (`.together` in the CSS).
 - Wherever the warranty is mentioned on an offer, say he'll show it in writing first. Federal rules want that.
 - Talk about "the big companies" in general. Never name one.
 - No em dashes or exclamation marks in Joe's copy (reviews keep theirs), no filler adjectives.
