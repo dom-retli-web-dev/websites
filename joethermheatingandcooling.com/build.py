@@ -297,7 +297,8 @@ def tokens(text, page, pages):
     return out
 
 
-NAV = [("/services", "What I do"), ("/mobile-home-furnace-replacement", "Mobile homes"),
+NAV = [("/furnace-replacement", "Furnaces"), ("/ac-installation", "AC"),
+       ("/mobile-home-furnace-replacement", "Mobile homes"),
        ("/beat-your-quote", "Beat your quote"), ("/service-areas", "Where I work"), ("/reviews", "Reviews"),
        ("/about", "About me")]
 
@@ -322,7 +323,7 @@ def footer(pages):
     return f"""<footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div><p class="footer-brand">{esc(BRAND)}</p>
-<p>One guy who puts in and fixes furnaces and AC in houses and mobile homes across {esc(CITY)}.</p>
+<p>One guy who puts in and fixes furnaces and AC across {esc(CITY)}. Mobile homes too.</p>
 <p>{call_link('footer-phone')}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>What I do</h2><ul>{services}</ul></div>
 <div><h2>Where I work</h2><ul class="two">{areas}<li><a href="/service-areas">All towns</a></li></ul></div>

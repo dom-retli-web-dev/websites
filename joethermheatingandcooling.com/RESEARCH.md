@@ -19,9 +19,26 @@ here with its source, so it can be rechecked. Recheck everything once a year. La
 
 - No search volumes were bought for this site. Page choices follow the owner's services and towns. They are a
   reasonable guess, not a measured result.
-- Services: furnace and AC, each split into new and repair, plus mobile home furnace and mobile home AC (a separate
-  product, a separate search and the owner's main offer).
+- Services: furnace and AC, each split into new and repair, plus mobile home furnace and mobile home AC (see below).
 - Towns: the nine the owner named. The kit's usual plan is 5 or 6, so the audit warns about it.
+
+## Is mobile home work a specialty worth its own pages? (checked 2026-12-19)
+
+Yes to its own pages, no to building the site around it. The owner does all heating and cooling and has real
+experience with mobile homes (told to us 2026-12-19).
+
+- **A different job.** Federal rules want burners sealed off from indoor air and appliances listed for manufactured
+  homes (24 CFR 3280.707, 3280.709). Coleman, Revolv and Intertherm sell furnaces made only for them.
+- **People search for it by name.** Google's search box suggests "mobile home furnace repair near me", "... replacement
+  near me", "... replacement cost", "... installation near me", "who works on mobile home furnaces", "can you put a
+  regular furnace in a mobile home". Suggestions prove the searches exist, not how many. No counts were found and
+  Google Trends refused the request. "mobile home furnace michigan" suggests nothing.
+- **Little local competition.** Of 18 heating company sites checked around Monroe, Wayne, Washtenaw and Genesee
+  counties, one has a page for it (bushheatingandcooling.com, Monroe). Pollard has a section on its Dearborn page and
+  Don's (Genesee) mentions modular homes. The check covered home pages and page addresses, not every page.
+- **Small market.** 35,755 of 1,211,362 homes in the four counties, about 3% (Census ACS 2020 to 2024, B25024). Monroe
+  County 8%, Genesee 5.6%, Washtenaw 3.7%, Wayne 1.8%. Flat Rock city is 19%. The other 97% need regular work.
+- No source was found saying companies refuse mobile homes, so the site doesn't claim that.
 
 ## Law and rules
 

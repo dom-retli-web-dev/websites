@@ -62,7 +62,7 @@ allow a business to mark up reviews about itself on its own site).
 | `/furnace-repair` | furnace repair, no heat, furnace not working |
 | `/ac-installation` | AC installation, central air replacement |
 | `/ac-repair` | AC repair, AC blowing warm |
-| `/mobile-home-furnace-replacement` | mobile home furnace replacement, manufactured home furnace |
+| `/mobile-home-furnace-replacement` | mobile home furnace replacement, mobile home furnace repair, who works on mobile home furnaces |
 | `/mobile-home-ac-installation` | mobile home AC, central air for a mobile home |
 | `/beat-your-quote` | beat any furnace quote, second opinion on an HVAC quote |
 | `/reviews` | Joe Therm reviews |
@@ -76,6 +76,10 @@ No service x town pages (no "furnace repair Taylor"). The town page covers every
 
 ## Rules for any copy
 
+- Joe does all regular heating and cooling. Mobile homes are one specialty he has real experience with, not what the
+  business is. General furnace and AC work comes first on shared pages and in titles; mobile homes get their own two
+  service pages, one guide, one section on the home page and a spot in the menu. Don't add more mobile home pages, and
+  keep them out of town titles unless they are a big share of that town (Flat Rock, 19%). Why: RESEARCH.md.
 - Joe talks, in "I". Short, plain, a little blunt. "No corporate BS" is as rough as it gets.
 - Never invent anything about Joe: years in business, training, EPA card, insurance, brands he carries, job counts,
   prices, where he lives. If he gives you one of those, add it here with the date.
