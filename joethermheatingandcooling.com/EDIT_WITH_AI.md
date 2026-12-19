@@ -50,7 +50,9 @@ placeholder is deleted and taken off the list.
 ## Reviews
 
 They live in `site.json` under `reviews` and go on a page with `{{review:robert}}`. Word for word, always. Add a new
-one only when Joe sends it, with the name and date. No star pictures, no average, no review schema (Google doesn't
+one only when Joe sends it, with the name and date. Each shows as a white card with a thin blue line: the
+customer's initial, name and date on top, then their words in quotes. No red or pink, which looked like an error
+message (owner's note, 2026-12-19). No star pictures, no average, no review schema (Google doesn't
 allow a business to mark up reviews about itself on its own site).
 
 ## Keyword map (one page per search intent; do not add pages that compete)

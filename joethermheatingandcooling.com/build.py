@@ -206,9 +206,11 @@ def review(key):
     r = REVIEWS.get(key)
     if not r:
         raise BuildError(f"no review {key!r} in site.json")
-    return (f'<figure class="slip"><blockquote class="review"><p>{esc(r["text"])}</p></blockquote>'
-            f'<figcaption><strong>{esc(r["name"])}</strong> <time datetime="{r["date"]}">{nice_date(r["date"])}</time>'
-            '</figcaption></figure>')
+    initial = hand(r["name"][0], size=20, weight=15, label=False)
+    return (f'<figure class="slip"><figcaption><span class="slip__initial">{initial}</span>'
+            f'<span><strong>{esc(r["name"])}</strong><span class="slip__what">Customer review, '
+            f'<time datetime="{r["date"]}">{nice_date(r["date"])}</time></span></span></figcaption>'
+            f'<blockquote class="review"><p>{esc(r["text"])}</p></blockquote></figure>')
 
 
 # The marked-up estimate in the homepage hero: what a big company's price has to cover, with a red line through

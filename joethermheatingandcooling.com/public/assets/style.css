@@ -1,4 +1,5 @@
-/* Joe's paperwork: a canary estimate pad, blue pen, red strike-outs, and the pink customer copy for reviews. */
+/* Joe's paperwork: a canary estimate pad, blue pen, red strike-outs. Reviews are white cards on pale blue:
+   keep them away from red and pink, which read as an error message. */
 :root {
   /* theme:start */
   --brand: #1a3296;
@@ -15,7 +16,8 @@
   --cream: #fff8d9;
   /* theme:end */
   --white: #fff;
-  --pink: #ffdbe2;
+  --sky: #e6ecfb;
+  --sky-line: #b7c4ec;
   --max: 1120px;
   --van: "Avenir Next Condensed", Bahnschrift, "Roboto Condensed", "sans-serif-condensed", "Arial Narrow", "Liberation Sans Narrow", Arial, sans-serif;
 }
@@ -108,7 +110,7 @@ p { margin-bottom: 1rem; text-wrap: pretty; }
 .section { padding: 72px 0; }
 .section__lead { font-size: 1.16rem; max-width: 40em; margin-bottom: 30px; }
 .section--canary { background: var(--cream); }
-.section--pink { background: var(--pink); }
+.section--reviews { background: var(--sky); }
 .after { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; }
 .after p { margin: 0; }
 .more { margin: 26px 0 0; }
@@ -143,13 +145,19 @@ tbody th { font-weight: 700; width: 30%; }
 .board p { margin: 0; }
 .section--canary .board li { border-color: #e6dca6; }
 
-/* reviews: the pink copy */
+/* reviews: who said it, then their words in quotes. The quote marks are added here so site.json stays word for word. */
 .slips { columns: 2; column-gap: 28px; margin-bottom: 26px; }
-.slip { break-inside: avoid; margin: 0 0 28px; background: var(--white); padding: 24px 26px 20px; color: var(--ink); }
-.slip blockquote p { margin: 0 0 14px; }
-.slip figcaption { margin: 0; padding-top: 12px; border-top: 1px solid #f0b9c5; color: var(--ink); font-size: 1rem; }
-.slip time { color: var(--ink-soft); margin-left: 8px; }
-.prose .slip, .split .slip { background: var(--pink); margin: 1.6rem 0; }
+.slip { break-inside: avoid; margin: 0 0 28px; background: var(--white); border: 1.5px solid var(--sky-line); border-radius: 14px; padding: 22px 26px 24px; color: var(--ink); }
+.slip figcaption { display: flex; align-items: center; gap: 14px; margin: 0 0 14px; color: var(--ink); font-size: 1rem; line-height: 1.3; }
+.slip__initial { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--accent); color: var(--brand); }
+.slip .slip__initial svg { margin: 0; }
+.slip strong { display: block; font-size: 1.16rem; }
+.slip__what { color: var(--ink-soft); }
+.slip time { white-space: nowrap; }
+.slip blockquote p { margin: 0; }
+.slip blockquote p::before { content: "\201C"; }
+.slip blockquote p::after { content: "\201D"; }
+.prose .slip, .split .slip { margin: 1.6rem 0; }
 .prose .slips .slip { margin: 0 0 28px; }
 .prose .slips { margin-top: 1.4rem; }
 .section--canary .split .slip { margin-bottom: 1.4rem; }

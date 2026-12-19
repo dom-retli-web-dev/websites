@@ -22,7 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools/site-kit"
 import make_brand_images as kit   # its Canvas writes PNGs with the standard library alone
 
 OUT = Path(__file__).resolve().parent / "public/assets/images"
-PEN, RED, CANARY, CREAM, SOFT, PINK = "#1a3296", "#b8230f", "#ffdf4d", "#fff8d9", "#8d99c9", "#ffdbe2"
+PEN, RED, CANARY, CREAM, SOFT = "#1a3296", "#b8230f", "#ffdf4d", "#fff8d9", "#8d99c9"
 
 
 def letter(text, x, y, size=18, color=PEN, anchor="start", weight=15, seed=None, halo=""):
