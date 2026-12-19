@@ -288,8 +288,9 @@ def main():
                         warn(slug, "schema says Organization; a contractor's own site can name its trade (HVACBusiness, Plumber...)")
                     elif not owner and node.get("@type") != "Organization":
                         org_types.add(str(node.get("@type")))
-                    if "address" in node:
-                        warn(slug, "schema has an address; a service-area referral site should not publish one")
+                    # a contractor who works at customers' homes may name his town, but not his street
+                    if "address" in node and not (owner and "streetAddress" not in node["address"]):
+                        warn(slug, "schema has an address; a service-area business should not publish one")
                 elif str(node.get("@id", "")).endswith("#website"):
                     site_names["WebSite schema name"].add(node.get("name"))
                 elif not owner and node.get("@type") == "Service" and "provider" in node:

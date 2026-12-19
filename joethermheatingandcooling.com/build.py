@@ -349,7 +349,7 @@ def footer(pages):
     return f"""<footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div><p class="footer-brand">{esc(BRAND)}</p>
-<p>One guy who installs and fixes furnaces and AC across {esc(CITY)}. Mobile homes too.</p>
+<p>One guy who installs and fixes furnaces and AC across {esc(CITY)}. Mobile homes too. Based in {esc(CFG["home_town"])}.</p>
 <p>{call_link('footer-phone')}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>What I do</h2><ul>{services}</ul></div>
 <div><h2>Where I work</h2><ul class="two">{areas}<li><a href="/service-areas">All towns</a></li></ul></div>
@@ -376,7 +376,7 @@ def crumbs_html(trail):
 
 def schema(page, trail):
     """Joe does the work himself, so the business is an HVACBusiness and the provider of each Service (the other
-    sites in this repo are referral sites and must use Organization and broker). No address: he works at the
+    sites in this repo are referral sites and must use Organization and broker). The address is only his town: he works at the
     customer's home. No review or rating markup: Google doesn't allow a business to mark up its own reviews."""
     slug, kind = page["slug"], page["kind"]
     url = SITE + url_path(slug)
@@ -394,6 +394,9 @@ def schema(page, trail):
         "founder": {"@id": f"{SITE}/#joe"},
         "areaServed": cities,
     }
+    if CFG.get("home_town"):   # the town only: he has no shop, and his home address stays private
+        org["address"] = {"@type": "PostalAddress", "addressLocality": CFG["home_town"],
+                          "addressRegion": CFG["state_abbr"], "addressCountry": "US"}
     if CFG.get("license_number", "").strip():
         org["hasCredential"] = {"@type": "EducationalOccupationalCredential", "credentialCategory": "license",
                                 "name": "Michigan mechanical contractor license",

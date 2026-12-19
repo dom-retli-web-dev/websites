@@ -16,7 +16,8 @@ here with its source, so it can be rechecked. Recheck everything once a year. La
   "Joseph. He helped", and a capital C on Chad. "Sun" is used as the reviewer's name (July 1, 2026 was a Wednesday,
   so it isn't the day). Where they were first posted is not known, so the site doesn't say.
 - Not given, so not on the site: license number, insurance, EPA certification, years in business, brands, prices,
-  warranty length, service call fee, home town.
+  warranty length, service call fee, heat pumps or ductless, tune-ups.
+- Given later on 2026-12-19: he is based in Trenton, MI, and he does AC recharges.
 
 ## Keyword research
 

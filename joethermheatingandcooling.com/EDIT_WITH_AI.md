@@ -74,7 +74,7 @@ installed on this Mac but isn't on the PATH; the user signed wrangler in on 2026
 | `/furnace-replacement` | furnace replacement, furnace installation |
 | `/furnace-repair` | furnace repair, no heat, furnace not working |
 | `/ac-installation` | AC installation, AC replacement, central air |
-| `/ac-repair` | AC repair, AC blowing warm |
+| `/ac-repair` | AC repair, AC blowing warm, AC recharge (section `#recharge`, no page of its own) |
 | `/mobile-home-furnace-replacement` | mobile home furnace replacement, mobile home furnace repair, who works on mobile home furnaces |
 | `/mobile-home-ac-installation` | mobile home AC, central air for a mobile home |
 | `/beat-your-quote` | second opinion on a furnace or AC quote, beat any furnace quote |
@@ -96,12 +96,15 @@ source good enough to quote was found. Tune-up, heat pump or ductless pages only
 
 ## Ask Joe (better answers here help more than more pages)
 
-1. What town are you based in, and can the site say so (town only)? It also goes in the schema Google reads.
+Answered 2026-12-19: based in Trenton (town only, never a street). Does AC recharges. The owner is asking him about
+heat pumps and ductless.
+
+1. Do you have your EPA Section 608 card? Federal law requires it to handle refrigerant, so it belongs on the site.
 2. What exactly is the warranty: parts, labor, how long, whose? "Full" has a legal meaning in warranty ads
    (16 CFR 700.6), so swap "full warranty backing" for the real terms once known.
 3. Do you charge to come look, and are estimates free?
 4. Hours? Nights or weekends when there's no heat?
-5. Do you do tune-ups, heat pumps, ductless, boilers or propane conversions? Westland, Ann Arbor and Wyandotte mention
+5. Do you do heat pumps, ductless, tune-ups, boilers or propane conversions? Westland, Ann Arbor and Wyandotte mention
    heat pumps or ductless as options.
 6. Three to five quotes you beat: their price, yours, the job, the town, no names. That backs up "half" and no
    competitor can copy it.
@@ -117,7 +120,7 @@ source good enough to quote was found. Tune-up, heat pump or ductless pages only
   keep them out of town titles unless they are a big share of that town (Flat Rock, 19%). Why: RESEARCH.md.
 - Joe talks, in "I". Short, plain, a little blunt. "No corporate BS" is as rough as it gets.
 - Never invent anything about Joe: years in business, training, EPA card, insurance, brands he carries, job counts,
-  prices, where he lives. If he gives you one of those, add it here with the date.
+  prices. He is "based in Trenton" (given 2026-12-19); don't stretch that to born, raised or lives there. If he gives you one of those, add it here with the date.
 - His offers, as given: beats any written quote or estimate; often half the price of the big companies, sometimes
   less; full warranty backing on mobile home furnaces and AC. Keep "often". Never "always half" or "lowest price
   guaranteed".
