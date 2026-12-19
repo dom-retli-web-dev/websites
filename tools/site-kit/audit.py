@@ -55,7 +55,7 @@ class Page(HTMLParser):
         self.imgs = []           # attrs dicts
         self.jsonld = []
         self.tels = []           # (href, class, text)
-        self.text = {"main": [], "footer": [], "article": []}
+        self.text = {"main": [], "footer": [], "article": [], "copy": []}   # copy: main without customer reviews
         self.hrefs_article = []
         self.forms = []
         self._stack = []
@@ -67,6 +67,8 @@ class Page(HTMLParser):
         a = dict(attrs)
         if tag in ("main", "footer", "article", "script", "style", "title", "h1", "noscript"):
             self._in[tag] += 1
+        if tag == "blockquote" and "review" in a.get("class", "").split():
+            self._in["review"] += 1
         if tag == "script" and a.get("type") == "application/ld+json":
             self._capture = []
         if tag == "meta":
@@ -92,6 +94,8 @@ class Page(HTMLParser):
     def handle_endtag(self, tag):
         if tag in self._in and self._in[tag]:
             self._in[tag] -= 1
+        if tag == "blockquote" and self._in["review"]:
+            self._in["review"] -= 1
         if tag == "script" and self._capture is not None:
             self.jsonld.append("".join(self._capture))
             self._capture = None
@@ -114,6 +118,8 @@ class Page(HTMLParser):
         for zone in ("main", "footer", "article"):
             if self._in[zone]:
                 self.text[zone].append(data)
+        if self._in["main"] and not self._in["review"]:
+            self.text["copy"].append(data)
 
     def words(self, zone):
         return " ".join(" ".join(self.text[zone]).split())
@@ -184,6 +190,9 @@ def main():
         sys.exit(f"No public/ folder in {site}. Build first.")
     cfg = json.loads((site / "site.json").read_text()) if (site / "site.json").exists() else {}
     fm = front_matter(site / "content")
+    # A real contractor's own site ("business_type": "owner"), not a referral site: they do the work, so the
+    # referral wording, schema and How It Works page don't apply, and real customer reviews stay word for word.
+    owner = cfg.get("business_type") == "owner"
     domain = cfg.get("domain") or site.name
     base = f"https://{domain}"
 
@@ -198,7 +207,7 @@ def main():
         p.feed(p.raw)
         pages[f.stem] = p
     for req in REQUIRED_PAGES:
-        if req not in pages:
+        if req not in pages and not (owner and req == "how-your-request-works"):
             err(req, "required page is missing")
 
     def kind_of(slug, p):
@@ -275,13 +284,15 @@ def main():
                 if str(node.get("@id", "")).endswith("#organization"):
                     org_phone = node.get("telephone")
                     site_names["Organization schema name"].add(node.get("name"))
-                    if node.get("@type") != "Organization":
+                    if owner and node.get("@type") == "Organization":
+                        warn(slug, "schema says Organization; a contractor's own site can name its trade (HVACBusiness, Plumber...)")
+                    elif not owner and node.get("@type") != "Organization":
                         org_types.add(str(node.get("@type")))
                     if "address" in node:
                         warn(slug, "schema has an address; a service-area referral site should not publish one")
                 elif str(node.get("@id", "")).endswith("#website"):
                     site_names["WebSite schema name"].add(node.get("name"))
-                elif node.get("@type") == "Service" and "provider" in node:
+                elif not owner and node.get("@type") == "Service" and "provider" in node:
                     provider_pages.append(slug)
         if is_idx and not p.jsonld:
             err(slug, "no JSON-LD schema")
@@ -334,7 +345,8 @@ def main():
                 warn(slug, f"image file name says nothing about the picture: {name}")
 
         # copy rules
-        visible = main_text + " " + p.words("footer")
+        copy = p.words("copy") if owner else main_text
+        visible = copy + " " + p.words("footer")
         if "—" in visible or "–" in visible:
             err(slug, "em or en dash in the copy (use a comma, colon or new sentence)")
         if "!" in visible:
@@ -354,10 +366,10 @@ def main():
             if hits:
                 warn(slug, f"filler word x{len(hits)}: {hits[0]!r}")
         for pat in CLAIMS:
-            for m in re.finditer(pat, main_text, re.I):
+            for m in re.finditer(pat, copy, re.I):
                 if not re.search(r"\b(not|never|no)\b", m.group(0), re.I):
-                    warn(slug, f"credential claim the site cannot back up: ...{main_text[max(0, m.start() - 30):m.end() + 30]}...")
-        prices = [main_text[max(0, m.start() - 30):m.end() + 20] for m in re.finditer(r"\$\s?\d", main_text)]
+                    warn(slug, f"credential claim the site cannot back up: ...{copy[max(0, m.start() - 30):m.end() + 30]}...")
+        prices = [copy[max(0, m.start() - 30):m.end() + 20] for m in re.finditer(r"\$\s?\d", copy)]
         if prices:
             warn(slug, f"{len(prices)} dollar figure(s); each must be sourced (law, example math), never an invented price. First: ...{prices[0]}...")
         if not cfg.get("calls_24_7"):
@@ -369,7 +381,7 @@ def main():
         if slug not in REFERRAL_OK and re.search(r"\breferral service\b", main_text, re.I):
             warn(slug, "says 'referral service' in the page body; keep it low-key (footer, About, How it works)")
         footer = p.words("footer").lower()
-        if "referral" not in footer and "independent" not in footer and slug != "404":
+        if not owner and "referral" not in footer and "independent" not in footer and slug != "404":
             err(slug, "footer never says that independent contractors give the estimates and do the work")
         if p.meta.get("og:site_name"):
             site_names["og:site_name"].add(p.meta["og:site_name"])
@@ -383,7 +395,9 @@ def main():
             warn(slug, f"{wc} words of main content; aim for at least {WORD_TARGETS[kind]} for a {kind} page")
         if kind in ("service", "area", "home") and town:
             # The place must be in the part Google matches first, not only in a brand after " | ".
-            place = f"{town}, {cfg['state_abbr']}" if cfg.get("state_abbr") else town
+            # "Southeast Michigan" (city_is_region) already says the state.
+            region = cfg.get("city_is_region") and town == cfg.get("city")
+            place = f"{town}, {cfg['state_abbr']}" if cfg.get("state_abbr") and not region else town
             if place.lower() not in title.split(" | ")[0].lower():
                 err(slug, f'title must say "{place}" before any " | ": {title}')
             if town.lower() not in h1.lower():
@@ -496,8 +510,11 @@ def main():
     est = pages.get("estimate")
     if est and not any("formspree.io" in f.get("action", "") for f in est.forms):
         warn("estimate", "form is not live (no Formspree action yet)")
+    if owner and not cfg.get("license_number"):
+        warn("site", "license_number is empty in site.json; many states ban advertising contractor work without a license")
     if not (site / "wrangler.jsonc").exists():
-        warn("site", "no wrangler.jsonc, so this folder will not deploy (set form_endpoint in site.json)")
+        needs = "form_endpoint and license_number" if owner else "form_endpoint"
+        warn("site", f"no wrangler.jsonc, so this folder will not deploy (set {needs} in site.json)")
 
     colors = cfg.get("colors")
     if colors:

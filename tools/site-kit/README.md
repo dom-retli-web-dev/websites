@@ -24,5 +24,11 @@ python3 example.com/build.py && python3 tools/site-kit/audit.py example.com
 ```
 
 The audit also works on older sites (`python3 tools/site-kit/audit.py cypressroofingtx.com`).
+
+For a real contractor's own site (not a referral site), set `"business_type": "owner"` in `site.json`, as
+`joethermheatingandcooling.com` does. The audit then drops the referral checks (How It Works page, footer wording,
+`Organization` schema), asks for `license_number`, and leaves the text inside `<blockquote class="review">` alone,
+because real reviews stay word for word. `"city_is_region": true` is for a site whose main place is a region, such as
+Southeast Michigan. The template itself is still written for referral sites, so start from the Joe Therm folder.
 Improvements to `template/build.py` don't reach sites already built; copy it over by hand if you want
 them there, then build and audit.

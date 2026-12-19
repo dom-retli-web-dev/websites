@@ -1,0 +1,103 @@
+{
+  "domain": "joethermheatingandcooling.com",
+  "brand": "Joe Therm Heating and Cooling",
+  "owner": "Joe Therm",
+  "business_type": "owner",
+  "worker_name": "joethermheatingandcooling-com",
+  "compatibility_date": "2026-12-19",
+
+  "license_number": "",
+
+  "city": "Southeast Michigan",
+  "city_is_region": true,
+  "state": "Michigan",
+  "state_abbr": "MI",
+  "region": "Southeast Michigan",
+
+  "trade": "heating and cooling",
+  "trade_title": "Heating and Cooling",
+  "pro": "HVAC contractor",
+  "pro_short": "furnace and AC guy",
+  "monogram": "JT",
+  "org_description": "One-man heating and cooling business run by Joe Therm. Furnace and AC installation and repair for houses and mobile homes in Southeast Michigan.",
+
+  "phone": "734-555-0142",
+  "email": "joe@joethermheatingandcooling.com",
+  "form_endpoint": "",
+  "tracking_script": "",
+  "same_as": [],
+
+  "placeholder_photos": [
+    "row-of-mobile-homes.jpg",
+    "furnace-and-water-heater-in-basement.jpg",
+    "furnace-flue-pipe-and-ductwork.jpg",
+    "outdoor-ac-condenser-flashlight-check.jpg",
+    "refrigerant-gauges-on-ac-unit.jpg",
+    "thermostat-set-to-63-degrees.jpg"
+  ],
+  "calls_24_7": false,
+
+  "services": [
+    ["furnace-replacement", "Furnace Replacement"],
+    ["furnace-repair", "Furnace Repair"],
+    ["ac-installation", "AC Installation"],
+    ["ac-repair", "AC Repair"],
+    ["mobile-home-furnace-replacement", "Mobile Home Furnaces"],
+    ["mobile-home-ac-installation", "Mobile Home AC"]
+  ],
+  "areas": [
+    ["heating-and-cooling-monroe-mi", "Monroe"],
+    ["heating-and-cooling-flat-rock-mi", "Flat Rock"],
+    ["heating-and-cooling-trenton-mi", "Trenton"],
+    ["heating-and-cooling-wyandotte-mi", "Wyandotte"],
+    ["heating-and-cooling-taylor-mi", "Taylor"],
+    ["heating-and-cooling-westland-mi", "Westland"],
+    ["heating-and-cooling-livonia-mi", "Livonia"],
+    ["heating-and-cooling-ann-arbor-mi", "Ann Arbor"],
+    ["heating-and-cooling-flint-mi", "Flint"]
+  ],
+  "guides": [
+    ["furnace-replacement-cost-michigan", "What a Furnace Costs in Michigan"],
+    ["regular-furnace-in-mobile-home", "Regular Furnace in a Mobile Home?"],
+    ["r22-air-conditioner-repair-or-replace", "R-22 AC: Repair or Replace?"],
+    ["furnace-permit-michigan", "Furnace Permits in Michigan"]
+  ],
+
+  "reviews": [
+    {
+      "id": "robert", "name": "Robert", "date": "2026-12-01",
+      "text": "Joe is the best of the best at what he does. He was a one man band on my install day for my furnace but he is very professional and patient and willing to explain everything. For my mobile home I was quoted $8k for a new furnace. Joe got me set up way way cheaper than the big companies. I hope he is able to help you out the way he has helped me out."
+    },
+    {
+      "id": "paul", "name": "Paul", "date": "2026-10-28",
+      "text": "Joe was very fast on getting an estimate and did a great job installing my mobile home furnace at a very reasonable price."
+    },
+    {
+      "id": "chad", "name": "Chad", "date": "2026-08-09",
+      "text": "Life saver. Came fast when others wouldn’t. And took good care of me. With super fair prices. So happy"
+    },
+    {
+      "id": "sun", "name": "Sun", "date": "2026-07-01",
+      "text": "Five Stars! Joseph is absolutely amazing and incredibly honest. He is a true professional who uses high-end digital equipment and a scale to ensure the exact precise charge. He even added a bit more refrigerant to make sure the pressure was perfect but only charged me for what we originally agreed on. What a great person to deal with! No extra charges, no hidden fees. I highly recommend him to anyone looking for a reliable HVAC technician!"
+    },
+    {
+      "id": "marcus", "name": "Marcus", "date": "2026-06-09",
+      "text": "Joseph is someone who truly takes pride in his work and operates with integrity. He’s not a fast-talking salesman trying to tear down other companies or upsell unnecessary services. If he gives you a price, pay it — you won’t regret it, and you won’t have to waste time going back and forth with multiple companies trying to figure out who to trust. If you’re looking for a real solution instead of a temporary fix, go with Joseph. He helped me with my mother’s R-22 unit, and the entire experience was straightforward and honest. There were no hidden fees, no surprise service charges added after scheduling, and he was genuinely a great guy to work with. I would definitely recommend him and will absolutely use him again in the future."
+    }
+  ],
+
+  "colors": {
+    "brand": "#1a3296",
+    "brand_2": "#142876",
+    "brand_deep": "#0e1a4d",
+    "link": "#1a3fb0",
+    "accent": "#ffdf4d",
+    "accent_dark": "#f7cf1d",
+    "accent_ink": "#b8230f",
+    "on_accent": "#12172b",
+    "ink": "#12172b",
+    "ink_soft": "#41475f",
+    "line": "#d5d8e6",
+    "cream": "#fff8d9"
+  }
+}

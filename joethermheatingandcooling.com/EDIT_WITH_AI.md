@@ -1,0 +1,89 @@
+# Editing this site
+
+**This is a real contractor's own site, not a referral site.** Joe Therm does the work himself, so the site talks
+as "I", shows his real reviews and says nothing about independent contractors. `"business_type": "owner"` in
+`site.json` switches the audit to those rules. Don't carry wording over from the referral sites.
+
+`public/` is generated. Edit `content/` or `site.json`, then run:
+
+```bash
+python3 joethermheatingandcooling.com/build.py && python3 tools/site-kit/audit.py joethermheatingandcooling.com
+```
+
+The CSS, script and images in `public/assets/` are edited directly (then rebuild, which refreshes their
+cache-busting hashes). Colors live in `site.json` under `colors`; the build writes them into `style.css`.
+Each page's date (sitemap `lastmod`, schema `dateModified`, guide "Updated" lines) is the day what the
+built page says last changed: its words, links, schema, phone number or menus, whatever file the change
+came from. Stylesheet versions, tracking scripts and the copyright year don't count. The build keeps each
+page's fingerprint and date in `page-dates.json`: commit it with the site, and never edit `sitemap.xml` or
+`page-dates.json` by hand. To force a date, add an `updated: YYYY-MM-DD` line to that file's front matter.
+
+The map, the two diagrams, the logo, the favicon and the share image are drawn by `drawings.py` (run it with no
+arguments for the commands). Joe's handwriting comes from `hand.py`: `{{hand:22:STILL ME}}` in a page writes
+those words in marker. Don't run the kit's `make_brand_images.py` here; it would overwrite his logo.
+
+## Going live
+
+The build writes no `wrangler.jsonc`, so nothing deploys, until items 1 and 2 are both set.
+
+1. License: `license_number` in `site.json`, Joe's Michigan mechanical contractor license. Michigan bans advertising
+   this work without one (see RESEARCH.md). It then shows in the footer of every page, on About and in the
+   permit guide.
+2. Form: `form_endpoint` in `site.json` (this site's own Formspree form, sending to Joe).
+3. Phone: `phone` in `site.json`. It has to ring Joe himself and **take texts with photos**: texting is the main
+   button on every page, and the copy says "I answer the phone". A 555-01xx number is a placeholder.
+4. Call tracking: `tracking_script` in `site.json`. A tracking number must also take texts. WhatConverts swaps
+   `tel:` links; check that the `sms:` links change too, or texts will go to the untracked number.
+5. Email: `joe@` the domain needs Cloudflare Email Routing to Joe's real inbox.
+6. Build, audit, commit on `main`, push. Then the once-per-domain checklist in the repo README.
+
+If the domain changes: rename the folder, change `domain`, `worker_name` and `email` in `site.json`, rebuild.
+
+## Photos
+
+Files listed under `placeholder_photos` in `site.json` are free-license stand-ins (sources in `RESEARCH.md`).
+Best replacements: Joe himself (home or About), his van, and real installs, above all a mobile home furnace in its
+closet. Photos of his own jobs may be captioned as his work. The stand-ins must never be. Each new photo is resized
+to its slot (1200 x 800; the mobile home row is 1600 x 900), named for what it shows, given new alt text, and the
+placeholder is deleted and taken off the list.
+
+## Reviews
+
+They live in `site.json` under `reviews` and go on a page with `{{review:robert}}`. Word for word, always. Add a new
+one only when Joe sends it, with the name and date. No star pictures, no average, no review schema (Google doesn't
+allow a business to mark up reviews about itself on its own site).
+
+## Keyword map (one page per search intent; do not add pages that compete)
+
+| Page | Owns |
+| --- | --- |
+| `/` | heating and cooling Southeast Michigan, independent HVAC contractor, Joe Therm |
+| `/furnace-replacement` | furnace replacement, new furnace installation |
+| `/furnace-repair` | furnace repair, no heat, furnace not working |
+| `/ac-installation` | AC installation, central air replacement |
+| `/ac-repair` | AC repair, AC blowing warm |
+| `/mobile-home-furnace-replacement` | mobile home furnace replacement, manufactured home furnace |
+| `/mobile-home-ac-installation` | mobile home AC, central air for a mobile home |
+| `/beat-your-quote` | beat any furnace quote, second opinion on an HVAC quote |
+| `/reviews` | Joe Therm reviews |
+| `/heating-and-cooling-<town>-mi` (9 pages) | heating and cooling, HVAC, furnace or AC + that town |
+| `/furnace-replacement-cost-michigan` | furnace cost Michigan |
+| `/regular-furnace-in-mobile-home` | can you put a regular furnace in a mobile home |
+| `/r22-air-conditioner-repair-or-replace` | R-22 AC repair or replace |
+| `/furnace-permit-michigan` | furnace permit Michigan, who pulls it |
+
+No service x town pages (no "furnace repair Taylor"). The town page covers every service there.
+
+## Rules for any copy
+
+- Joe talks, in "I". Short, plain, a little blunt. "No corporate BS" is as rough as it gets.
+- Never invent anything about Joe: years in business, training, EPA card, insurance, brands he carries, job counts,
+  prices, where he lives. If he gives you one of those, add it here with the date.
+- His offers, as given: beats any written quote or estimate; often half the price of the big companies, sometimes
+  less; full warranty backing on mobile home furnaces and AC. Keep "often". Never "always half" or "lowest price
+  guaranteed".
+- Wherever the warranty is mentioned on an offer, say he'll show it in writing first. Federal rules want that.
+- Talk about "the big companies" in general. Never name one.
+- No em dashes or exclamation marks in Joe's copy (reviews keep theirs), no filler adjectives.
+- A town page needs true facts about that town. No find-and-replace pages. Never tie a review to a town.
+- Every fact with a date, a law or a number is in RESEARCH.md with its source. Recheck them once a year.
