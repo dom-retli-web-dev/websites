@@ -193,6 +193,26 @@ def text_link(cls, label, page=None):
     return f'<a class="{cls}" href="sms:{TEL}?&amp;body={quote(body)}">{label}</a>'
 
 
+def what_to_text(page):
+    home = "<li>The square footage of the home</li>" if "mobile-home" in page["slug"] else \
+        "<li>House or mobile home, and the square footage</li>"
+    return ("<ul><li>A photo of the whole unit</li><li>A photo of the label with the model number</li>"
+            f"{home}<li>Your town</li><li>The written quote, if you have one</li></ul>")
+
+
+def text_card(page):
+    """What the text buttons open on a computer, where a text link often does nothing (main.js). Phones never see it."""
+    return f"""<dialog class="textcard" id="textcard" aria-labelledby="textcard-title">
+<form method="dialog"><button class="textcard__close">Close</button></form>
+<h2 id="textcard-title">Text me from your phone</h2>
+<p class="textcard__number wc-phone">{PHONE}</p>
+<p>Put these in the text:</p>
+{what_to_text(page)}
+<p>It comes straight to me. No phone handy? <a href="/estimate">Use the form</a>.</p>
+<p class="textcard__mac" hidden>Your Mac may be able to send it too. <a href="sms:{TEL}">Open Messages</a></p>
+</dialog>"""
+
+
 def license_line(before="", after=""):
     number = CFG.get("license_number", "").strip()
     return f"{before}Michigan mechanical contractor license {esc(number)}{after}" if number else ""
@@ -428,10 +448,8 @@ def aside(page, pages):
         links = "".join(f'<li><a href="{url_path(s)}">{esc(pages[s]["crumb"])}</a></li>'
                         for s in page["related"].split(", "))
         related = f'<div class="aside__more"><h2>Also worth a look</h2><ul class="related">{links}</ul></div>'
-    home = "<li>The square footage of the home</li>" if "mobile-home" in page["slug"] else \
-        "<li>House or mobile home, and the square footage</li>"
     return f"""<aside class="aside"><div class="note-card">{hand("TEXT ME THIS:", 22)}
-<ul><li>A photo of the whole unit</li><li>A photo of the label with the model number</li>{home}<li>Your town</li><li>The written quote, if you have one</li></ul>
+{what_to_text(page)}
 <p>It comes straight to me.</p>
 {text_link('btn btn--block', 'Text ' + PHONE, page)}</div>{related}</aside>"""
 
@@ -496,6 +514,7 @@ def render(page, pages):
 {band}
 </main>
 {footer(pages)}
+{text_card(page)}
 <script src="{asset('assets/main.js')}" defer></script>
 </body>
 </html>

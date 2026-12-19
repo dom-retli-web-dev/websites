@@ -31,9 +31,11 @@ The build writes no `wrangler.jsonc`, so nothing deploys, until items 1 and 2 ar
    permit guide.
 2. Form: `form_endpoint` in `site.json` (this site's own Formspree form, sending to Joe).
 3. Phone: `phone` in `site.json`. It has to ring Joe himself and **take texts with photos**: texting is the main
-   button on every page, and the copy says "I answer the phone". A 555-01xx number is a placeholder.
+   button on every page, and the copy says "I answer the phone". On a phone the text buttons open a text with the
+   blanks started. On a computer they open a card with the number and what to send (`text_card` in `build.py`,
+   `main.js`), because a text link often does nothing there. Test both with the real number. A 555-01xx number is a placeholder.
 4. Call tracking: `tracking_script` in `site.json`. A tracking number must also take texts. WhatConverts swaps
-   `tel:` links; check that the `sms:` links change too, or texts will go to the untracked number.
+   `tel:` links; check that the `sms:` links and the number on that card change too, or texts will go to the untracked number.
 5. Email: `joe@` the domain needs Cloudflare Email Routing to Joe's real inbox.
 6. Build, audit, commit on `main`, push. Then the once-per-domain checklist in the repo README.
 
