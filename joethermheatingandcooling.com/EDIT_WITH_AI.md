@@ -135,6 +135,7 @@ heat pumps and ductless.
 - The homepage intro is the owner's own wording (2026-12-19): "I install and fix", and it ends at "half of what the big
   names quote." Don't reword it, even for keywords.
 - The homepage headline has a red marker line under "heating" and a blue one under "cooling" (owner's pick, 2026-12-19).
+  Keep "heating and cooling," together on one line at every screen size (`marked()` in `build.py`, `.together` in the CSS).
   `marked()` in `build.py` draws them. Keep the words black, since the owner didn't like them in color, and keep the
   lines out of the header and other headlines.
 - Wherever the warranty is mentioned on an offer, say he'll show it in writing first. Federal rules want that.

@@ -455,12 +455,14 @@ MARKER = {"heating": ("hot", "M1 6 C 20 2, 46 3, 66 4 S 92 5, 99 2"),
 
 
 def marked(text):
-    """The homepage headline, with a red marker line under "heating" and a blue one under "cooling"."""
+    """The homepage headline, with a red marker line under "heating" and a blue one under "cooling".
+    "heating and cooling," gets a line of its own, so no browser splits it across two."""
     def line(m):
         cls, path = MARKER[m[1]]   # the outer span keeps a comma from wrapping to a line of its own
         return (f'<span class="keep"><span class="marker marker--{cls}">{m[1]}<svg viewBox="0 0 100 10" preserveAspectRatio="none" '
                 f'aria-hidden="true"><path d="{path}"/></svg></span>{m[2]}</span>')
-    return re.sub(rf"({'|'.join(MARKER)})(,?)", line, esc(text))
+    text = re.sub(r"heating and cooling,?", r'<span class="together">\g<0></span>', esc(text))
+    return re.sub(rf"({'|'.join(MARKER)})(,?)", line, text)
 
 
 def hero(page, trail):

@@ -79,6 +79,7 @@ p { margin-bottom: 1rem; text-wrap: pretty; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
 .hero--home .wrap { display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr); gap: 56px; align-items: center; padding-top: 56px; padding-bottom: 72px; }
 .hero--home h1 { font-size: clamp(2.6rem, 5.1vw, 3.7rem); line-height: 1.1; }   /* room for the marker lines */
+.together { display: block; }
 .keep { white-space: nowrap; }
 .marker { position: relative; display: inline-block; }
 .marker svg { position: absolute; left: -1%; bottom: -.1em; width: 102%; height: .16em; overflow: visible; }
@@ -306,6 +307,7 @@ tbody th { font-weight: 700; width: 30%; }
   .nav__call { display: none; }
   .brand strong { font-size: 1.7rem; }
   .section { padding: 52px 0; }
+  .hero--home h1 { font-size: min(2.6rem, calc((100vw - 36px) / 8.9)); }   /* "heating and cooling," is 8.7em wide, so it fits on one line */
   .hero__lead { font-size: 1.12rem; margin-top: 16px; }
   .hero__cta .btn { flex: 1 1 100%; }
   .sheet { padding: 20px 20px 18px; transform: rotate(.7deg); }
