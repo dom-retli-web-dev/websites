@@ -267,7 +267,7 @@ tbody th { font-weight: 700; width: 30%; }
 .footer-note a { margin-left: 14px; }
 .callbar { display: none; }
 
-@media (max-width: 1080px) {
+@media (max-width: 1150px) {
   .nav { flex-wrap: wrap; gap: 10px 18px; }
   .nav__toggle { display: block; }
   .nav__links { display: none; order: 5; width: 100%; flex-direction: column; gap: 0; }

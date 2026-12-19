@@ -58,26 +58,55 @@ customer's initial, name and date on top, then their words in quotes. No red or 
 message (owner's note, 2026-12-19). No star pictures, no average, no review schema (Google doesn't
 allow a business to mark up reviews about itself on its own site).
 
+## Joe's preview link
+
+Joe is looking at the site at https://joe-preview.domretliwebdev.workers.dev before a domain is bought (he may want a
+different one). It's a noindex copy. After a change: build, then
+`python3 tools/site-kit/make_preview.py joethermheatingandcooling.com joe-preview`, then the user runs
+`npx wrangler deploy` in `joethermheatingandcooling.com/dist`. Delete that Worker in Cloudflare after launch.
+
 ## Keyword map (one page per search intent; do not add pages that compete)
 
 | Page | Owns |
 | --- | --- |
 | `/` | heating and cooling Southeast Michigan, independent HVAC contractor, Joe Therm |
-| `/furnace-replacement` | furnace replacement, new furnace installation |
+| `/furnace-replacement` | furnace replacement, furnace installation |
 | `/furnace-repair` | furnace repair, no heat, furnace not working |
-| `/ac-installation` | AC installation, central air replacement |
+| `/ac-installation` | AC installation, AC replacement, central air |
 | `/ac-repair` | AC repair, AC blowing warm |
 | `/mobile-home-furnace-replacement` | mobile home furnace replacement, mobile home furnace repair, who works on mobile home furnaces |
 | `/mobile-home-ac-installation` | mobile home AC, central air for a mobile home |
-| `/beat-your-quote` | beat any furnace quote, second opinion on an HVAC quote |
+| `/beat-your-quote` | second opinion on a furnace or AC quote, beat any furnace quote |
 | `/reviews` | Joe Therm reviews |
-| `/heating-and-cooling-<town>-mi` (9 pages) | heating and cooling, HVAC, furnace or AC + that town |
-| `/furnace-replacement-cost-michigan` | furnace cost Michigan |
+| `/heating-and-cooling-<town>-mi` (9 pages) | heating and cooling, HVAC, furnace or AC repair and replacement + that town |
+| `/heating-and-cooling-downriver-mi` | heating and cooling Downriver, plus the ten Downriver towns with no page of their own |
+| `/furnace-replacement-cost-michigan` | furnace cost Michigan, prices by furnace type |
 | `/regular-furnace-in-mobile-home` | can you put a regular furnace in a mobile home |
 | `/r22-air-conditioner-repair-or-replace` | R-22 AC repair or replace |
 | `/furnace-permit-michigan` | furnace permit Michigan, who pulls it |
 
-No service x town pages (no "furnace repair Taylor"). The town page covers every service there.
+No service x town pages (no "furnace repair Taylor"). The town page covers every service there, so its headings must
+say the words people search (furnace repair, furnace replacement, AC repair, AC installation) and its body must link to
+all four service pages. The service pages link back to towns with a real reason, not a list. From the SEO audit of
+2026-12-19.
+
+Later, if it can be done well: `/central-air-cost-michigan`, before April 2027. Held back because no Michigan AC price
+source good enough to quote was found. Tune-up, heat pump or ductless pages only if Joe says he does that work.
+
+## Ask Joe (better answers here help more than more pages)
+
+1. What town are you based in, and can the site say so (town only)? It also goes in the schema Google reads.
+2. What exactly is the warranty: parts, labor, how long, whose? "Full" has a legal meaning in warranty ads
+   (16 CFR 700.6), so swap "full warranty backing" for the real terms once known.
+3. Do you charge to come look, and are estimates free?
+4. Hours? Nights or weekends when there's no heat?
+5. Do you do tune-ups, heat pumps, ductless, boilers or propane conversions? Westland, Ann Arbor and Wyandotte mention
+   heat pumps or ductless as options.
+6. Three to five quotes you beat: their price, yours, the job, the town, no names. That backs up "half" and no
+   competitor can copy it.
+7. Can a customer with a regular house furnace leave a review? None of the ten mentions one.
+8. Where were the reviews posted?
+9. Read the guides. They're in your name. Once you agree with them, they can say "By Joe Therm".
 
 ## Rules for any copy
 
@@ -91,6 +120,8 @@ No service x town pages (no "furnace repair Taylor"). The town page covers every
 - His offers, as given: beats any written quote or estimate; often half the price of the big companies, sometimes
   less; full warranty backing on mobile home furnaces and AC. Keep "often". Never "always half" or "lowest price
   guaranteed".
+- The homepage intro is the owner's own wording (2026-12-19): "I install and fix", and it ends at "half of what the big
+  names quote." Don't reword it, even for keywords.
 - Wherever the warranty is mentioned on an offer, say he'll show it in writing first. Federal rules want that.
 - Talk about "the big companies" in general. Never name one.
 - No em dashes or exclamation marks in Joe's copy (reviews keep theirs), no filler adjectives.

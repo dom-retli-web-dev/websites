@@ -87,7 +87,8 @@ def asset(path):
 
 
 def place(name):
-    return {"@type": "City", "name": name, "containedInPlace": {"@type": "State", "name": STATE}}
+    kind = "Place" if name == "Downriver" else "City"   # Downriver is an area of many towns, not a city
+    return {"@type": kind, "name": name, "containedInPlace": {"@type": "State", "name": STATE}}
 
 
 def url_path(slug):
@@ -322,10 +323,10 @@ def tokens(text, page, pages):
     return out
 
 
-NAV = [("/furnace-replacement", "Furnaces"), ("/ac-installation", "AC"),
+NAV = [("/furnace-repair", "Furnace repair"), ("/furnace-replacement", "New furnace"), ("/ac-installation", "AC"),
        ("/mobile-home-furnace-replacement", "Mobile homes"),
-       ("/beat-your-quote", "Beat your quote"), ("/service-areas", "Where I work"), ("/reviews", "Reviews"),
-       ("/about", "About me")]
+       ("/beat-your-quote", "Beat your quote"), ("/service-areas", "Towns"), ("/reviews", "Reviews"),
+       ("/about", "About")]
 
 
 def header(slug, pages):
@@ -348,11 +349,11 @@ def footer(pages):
     return f"""<footer class="site-footer"><div class="wrap">
 <div class="footer-grid">
 <div><p class="footer-brand">{esc(BRAND)}</p>
-<p>One guy who puts in and fixes furnaces and AC across {esc(CITY)}. Mobile homes too.</p>
+<p>One guy who installs and fixes furnaces and AC across {esc(CITY)}. Mobile homes too.</p>
 <p>{call_link('footer-phone')}<br><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 <div><h2>What I do</h2><ul>{services}</ul></div>
 <div><h2>Where I work</h2><ul class="two">{areas}<li><a href="/service-areas">All towns</a></li></ul></div>
-<div><h2>Worth reading</h2><ul>{guides}<li><a href="/faq">Questions people ask me</a></li><li><a href="/contact">Contact</a></li></ul></div>
+<div><h2>Worth reading</h2><ul>{guides}<li><a href="/guides">All guides</a></li><li><a href="/faq">Questions people ask me</a></li><li><a href="/contact">Contact</a></li></ul></div>
 </div>
 <p class="footer-note">&copy; {datetime.date.today().year} {esc(BRAND)}. {license_line(after=". ")}<a href="/privacy-policy">Privacy</a> <a href="/terms">Terms</a> <a href="/accessibility">Accessibility</a></p>
 </div></footer>
@@ -458,7 +459,7 @@ def aside(page, pages):
 
 
 def cta_band(page):
-    place_name = f" in {page['town']}" if "town" in page else ""
+    place_name = " " + page.get("where", "in " + page["town"]) if "town" in page else ""   # nobody says "in Downriver"
     return f"""<section class="cta-band"><div class="wrap"><div><h2>Talk to the guy who does the work{esc(place_name)}.</h2>
 <p>You’re the boss. Tell me what you need, get a straight price, and decide.</p>
 <div class="hero__cta">{call_link('btn btn--lg btn--yellow', 'Call ' + PHONE)}{text_link('btn btn--lg btn--text', 'Text me photos', page)}</div></div>

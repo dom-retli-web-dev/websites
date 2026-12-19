@@ -1,138 +1,142 @@
 {
  "404": {
   "date": "2026-12-19",
-  "fingerprint": "219ae8d7095f609e"
+  "fingerprint": "0b04c92435a54d82"
  },
  "about": {
   "date": "2026-12-19",
-  "fingerprint": "6c96e64474448d8e"
+  "fingerprint": "3bee49c6a438533f"
  },
  "ac-installation": {
   "date": "2026-12-19",
-  "fingerprint": "d6ae26f521af7f32"
+  "fingerprint": "a4d8fab51b809cac"
  },
  "ac-repair": {
   "date": "2026-12-19",
-  "fingerprint": "aa051ada5c2c05bc"
+  "fingerprint": "bf67230042c21e31"
  },
  "accessibility": {
   "date": "2026-12-19",
-  "fingerprint": "b82083ca7d1e780f"
+  "fingerprint": "27417493b43fa00a"
  },
  "beat-your-quote": {
   "date": "2026-12-19",
-  "fingerprint": "e25acd8184972bca"
+  "fingerprint": "1164cf557be81d0f"
  },
  "contact": {
   "date": "2026-12-19",
-  "fingerprint": "1dbf9a9685add999"
+  "fingerprint": "6b9b00857df40ffa"
  },
  "estimate": {
   "date": "2026-12-19",
-  "fingerprint": "0a7189a2990133f5"
+  "fingerprint": "0d7422ad686a1334"
  },
  "faq": {
   "date": "2026-12-19",
-  "fingerprint": "a9ca7c3625f3c9e5"
+  "fingerprint": "7f32cc560b3038e4"
  },
  "furnace-permit-michigan": {
   "date": "2026-12-19",
-  "fingerprint": "3f8442d3faa7cd11"
+  "fingerprint": "8863e6922ee4e1cd"
  },
  "furnace-repair": {
   "date": "2026-12-19",
-  "fingerprint": "7eb78189cfc39f43"
+  "fingerprint": "4d66656bf608bc0b"
  },
  "furnace-replacement": {
   "date": "2026-12-19",
-  "fingerprint": "431572d48c14d655"
+  "fingerprint": "90aef368114d5acd"
  },
  "furnace-replacement-cost-michigan": {
   "date": "2026-12-19",
-  "fingerprint": "f49524a6af47d19c"
+  "fingerprint": "85af02eafaa1da7c"
  },
  "guides": {
   "date": "2026-12-19",
-  "fingerprint": "ab81cfe232cd9fea"
+  "fingerprint": "85698771c9804eb1"
  },
  "heating-and-cooling-ann-arbor-mi": {
   "date": "2026-12-19",
-  "fingerprint": "c42b660fbe08ca99"
+  "fingerprint": "b74ef7cb5c71e7ab"
+ },
+ "heating-and-cooling-downriver-mi": {
+  "date": "2026-12-19",
+  "fingerprint": "b9b2665c6b911392"
  },
  "heating-and-cooling-flat-rock-mi": {
   "date": "2026-12-19",
-  "fingerprint": "f599a443098930db"
+  "fingerprint": "f1a20719f1c3d595"
  },
  "heating-and-cooling-flint-mi": {
   "date": "2026-12-19",
-  "fingerprint": "a8b77938ffb80cf8"
+  "fingerprint": "1be06ee5a3da6c92"
  },
  "heating-and-cooling-livonia-mi": {
   "date": "2026-12-19",
-  "fingerprint": "9f724908ee5ca1bb"
+  "fingerprint": "2ca9437c3c4d1171"
  },
  "heating-and-cooling-monroe-mi": {
   "date": "2026-12-19",
-  "fingerprint": "c385011890380237"
+  "fingerprint": "c24755b4382faa48"
  },
  "heating-and-cooling-taylor-mi": {
   "date": "2026-12-19",
-  "fingerprint": "eca8f5793b1540bd"
+  "fingerprint": "197a2eb858c4093e"
  },
  "heating-and-cooling-trenton-mi": {
   "date": "2026-12-19",
-  "fingerprint": "821e01ff66516b9d"
+  "fingerprint": "85c38c0f33dc3601"
  },
  "heating-and-cooling-westland-mi": {
   "date": "2026-12-19",
-  "fingerprint": "d535b9962776e5c3"
+  "fingerprint": "f2438f8645961daf"
  },
  "heating-and-cooling-wyandotte-mi": {
   "date": "2026-12-19",
-  "fingerprint": "e40d93da57bd1af0"
+  "fingerprint": "f5dd0b71166577bd"
  },
  "index": {
   "date": "2026-12-19",
-  "fingerprint": "27a3f12bf4f9b6c6"
+  "fingerprint": "92e7e0e79a296b34"
  },
  "mobile-home-ac-installation": {
   "date": "2026-12-19",
-  "fingerprint": "653fc51e46c9258a"
+  "fingerprint": "88238e919e98597a"
  },
  "mobile-home-furnace-replacement": {
   "date": "2026-12-19",
-  "fingerprint": "b616b83a2049fd90"
+  "fingerprint": "66d0975d0a001a89"
  },
  "privacy-policy": {
   "date": "2026-12-19",
-  "fingerprint": "143779a89cc807c7"
+  "fingerprint": "49dc2ae3e6bbb1fa"
  },
  "r22-air-conditioner-repair-or-replace": {
   "date": "2026-12-19",
-  "fingerprint": "3e33dc4f9dc6664b"
+  "fingerprint": "ca479c25a85df794"
  },
  "regular-furnace-in-mobile-home": {
   "date": "2026-12-19",
-  "fingerprint": "6d30adf07507d78a"
+  "fingerprint": "349e3d9b1bcc786c"
  },
  "reviews": {
   "date": "2026-12-19",
-  "fingerprint": "3ed72c240c8a5aa4"
+  "fingerprint": "fc0749f30ab3732b"
  },
  "service-areas": {
   "date": "2026-12-19",
-  "fingerprint": "4940ad5e336bd117"
+  "fingerprint": "a31b1f6d49dd6b7b"
  },
  "services": {
   "date": "2026-12-19",
-  "fingerprint": "9cd9880b87aee9a9"
+  "fingerprint": "bd9768b6b24d9267"
  },
  "terms": {
   "date": "2026-12-19",
-  "fingerprint": "bd35426e2e79cecc"
+  "fingerprint": "5496cdaf1ac2f2c3"
  },
  "thank-you": {
   "date": "2026-12-19",
-  "fingerprint": "b4f0ae6afb911b6c"
+  "fingerprint": "f7c3d34210d645d8"
  }
 }

@@ -54,7 +54,8 @@
     ["heating-and-cooling-westland-mi", "Westland"],
     ["heating-and-cooling-livonia-mi", "Livonia"],
     ["heating-and-cooling-ann-arbor-mi", "Ann Arbor"],
-    ["heating-and-cooling-flint-mi", "Flint"]
+    ["heating-and-cooling-flint-mi", "Flint"],
+    ["heating-and-cooling-downriver-mi", "Downriver"]
   ],
   "guides": [
     ["furnace-replacement-cost-michigan", "What a Furnace Costs in Michigan"],

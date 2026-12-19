@@ -41,6 +41,9 @@ experience with mobile homes (told to us 2026-12-19).
   Don's (Genesee) mentions modular homes. The check covered home pages and page addresses, not every page.
 - **Small market.** 35,755 of 1,211,362 homes in the four counties, about 3% (Census ACS 2020 to 2024, B25024). Monroe
   County 8%, Genesee 5.6%, Washtenaw 3.7%, Wayne 1.8%. Flat Rock city is 19%. The other 97% need regular work.
+- Found later, in the SEO audit: mhspremier.com does furnace repair and replacement only for mobile homes, lists
+  addresses in Livonia and Wyandotte, and has pages for Flat Rock and Westland. So the site says "not many companies",
+  never "very few" or "nobody".
 - No source was found saying companies refuse mobile homes, so the site doesn't claim that.
 
 ## Law and rules
@@ -63,7 +66,8 @@ experience with mobile homes (told to us 2026-12-19).
 
 | Fact | Where used | Source | Checked |
 | --- | --- | --- | --- |
-| Furnace in Michigan about $5,800 to $10,200 installed, 2026 | cost guide | https://modernize.com/hvac/furnace/michigan | 2026-12-19 |
+| Furnace in Michigan about $5,800 to $10,200 installed, 2026; by type $5,800 to $7,200, $6,500 to $8,500, $7,800 to $10,200; Detroit $5,900 to $10,300, Ann Arbor $5,900 to $10,200. Page updated Nov 5, 2026; its table note says Nov 2025 | cost guide, Ann Arbor | https://modernize.com/hvac/furnace/michigan | 2026-12-19 |
+| Mobile home: furnace and AC together $3,800 to $9,000 installed, AC alone $2,400 to $5,300, package unit $3,800 to $7,000. It has no furnace-only price | mobile home pages | https://hvacprojectcost.com/hvac-replacement-cost-mobile-home/ (updated Aug 2, 2026) | 2026-12-19 |
 | Other estimates start around $3,000 and pass $10,000 | cost guide, furnace replacement, FAQ | hvacprojectcost.com, askdoss.com | 2026-12-19 |
 | 80 to 95 percent AFUE burns about 16 percent less gas (1 - 80/95 = 15.8%); $900 a year becomes about $140 saved | cost guide | arithmetic | 2026-12-19 |
 | Furnace past 15 years, AC past 10: time to consider replacing | home, furnace replacement | https://www.energystar.gov/saveathome/heating-cooling/replace | 2026-12-19 |
@@ -84,6 +88,21 @@ experience with mobile homes (told to us 2026-12-19).
 | Ann Arbor | 54,399 | 1971 | 15% before 1940; electric heat 26%; 55% rent |
 | Flint | 43,028 | 1954 | 564 mobile homes; Genesee County 10,370 |
 
+Downriver towns (same tables; Brownstown and Grosse Ile are townships):
+
+| Place | Homes | Median built | Used on the site |
+| --- | --- | --- | --- |
+| Lincoln Park | 15,434 | 1954 | 41% 1950s, 19% 1940s |
+| Allen Park | 12,374 | 1955 | 53% 1950s, 17% 1940s |
+| Ecorse | 4,121 | 1954 | 26% before 1940; 246 mobile homes |
+| Southgate | 13,225 | 1963 | 34% 1950s; electric heat 14% |
+| Riverview | 5,352 | 1969 | 24% 1950s, 18% 1960s, 24% 1970s, 17% 1980s |
+| Woodhaven | 5,400 | 1979 | 35% 1970s |
+| Rockwood | 1,339 | 1970 | 24% 1960s, 22% 1970s |
+| Brownstown | 12,759 | 1994 | 57% since 1990; 756 mobile homes |
+| Gibraltar | 2,373 | 1975 | 360 mobile homes (15%) |
+| Grosse Ile | 4,441 | 1971 | 92% owners |
+
 Mobile homes by county: Wayne 14,094, Genesee 10,370, Washtenaw 5,977, Monroe 5,314 (35,755 together). Gas heat: Wayne
 County 83.6%, Monroe County 80.5%.
 
@@ -97,9 +116,19 @@ County 83.6%, Monroe County 80.5%.
 | Wyandotte | 3200 Biddle Ave, 734-324-4551; separate electrical and mechanical permits; $50 residential base fee (fee sheet dated Oct 2025, read from the city's search results, not the PDF); city-owned electric utility | wyandottemi.gov |
 | Taylor | 23555 Goddard Rd, 734-287-6550; rentals inspected every 3 years | cityoftaylor.com |
 | Westland | 36300 Warren Rd, 734-467-3210, mechanical inspections 734-467-3213; furnace certification form | https://www.cityofwestland.com/202/Permit-Required |
-| Livonia | 33000 Civic Center Dr, 734-466-2580; furnace and boiler certification form | livonia.gov |
+| Livonia | 33000 Civic Center Dr, 734-466-2580; furnace and boiler certification form: CO reading in flue and air stream, heat exchanger condition, chimney liner, cleaned and checked, licensed contractor signs. When the city asks for it is not stated | livonia.gov, https://www.livonia.gov/DocumentCenter/View/397/Furnace-Boiler-Certification-PDF |
 | Ann Arbor | 301 E. Huron St, 734-794-6263, STREAM; rentals about every 30 months, 734-794-6264; township separate | a2gov.org |
 | Flint | 1101 S. Saginaw St, 810-766-7284, Mon to Thu 9 to 3; form dated 3/12/2024: base $75, furnace $60, central AC $57, minimum $140, penalty up to $825 | cityofflint.com |
+| Allen Park | 15915 Southfield Rd, 313-928-1400; home sale inspection covers inside and out | cityofallenpark.org |
+| Brownstown | 734-675-0166, Mon to Thu 7 to 5, no permits after 4:30 | brownstown-mi.org |
+| Ecorse | 313-386-3636, closed noon to 1; from April 27, 2026 rental renewals need a furnace inspection report dated that year | https://ecorsemi.gov/services/building.php |
+| Gibraltar | City main 734-676-3900, in person Mon to Thu 8 to 4 (the building page lists 248-938-4535) | cityofgibraltarmi.gov |
+| Grosse Ile | 734-676-4422 ext. 226; separate mechanical and electrical applications | grosseile.com |
+| Lincoln Park | 313-386-1800 ext. 1299; mechanical inspections Mon and Wed 8 to 1; sale inspection is exterior | citylp.com |
+| Riverview | 734-281-4242; inspections Tue and Thu mornings | cityofriverview.com |
+| Rockwood | 734-379-9496; mechanical inspections Mon and Wed 4:30 to 7 pm | rockwoodmi.org |
+| Southgate | 734-258-3010; mechanical inspector Mon and Wed; sale inspection is exterior | southgatemi.gov |
+| Woodhaven | 734-675-4930, weekdays 9 to 5; occupancy inspection on all residential sales | woodhavenmi.org |
 
 ## Map
 
