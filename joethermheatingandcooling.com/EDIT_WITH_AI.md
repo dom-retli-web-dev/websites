@@ -137,7 +137,8 @@ heat pumps and ductless.
 - The homepage headline has a red marker line under "heating" and a blue one under "cooling" (owner's pick, 2026-12-19).
   `marked()` in `build.py` draws them. Keep the words black, since the owner didn't like them in color, and keep the
   lines out of the header and other headlines. Keep "heating and cooling," together on one line at every screen size
-  (`.together` in the CSS).
+  (`.together` in the CSS). Its `nowrap` matters: without it the owner's browser split the line after "heating", though
+  the built-in browser never did.
 - Wherever the warranty is mentioned on an offer, say he'll show it in writing first. Federal rules want that.
 - Talk about "the big companies" in general. Never name one.
 - No em dashes or exclamation marks in Joe's copy (reviews keep theirs), no filler adjectives.
